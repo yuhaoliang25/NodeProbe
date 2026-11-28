@@ -4,109 +4,260 @@ mode: 'rule'
 log-level: 'warning'
 ipv6: false
 proxies:
-  - type: 'vless'
-    name: '🇩🇪DE_83|1.0MB/s|A004-260618 [6c16d1f416bd]'
-    server: '172.64.150.43'
-    port: 2052
+  - name: '009 | 104ms | 个人 seed1'
+    server: '216.106.178.169'
+    port: 19999
+    type: 'ss'
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    udp: true
+    _poolOnly: true
+  - name: '美国-HTTP-20.98.234.24-4'
+    type: 'http'
+    server: '20.98.234.24'
+    port: 8080
+    _poolOnly: true
+  - type: 'hysteria'
+    name: 'S03-008-hysteria-38.6.222.131'
+    server: '38.6.222.131'
+    port: 11008
+    password: 'dongtaiwang.com'
+    tls: true
+    servername: 'bing.com'
+    sni: 'bing.com'
+    skip-cert-verify: true
+    alpn:
+      - 'h3'
+    up: '11'
+    down: '55'
+    auth-str: 'dongtaiwang.com'
+    udp: true
+    _poolOnly: true
+  - name: 'JP-HTTP-140.238.32.108'
+    type: 'http'
+    server: '140.238.32.108'
+    port: 3128
+    _poolOnly: true
+  - name: 'JP · SS · clashnode · 561CF728'
+    type: 'ss'
+    server: '8.216.18.173'
+    port: 5555
+    cipher: 'aes-256-gcm'
+    udp: true
     tls: false
-    uuid: '5744e593-1cc8-48fa-b8ca-57cd494fe35b'
-    network: 'ws'
-    sni: 'eu02.123450908.xyz'
-    ws-opts:
-      path: '/rain1226'
-      headers:
-        Host: 'eu02.123450908.xyz'
+    skip-cert-verify: false
+    password: '123456'
     _poolOnly: true
-  - type: 'vmess'
-    name: '🇺🇸US_322|93KB/s|M002-260618 [a41d3b7a0170]'
-    server: 'cf.0sm.com'
+  - name: 'ZZ · VLESS · clashstair · 94968721'
+    type: 'vless'
+    server: 'jp2chat.xyy123.win'
     port: 443
-    uuid: '0cf6d970-3f1d-4aae-a989-92a8f76ae3db'
-    alterId: 0
-    cipher: 'auto'
+    reality-opts:
+      public-key: 'I4sC7wO_OjKQcby3249aC1qGAmoMgHEFtRUvoLUy2yc'
+      short-id: 'c92cbef726ee8169'
+    uuid: '218345b7-3589-4c5e-9c6c-15a6c2de6895'
+    udp: true
     tls: true
-    sni: 'vmess.lbw666.dpdns.org'
-    network: 'ws'
-    ws-opts:
-      path: '/ws?ed=2048'
-      headers:
-        Host: 'vmess.lbw666.dpdns.org'
+    servername: 'blog.api.www.cloudflare.com'
+    client-fingerprint: 'chrome'
+    flow: 'xtls-rprx-vision'
     _poolOnly: true
-  - name: 'hysteria2-233021043'
-    password: 'https://xship.2fa.cat'
-    port: 443
-    server: 'starlink-ft.251313.xyz'
-    skip-cert-verify: true
-    sni: 'www.cloudflare.com'
+  - name: 'KR-SOCKS5-183.106.215.208-2'
+    type: 'socks5'
+    server: '183.106.215.208'
+    port: 1080
+    _poolOnly: true
+  - name: 'ZZ · HYSTERIA2 · wzmwayne · 2DC1A419'
     type: 'hysteria2'
+    server: '152.69.231.175'
+    port: 50160
+    skip-cert-verify: true
+    sni: ''
+    password: '1beb216e3f60aea9555dae60d219a5ca'
     _poolOnly: true
-  - type: 'vless'
-    name: '🇯🇵JP_47|93KB/s|M002-260618 [d0c8d4a391d8]'
-    server: '154.31.114.162'
-    port: 8443
+  - name: 'ZZ · VLESS · yudou · A79CCB0B'
+    type: 'vless'
+    server: 'w.fugui.us'
+    port: 443
+    reality-opts:
+      public-key: 'J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4'
+      short-id: '9cab9354c40d5f68'
+    uuid: '21096a6d-88df-49c7-8882-d09e73b4da95'
+    flow: 'xtls-rprx-vision'
+    udp: true
     tls: true
-    uuid: '4e4f1f70-5e56-4a76-bb9d-db087f4690c4'
-    network: 'ws'
-    sni: 'jp3.yohototo.top'
-    ws-opts:
-      path: '/tyxyws'
-      headers:
-        Host: 'jp3.yohototo.top'
+    servername: 'w.fugui.us'
+    sni: 'w.fugui.us'
+    skip-cert-verify: false
+    client-fingerprint: 'chrome'
     _poolOnly: true
-  - name: 'hysteria2-145039'
-    password: 'qQe1z5kU8kN6SlKnDt9Ru3Qp'
-    port: 443
-    server: 'vpn-sg-001.fastervpn.world'
-    skip-cert-verify: true
-    sni: 'vpn-sg-001.fastervpn.world'
-    type: 'hysteria2'
-    _poolOnly: true
-  - cipher: 'aes-128-gcm'
-    name: 'shadowsocks-225'
-    password: 'shadowsocks'
-    port: 443
-    server: '141.98.101.178'
+  - cipher: 'aes-256-gcm'
+    name: '020 | 269ms | 个人 🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    port: 19999
+    server: '38.114.120.221'
     type: 'ss'
     udp: true
     _poolOnly: true
+  - name: 'GB-HTTP-198.244.254.77'
+    type: 'http'
+    server: '198.244.254.77'
+    port: 3128
+    _poolOnly: true
+  - cipher: 'aes-256-gcm'
+    name: '016 | 248ms | 个人 seed38'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    port: 19999
+    server: '198.244.201.129'
+    type: 'ss'
+    udp: true
+    _poolOnly: true
+  - name: 'DE-HTTP-103.237.102.191'
+    type: 'http'
+    server: '103.237.102.191'
+    port: 11111
+    _poolOnly: true
+  - client-fingerprint: 'chrome'
+    flow: 'xtls-rprx-vision'
+    name: 'vless-1831133516'
+    network: 'raw'
+    port: 443
+    reality-opts:
+      public-key: 'Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE'
+      short-id: '670ed9f350bd8ee0'
+    server: '82.118.19.153'
+    servername: 'www.cloudflare.com'
+    tls: true
+    type: 'vless'
+    udp: true
+    uuid: 'adcaa148-7c66-4282-a81a-99ec8afa029d'
+    _poolOnly: true
+  - name: '🇩🇪DE_6|3.2MB/s'
+    server: '128.254.186.163'
+    port: 13337
+    type: 'hysteria2'
+    skip-cert-verify: false
+    sni: 'mother-earth.fyi'
+    password: '900c8c92-1979-4c7c-8f2f-63e87d53d8fe'
+    obfs: ''
+    obfs-password: ''
+    _poolOnly: true
+  - cipher: 'aes-256-gcm'
+    name: '032 | 309ms | 个人 🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    port: 19999
+    server: '172.99.189.142'
+    type: 'ss'
+    udp: true
+    _poolOnly: true
+  - name: 'ZZ · HYSTERIA2 · wzmwayne · BD9E7879'
+    type: 'hysteria2'
+    server: '62.210.7.139'
+    port: 60111
+    skip-cert-verify: true
+    sni: 'google.com'
+    password: 'github.com/Alvin9999-newpac/fanqiang'
+    _poolOnly: true
   - type: 'vless'
-    name: '🇫🇷FR_499|696KB/s|M002-260618 [95f54bbdb169]'
-    server: 'OV-France1.09vpn.com'
-    port: 80
+    name: '@vpnbaz-7ba6e8267324f794'
+    server: '88.151.197.87'
+    port: 2025
     tls: false
-    uuid: 'f5c47e9c-914a-4a91-a81e-a5a77bc10fc1'
+    uuid: '1697852e-cd5c-472d-b377-0def0f301d98'
     network: 'ws'
-    sni: 'OV-France1.09vpn.com'
     ws-opts:
-      path: '/vless/'
-      headers:
-        Host: 'OV-France1.09vpn.com'
+      path: '/'
+    _poolOnly: true
+  - cipher: 'aes-256-gcm'
+    name: '021 | 271ms | 个人 🇳🇱[www.v2nodes.com] ss-NL-1614...'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    port: 19999
+    server: '151.241.19.36'
+    type: 'ss'
+    udp: true
+    _poolOnly: true
+  - name: 'ProxyRift 428'
+    server: '50.7.38.243'
+    port: 443
+    type: 'hysteria2'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'promo.betust.net'
+    password: 'd4ca9415f0eac7897472e1e5b86d2e96'
+    _poolOnly: true
+  - name: '@SylphNet | 1405-09-07 #27'
+    type: 'vless'
+    server: '51.158.206.97'
+    port: 23576
+    uuid: '48ff2b70-e180-582f-8866-d9a2edeed5f5'
+    udp: true
+    tls: true
+    servername: 'fuck.rkn'
+    flow: 'xtls-rprx-vision'
+    client-fingerprint: 'chrome'
+    reality-opts:
+      public-key: '1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s'
+      short-id: '01'
+    network: 'raw'
+    _poolOnly: true
+  - name: 'ZZ · HYSTERIA2 · wzmwayne · 275C8A96'
+    type: 'hysteria2'
+    server: '160.187.100.109'
+    port: 443
+    skip-cert-verify: true
+    sni: 'off'
+    password: 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
+    _poolOnly: true
+  - name: 'HK-SOCKS5-45.194.33.12-6'
+    type: 'socks5'
+    server: '45.194.33.12'
+    port: 30002
+    _poolOnly: true
+  - name: 'S02-010-vless-116.213.43.43'
+    server: '116.213.43.43'
+    port: 11105
+    type: 'vless'
+    uuid: '31d5b95e-aff2-4ffb-8160-b5ae941b46f6'
+    tls: true
+    tfo: false
+    flow: 'xtls-rprx-vision'
+    skip-cert-verify: true
+    reality-opts:
+      public-key: 'ghxoNrFX488_gXprrfDt-03Lkxj3YFqS2q-DDw-m6yE'
+      short-id: 'd9180a5730e950d2'
+    servername: 'www.apple.com'
+    client-fingerprint: 'chrome'
+    network: 'tcp'
+    udp: true
+    _poolOnly: true
+  - name: 'BE · SS · ts-sf-clash · 95959416'
+    type: 'ss'
+    server: 'waic.pro.main.sys-metric-report.com'
+    port: 28014
+    cipher: 'chacha20-ietf-poly1305'
+    alterId: 0
+    tls: true
+    skip-cert-verify: true
+    password: 'abc62f00-95a8-4c2e-a85d-36a2cdc977da'
     _poolOnly: true
 proxy-groups:
   - name: 'COUNTRY'
     type: 'select'
     proxies:
       - 'DIRECT'
-      - 'US · United States'
-      - 'JP · Japan'
+      - 'GB · United Kingdom'
       - 'DE · Germany'
       - 'FR · France'
-  - name: 'US · United States'
+      - 'NL · Netherlands'
+  - name: 'GB · United Kingdom'
     type: 'url-test'
     url: 'https://www.google.com/generate_204'
     interval: 300
     tolerance: 100
     lazy: false
     proxies:
-      - '🇺🇸US_322|93KB/s|M002-260618 [a41d3b7a0170]'
-  - name: 'JP · Japan'
-    type: 'url-test'
-    url: 'https://www.google.com/generate_204'
-    interval: 300
-    tolerance: 100
-    lazy: false
-    proxies:
-      - '🇯🇵JP_47|93KB/s|M002-260618 [d0c8d4a391d8]'
+      - '020 | 269ms | 个人 🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
   - name: 'DE · Germany'
     type: 'url-test'
     url: 'https://www.google.com/generate_204'
@@ -114,7 +265,7 @@ proxy-groups:
     tolerance: 100
     lazy: false
     proxies:
-      - '🇩🇪DE_83|1.0MB/s|A004-260618 [6c16d1f416bd]'
+      - '🇩🇪DE_6|3.2MB/s'
   - name: 'FR · France'
     type: 'url-test'
     url: 'https://www.google.com/generate_204'
@@ -122,6 +273,14 @@ proxy-groups:
     tolerance: 100
     lazy: false
     proxies:
-      - '🇫🇷FR_499|696KB/s|M002-260618 [95f54bbdb169]'
+      - '032 | 309ms | 个人 🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
+  - name: 'NL · Netherlands'
+    type: 'url-test'
+    url: 'https://www.google.com/generate_204'
+    interval: 300
+    tolerance: 100
+    lazy: false
+    proxies:
+      - '021 | 271ms | 个人 🇳🇱[www.v2nodes.com] ss-NL-1614...'
 rules:
   - 'MATCH,COUNTRY'
