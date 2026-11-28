@@ -51,12 +51,26 @@ proxies:
     type: 'http'
     udp: true
     _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] ID - zhuhai.uk'
+  - name: '[zhuhaiuk-free-nodes] SG - zhuhai.uk 02'
     type: 'http'
-    server: '103.86.117.202'
+    server: '154.26.139.24'
     port: 443
     tls: true
     skip-cert-verify: true
+    _poolOnly: true
+  - name: '巴西 003'
+    type: 'vless'
+    network: 'grpc'
+    server: '201.51.12.98'
+    port: 443
+    uuid: '38308ff1-5aa9-494f-a25a-0f2870d56b3e'
+    servername: 'vps3.nemnogogo.com'
+    tls: true
+    udp: true
+    client-fingerprint: 'firefox'
+    grpc-opts:
+      grpc-mode: 'gun'
+      grpc-service-name: 'mobile.api.Event'
     _poolOnly: true
 proxy-groups:
   - name: 'PROXY'
@@ -64,14 +78,14 @@ proxy-groups:
     proxies:
       - '[ermaozi-subscribe] 🇩🇪DE_2|1017KB/s'
       - '[cbusifabcap-clashmeta] ❓Other_23|318KB/s|R002-260618'
-      - '[zhuhaiuk-free-nodes] ID - zhuhai.uk'
+      - '[zhuhaiuk-free-nodes] SG - zhuhai.uk 02'
       - 'DIRECT'
   - name: 'CHATGPT'
     type: 'select'
     proxies:
-      - '[cbusifabcap-clashmeta] ❓Other_23|318KB/s|R002-260618'
       - '[ermaozi-subscribe] 🇩🇪DE_2|1017KB/s'
-      - '[zhuhaiuk-free-nodes] ID - zhuhai.uk'
+      - '[cbusifabcap-clashmeta] ❓Other_23|318KB/s|R002-260618'
+      - '巴西 003'
   - name: 'STICKY'
     type: 'select'
     proxies:
