@@ -394,6 +394,16 @@ proxies:
     sni: 'fan.587475.xyz'
     skip-cert-verify: false
     _poolOnly: true
+  - name: '🇳🇱NL_126|1.9MB/s|P002-260618 [64363aa77890]'
+    password: 'None'
+    port: 443
+    server: '5.255.118.82'
+    skip-cert-verify: true
+    sub_tag: 'P002-260618'
+    tls: true
+    type: 'http'
+    udp: true
+    _poolOnly: true
   - name: '🇳🇱NL_125|1.1MB/s|R002-260618 [fa52015dee35]'
     port: 443
     server: '5.255.118.82'
@@ -447,15 +457,6 @@ proxies:
     server: '216.107.139.82'
     skip-cert-verify: true
     sni: '991cc80f13caf81d3426ddebb2da7f49-92ff472ddc24e5b7.apache-iv.com'
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_11|243KB/s|R002-260618'
-    port: 6103
-    server: '87.98.174.157'
-    skip-cert-verify: true
     sub_tag: 'R002-260618'
     tls: true
     type: 'http'
@@ -765,14 +766,6 @@ proxies:
     type: 'http'
     udp: true
     _poolOnly: true
-  - name: '[share-daily-node] US-HTTP-10'
-    type: 'http'
-    server: '162.244.227.36'
-    port: 443
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
   - name: '[ermaozi-subscribe] IE_speednode_0010'
     port: 443
     server: '18.200.158.139'
@@ -859,15 +852,6 @@ proxies:
   - name: '🇷🇺RU_16|539KB/s|R002-260618 01'
     port: 443
     server: '178.219.43.226'
-    skip-cert-verify: true
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - name: '🇫🇷FR_2082|911KB/s|R002-260618 01'
-    port: 8090
-    server: '83.206.1.225'
     skip-cert-verify: true
     sub_tag: 'R002-260618'
     tls: true
@@ -985,15 +969,6 @@ proxies:
     type: 'http'
     udp: true
     _poolOnly: true
-  - name: '🇺🇸US_422|607KB/s|P002-260618 01'
-    port: 8443
-    server: '45.150.164.18'
-    skip-cert-verify: true
-    sub_tag: 'P002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
   - name: '[cbusifabcap-clashmeta] 🇨🇦CA_15|695KB/s|R002-260618'
     port: 443
     server: '142.44.210.129'
@@ -1034,13 +1009,6 @@ proxies:
     type: 'http'
     username: ''
     udp: true
-    _poolOnly: true
-  - name: 'FR - zhuhai.uk'
-    type: 'http'
-    server: '31.32.19.111'
-    port: 8081
-    tls: true
-    skip-cert-verify: true
     _poolOnly: true
   - name: '🇱🇻LV_9|2.4MB/s|K001-260618 [e8d4b41ce864]'
     password: 'None'
@@ -1274,6 +1242,13 @@ proxies:
     type: 'http'
     udp: true
     _poolOnly: true
+  - type: 'ss'
+    name: '🇳🇿 新西兰 V2CROSS.COM'
+    server: '202.50.253.63'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    _poolOnly: true
   - name: '[0.01MB/s][726ms] [freeSub#393] D🔴🇭🇰[🎬📺🎭🎪]_dokng.com_d85a9'
     password: null
     port: 443
@@ -1462,6 +1437,21 @@ proxies:
     tls: true
     skip-cert-verify: true
     _poolOnly: true
+  - name: '[zhuhaiuk-free-nodes] US - zhuhai.uk 10'
+    type: 'http'
+    server: '137.175.22.45'
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    _poolOnly: true
+  - name: '[zhuhaiuk-free-nodes] US - zhuhai.uk 15'
+    type: 'http'
+    server: '137.175.22.52'
+    port: 443
+    tls: true
+    sni: '137.175.22.52'
+    skip-cert-verify: true
+    _poolOnly: true
   - name: '[zhuhaiuk-free-nodes] IT - zhuhai.uk 04'
     type: 'http'
     server: '109.116.41.154'
@@ -1614,6 +1604,23 @@ proxies:
     type: 'http'
     udp: true
     _poolOnly: true
+  - name: '[zhuhaiuk-free-nodes] US - zhuhai.uk 13'
+    type: 'http'
+    server: '137.175.22.120'
+    port: 443
+    tls: true
+    sni: '137.175.22.120'
+    skip-cert-verify: true
+    _poolOnly: true
+  - name: '[cbusifabcap-clashmeta] ❓Other_26|168KB/s|R002-260618'
+    port: 443
+    server: '137.175.22.16'
+    skip-cert-verify: true
+    sub_tag: 'R002-260618'
+    tls: true
+    type: 'http'
+    udp: true
+    _poolOnly: true
   - name: '[share-daily-node] SG-HTTP-09'
     type: 'http'
     server: '154.26.138.233'
@@ -1726,17 +1733,6 @@ proxies:
     tls: true
     skip-cert-verify: true
     _poolOnly: true
-  - type: 'vless'
-    name: '@SylphNet | 1405-09-01 #171'
-    server: 'vps3.nemnogogo.com'
-    port: 443
-    tls: true
-    uuid: '38308ff1-5aa9-494f-a25a-0f2870d56b3e'
-    network: 'grpc'
-    sni: 'vps3.nemnogogo.com'
-    grpc-opts:
-      grpc-service-name: 'mobile.api.Event'
-    _poolOnly: true
   - name: '[VLESS] 🇺🇸 🇺🇸US(AzadNet.t.me) 133'
     server: '13.141.36.10'
     port: 443
@@ -1808,15 +1804,6 @@ proxies:
     grpc-opts:
       grpc-service-name: '5b79e8a94241'
     _poolOnly: true
-  - name: '🇺🇸US_295|230KB/s|R002-260618 [b04d1f18858c]'
-    port: 443
-    server: '137.175.77.35'
-    skip-cert-verify: true
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
   - name: '🇩🇪DE_110|6.7MB/s|P002-260618 [3b421a43fbd6]'
     password: 'None'
     port: 443
@@ -1874,19 +1861,6 @@ proxies:
     type: 'http'
     username: ''
     udp: true
-    _poolOnly: true
-  - name: 'ZZ · VLESS · clashstair · C7620611'
-    type: 'vless'
-    server: '196.245.52.187'
-    port: 443
-    reality-opts:
-      public-key: 'UoS8qZ74hP_ECcncCz55lzvlcVss3R7VA0WYZE0YQCY'
-      short-id: 'ba2a3dce62b99092'
-    uuid: 'cda0862a-0f87-4be9-8ed8-1d0c9e382839'
-    udp: true
-    tls: true
-    servername: '04535dt.us8.h1clayd.click'
-    client-fingerprint: 'firefox'
     _poolOnly: true
   - name: 'NZ · SS · ts-sf-clash · 80A5B442'
     type: 'ss'
@@ -1959,25 +1933,6 @@ proxies:
     reality-opts:
       public-key: 'l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs'
       short-id: '361d0dd59c70516f'
-    _poolOnly: true
-  - type: 'vless'
-    name: '塞舌尔(mibei77.com 米贝节点分享)-source-195a1d844a513b7e'
-    server: '196.245.52.183'
-    port: 443
-    uuid: 'cda0862a-0f87-4be9-8ed8-1d0c9e382839'
-    udp: true
-    tls: true
-    servername: 'e60833x.nl7.h1clayd.click'
-    sni: 'e60833x.nl7.h1clayd.click'
-    skip-cert-verify: false
-    client-fingerprint: 'firefox'
-    reality-opts:
-      public-key: 'jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q'
-      short-id: '2d2598d60447a967'
-    network: 'xhttp'
-    xhttp-opts:
-      path: '/d20896a4ce30'
-      mode: 'auto'
     _poolOnly: true
   - name: '🇺🇸US_40|732KB/s|K001-260618 [569c66c77b5f]'
     password: 'None'
@@ -2089,21 +2044,6 @@ proxies:
     username: 'null'
     x-toolall-mihomo: true
     _poolOnly: true
-  - name: '🇩🇪 德国 | DEU 3-source-9c70813814da4008'
-    server: '196.196.148.76'
-    port: 443
-    type: 'vless'
-    uuid: '4201786b-d99b-4147-a5f0-20d47acddb81'
-    tls: true
-    flow: 'xtls-rprx-vision'
-    reality-opts:
-      public-key: 'VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA'
-      short-id: '8d0d0679f42ffd98'
-    servername: '8a2e72t.nl20.h1clayd.shop'
-    client-fingerprint: 'firefox'
-    network: 'tcp'
-    udp: true
-    _poolOnly: true
   - name: '🇳🇱 荷兰 | NLD 6'
     server: '79.182.39.135'
     port: 443
@@ -2174,4 +2114,14 @@ proxies:
       grpc-service-name: 'mobile.api.Event'
     skip-cert-verify: true
     tfo: false
+    _poolOnly: true
+  - name: 'US · HTTP · clashmeta · 8CB87775'
+    type: 'http'
+    server: '38.247.141.135'
+    port: 443
+    skip-cert-verify: true
+    tls: true
+    udp: true
+    username: 'null'
+    password: 'null'
     _poolOnly: true

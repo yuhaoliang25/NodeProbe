@@ -51,12 +51,14 @@ proxies:
     type: 'http'
     udp: true
     _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] SG - zhuhai.uk 02'
-    type: 'http'
-    server: '154.26.139.24'
+  - name: '🇮🇩ID_3|367KB/s|R002-260618 [ec91e15d058c]'
     port: 443
-    tls: true
+    server: '103.86.116.118'
     skip-cert-verify: true
+    sub_tag: 'R002-260618'
+    tls: true
+    type: 'http'
+    udp: true
     _poolOnly: true
   - name: '巴西 003'
     type: 'vless'
@@ -78,13 +80,13 @@ proxy-groups:
     proxies:
       - '[ermaozi-subscribe] 🇩🇪DE_2|1017KB/s'
       - '[cbusifabcap-clashmeta] ❓Other_23|318KB/s|R002-260618'
-      - '[zhuhaiuk-free-nodes] SG - zhuhai.uk 02'
+      - '🇮🇩ID_3|367KB/s|R002-260618 [ec91e15d058c]'
       - 'DIRECT'
   - name: 'CHATGPT'
     type: 'select'
     proxies:
-      - '[ermaozi-subscribe] 🇩🇪DE_2|1017KB/s'
       - '[cbusifabcap-clashmeta] ❓Other_23|318KB/s|R002-260618'
+      - '[ermaozi-subscribe] 🇩🇪DE_2|1017KB/s'
       - '巴西 003'
   - name: 'STICKY'
     type: 'select'
