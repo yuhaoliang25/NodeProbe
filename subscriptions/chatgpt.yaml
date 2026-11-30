@@ -15,10 +15,17 @@ proxies:
     type: 'http'
     udp: true
     _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] ID - zhuhai.uk'
-    type: 'http'
-    server: '103.86.117.202'
+  - name: '巴西 003'
+    type: 'vless'
+    network: 'grpc'
+    server: '201.51.12.98'
     port: 443
+    uuid: '38308ff1-5aa9-494f-a25a-0f2870d56b3e'
+    servername: 'vps3.nemnogogo.com'
     tls: true
-    skip-cert-verify: true
+    udp: true
+    client-fingerprint: 'firefox'
+    grpc-opts:
+      grpc-mode: 'gun'
+      grpc-service-name: 'mobile.api.Event'
     _poolOnly: true

@@ -404,15 +404,6 @@ proxies:
     type: 'http'
     udp: true
     _poolOnly: true
-  - name: '🇳🇱NL_125|1.1MB/s|R002-260618 [fa52015dee35]'
-    port: 443
-    server: '5.255.118.82'
-    skip-cert-verify: true
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
   - name: '🇳🇱NL_143|411KB/s|R002-260618 [212db84ab5aa]'
     port: 443
     server: '103.97.88.154'
@@ -885,15 +876,6 @@ proxies:
   - name: '🇫🇷FR_2082|911KB/s|R002-260618 01'
     port: 8090
     server: '83.206.1.225'
-    skip-cert-verify: true
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - name: '🇫🇷FR_2239|1.0MB/s|R002-260618 01'
-    port: 8090
-    server: '217.181.201.254'
     skip-cert-verify: true
     sub_tag: 'R002-260618'
     tls: true
@@ -1445,13 +1427,6 @@ proxies:
     username: 'null'
     udp: true
     _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] KR - zhuhai.uk'
-    type: 'http'
-    server: '152.69.230.221'
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
   - name: '[share-daily-node] SG-HTTP-06'
     type: 'http'
     server: '185.250.38.135'
@@ -1620,13 +1595,6 @@ proxies:
     tls: true
     skip-cert-verify: true
     _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] SG - zhuhai.uk 03'
-    type: 'http'
-    server: '213.35.107.110'
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
   - name: '[share-daily-node] SG-HTTP-16'
     type: 'http'
     server: '154.26.138.241'
@@ -1642,16 +1610,6 @@ proxies:
     udp: true
     tls: true
     skip-cert-verify: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_57|247KB/s|P002-260618'
-    password: 'None'
-    port: 443
-    server: '129.153.93.183'
-    skip-cert-verify: true
-    sub_tag: 'P002-260618'
-    tls: true
-    type: 'http'
-    udp: true
     _poolOnly: true
   - name: '[zhuhaiuk-free-nodes] US - zhuhai.uk 13'
     type: 'http'
@@ -1758,29 +1716,6 @@ proxies:
     grpc-opts:
       grpc-mode: 'gun'
       grpc-service-name: 'mobile.api.Event'
-    _poolOnly: true
-  - name: '巴西 003'
-    type: 'vless'
-    network: 'grpc'
-    server: '201.51.12.98'
-    port: 443
-    uuid: '38308ff1-5aa9-494f-a25a-0f2870d56b3e'
-    servername: 'vps3.nemnogogo.com'
-    tls: true
-    udp: true
-    client-fingerprint: 'firefox'
-    grpc-opts:
-      grpc-mode: 'gun'
-      grpc-service-name: 'mobile.api.Event'
-    _poolOnly: true
-  - name: '[217.1ms +/-2ms] http-usgp1-cdn-route.couldfl(…)'
-    server: 'usgp1-cdn-route.couldflare-cdn.com'
-    port: 443
-    type: 'http'
-    username: 'mrwdfNTD8M79LCukCieldrqZWqs='
-    password: 'exaxgqkKkd0TAMrCxeonWg=='
-    tls: true
-    skip-cert-verify: true
     _poolOnly: true
   - name: '[VLESS] 🇺🇸 🇺🇸US(AzadNet.t.me) 133'
     server: '13.141.36.10'

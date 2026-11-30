@@ -15,10 +15,11 @@ proxies:
     type: 'http'
     udp: true
     _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] ID - zhuhai.uk'
-    type: 'http'
-    server: '103.86.117.202'
+  - name: '[ermaozi-subscribe] 🇩🇪DE_1|2.5MB/s'
     port: 443
-    tls: true
+    server: '172.64.68.89'
     skip-cert-verify: true
+    sni: '172.64.68.89'
+    tls: true
+    type: 'http'
     _poolOnly: true
