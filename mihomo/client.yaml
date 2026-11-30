@@ -69,8 +69,8 @@ proxy-groups:
   - name: 'CHATGPT'
     type: 'select'
     proxies:
-      - '[cbusifabcap-clashmeta] ❓Other_23|318KB/s|R002-260618'
       - '[ermaozi-subscribe] 🇩🇪DE_2|1017KB/s'
+      - '[cbusifabcap-clashmeta] ❓Other_23|318KB/s|R002-260618'
       - '[zhuhaiuk-free-nodes] ID - zhuhai.uk'
   - name: 'STICKY'
     type: 'select'

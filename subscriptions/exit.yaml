@@ -917,6 +917,15 @@ proxies:
     tls: true
     skip-cert-verify: true
     _poolOnly: true
+  - name: '[cbusifabcap-clashmeta] ❓OtherT1_1|342KB/s|R002-260618'
+    port: 8443
+    server: '45.142.141.5'
+    skip-cert-verify: true
+    sub_tag: 'R002-260618'
+    tls: true
+    type: 'http'
+    udp: true
+    _poolOnly: true
   - name: '🇺🇸US_210|310KB/s|R002-260618 [83c31957de44]'
     port: 443
     server: '137.175.22.40'
@@ -983,6 +992,15 @@ proxies:
     port: 8443
     tls: true
     skip-cert-verify: true
+    _poolOnly: true
+  - name: '🇺🇸US_294|239KB/s|R002-260618 [bbd4ccc22867]'
+    port: 443
+    server: '38.28.185.205'
+    skip-cert-verify: true
+    sub_tag: 'R002-260618'
+    tls: true
+    type: 'http'
+    udp: true
     _poolOnly: true
   - name: '🇺🇸US_211|174KB/s|R002-260618 [9862f21df803]'
     port: 443
@@ -1932,22 +1950,6 @@ proxies:
     sni: 'usgp1-cdn-route.couldflare-cdn.com'
     username: 'mrwdfNTD8M79LCukCieldrqZWqs='
     password: 'exaxgqkKkd0TAMrCxeonWg=='
-    _poolOnly: true
-  - type: 'vless'
-    name: '尼日利亚(mibei77.com 米贝节点分享)'
-    server: '196.196.149.81'
-    port: 443
-    uuid: '4201786b-d99b-4147-a5f0-20d47acddb81'
-    flow: 'xtls-rprx-vision'
-    udp: true
-    tls: true
-    servername: '7aa271t.es1.h1clayd.click'
-    sni: '7aa271t.es1.h1clayd.click'
-    skip-cert-verify: false
-    client-fingerprint: 'firefox'
-    reality-opts:
-      public-key: 'ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE'
-      short-id: '42426c882c5fcd41'
     _poolOnly: true
   - name: '❓Other_99|210KB/s [fe68ba92b4d7]'
     password: 'null'
