@@ -1,19 +1,14 @@
 proxies:
-  - name: '[ermaozi-subscribe] 🇩🇪DE_2|1017KB/s'
-    port: 443
-    server: '172.64.69.89'
-    skip-cert-verify: true
-    tls: true
-    type: 'http'
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_23|318KB/s|R002-260618'
+  - name: '[ermaozi-subscribe] 🇩🇪DE_2|1.3MB/s|P002-260618'
+    password: 'None'
     port: 443
     server: '172.64.68.89'
     skip-cert-verify: true
-    sub_tag: 'R002-260618'
+    sub_tag: 'P002-260618'
     tls: true
     type: 'http'
     udp: true
+    x-toolall-mihomo: true
     _poolOnly: true
   - name: '[ermaozi-subscribe] 🇩🇪DE_1|2.5MB/s'
     port: 443
@@ -22,4 +17,13 @@ proxies:
     sni: '172.64.68.89'
     tls: true
     type: 'http'
+    _poolOnly: true
+  - name: '[ermaozi-subscribe] 🇩🇪DE_5|1.0MB/s'
+    password: 'null'
+    port: 443
+    server: '172.64.69.89'
+    skip-cert-verify: true
+    tls: true
+    type: 'http'
+    username: 'null'
     _poolOnly: true
