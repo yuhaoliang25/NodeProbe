@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-01T23:56:05.684Z",
+  "generatedAt": "2026-12-02T22:01:29.720Z",
   "maxPaths": 3,
   "counts": {
-    "eligibleExits": 223,
-    "chatgptEligibleExits": 285,
+    "eligibleExits": 220,
+    "chatgptEligibleExits": 281,
     "chatgptSelectedPaths": 3,
     "chatgptIncumbentPaths": 3,
     "selectedPaths": 3,
@@ -25,61 +25,61 @@
   "paths": [
     {
       "kind": "exit",
+      "endpointId": "40ec417d73cc9f96",
+      "name": "[ermaozi-subscribe] 🇩🇪DE_2|1.3MB/s|P002-260618",
+      "score": 2006.4192710051166,
+      "recentSuccessRate": 1,
+      "lifetimeSuccessRate": 1,
+      "observedRuns": 105,
+      "p95LatencyMs": 534,
+      "speedMbps": 26.64584737791539
+    },
+    {
+      "kind": "exit",
       "endpointId": "a3f6417c87a3f816",
       "name": "[ermaozi-subscribe] 🇩🇪DE_2|1017KB/s",
-      "score": 2011.4733275574813,
+      "score": 2002.0408374921803,
       "recentSuccessRate": 1,
-      "lifetimeSuccessRate": 0.9983235540653814,
-      "observedRuns": 1193,
-      "p95LatencyMs": 528,
-      "speedMbps": 28.018366038938527
+      "lifetimeSuccessRate": 0.9983805668016195,
+      "observedRuns": 1235,
+      "p95LatencyMs": 530,
+      "speedMbps": 25.75769478934713
     },
     {
       "kind": "exit",
       "endpointId": "42b92fd19e27c47a",
       "name": "[cbusifabcap-clashmeta] ❓Other_23|318KB/s|R002-260618",
-      "score": 2003.721270742338,
+      "score": 2001.1595968838074,
       "recentSuccessRate": 1,
-      "lifetimeSuccessRate": 0.9969488939740656,
-      "observedRuns": 1311,
-      "p95LatencyMs": 536,
-      "speedMbps": 26.390150667967703
-    },
-    {
-      "kind": "exit",
-      "endpointId": "40ec417d73cc9f96",
-      "name": "[ermaozi-subscribe] 🇩🇪DE_2|1.3MB/s|P002-260618",
-      "score": 2003.6671297552875,
-      "recentSuccessRate": 1,
-      "lifetimeSuccessRate": 1,
-      "observedRuns": 65,
-      "p95LatencyMs": 534,
-      "speedMbps": 25.99441639935742
+      "lifetimeSuccessRate": 0.997039230199852,
+      "observedRuns": 1351,
+      "p95LatencyMs": 535,
+      "speedMbps": 25.766837178711697
     }
   ],
   "chatgptPaths": [
     {
       "kind": "chatgpt-incumbent",
-      "endpointId": "a3f6417c87a3f816",
-      "name": "[ermaozi-subscribe] 🇩🇪DE_2|1017KB/s",
-      "score": 2011.4733275574813,
-      "chatgptScore": 1187.7834157233983,
-      "chatgptSuccessRate": 1
-    },
-    {
-      "kind": "chatgpt-incumbent",
       "endpointId": "40ec417d73cc9f96",
       "name": "[ermaozi-subscribe] 🇩🇪DE_2|1.3MB/s|P002-260618",
-      "score": 2003.6671297552875,
-      "chatgptScore": 1183.8688368291164,
+      "score": 2006.4192710051166,
+      "chatgptScore": 1187.1348633134594,
       "chatgptSuccessRate": 1
     },
     {
       "kind": "chatgpt-incumbent",
       "endpointId": "42b92fd19e27c47a",
       "name": "[cbusifabcap-clashmeta] ❓Other_23|318KB/s|R002-260618",
-      "score": 2003.721270742338,
-      "chatgptScore": 1178.9337794541198,
+      "score": 2001.1595968838074,
+      "chatgptScore": 1186.8856215844778,
+      "chatgptSuccessRate": 1
+    },
+    {
+      "kind": "chatgpt-incumbent",
+      "endpointId": "a3f6417c87a3f816",
+      "name": "[ermaozi-subscribe] 🇩🇪DE_2|1017KB/s",
+      "score": 2002.0408374921803,
+      "chatgptScore": 1186.828228892132,
       "chatgptSuccessRate": 1
     }
   ]
