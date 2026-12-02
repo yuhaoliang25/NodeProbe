@@ -404,6 +404,15 @@ proxies:
     type: 'http'
     udp: true
     _poolOnly: true
+  - name: '🇳🇱NL_125|1.1MB/s|R002-260618 [fa52015dee35]'
+    port: 443
+    server: '5.255.118.82'
+    skip-cert-verify: true
+    sub_tag: 'R002-260618'
+    tls: true
+    type: 'http'
+    udp: true
+    _poolOnly: true
   - name: '🇳🇱NL_143|411KB/s|R002-260618 [212db84ab5aa]'
     port: 443
     server: '103.97.88.154'
@@ -544,13 +553,6 @@ proxies:
     type: 'http'
     username: 'null'
     udp: true
-    _poolOnly: true
-  - type: 'ss'
-    name: '🇳🇿 新西兰 V2CROSS.COM-ceabb7d7f9a91666'
-    server: '202.50.253.72'
-    port: 19999
-    cipher: 'aes-256-gcm'
-    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
     _poolOnly: true
   - name: 'IT - zhuhai.uk'
     type: 'ss'
@@ -788,6 +790,15 @@ proxies:
     type: 'http'
     udp: true
     _poolOnly: true
+  - name: '🇺🇸US_493|596KB/s|R002-260618 01'
+    port: 8090
+    server: '184.188.139.2'
+    skip-cert-verify: true
+    sub_tag: 'R002-260618'
+    tls: true
+    type: 'http'
+    udp: true
+    _poolOnly: true
   - name: 'NL - zhuhai.uk'
     type: 'http'
     server: '89.150.35.94'
@@ -955,6 +966,17 @@ proxies:
     sub_tag: 'R002-260618'
     tls: true
     type: 'http'
+    udp: true
+    _poolOnly: true
+  - name: '🇺🇸US_494|762KB/s|R002-260618 01'
+    password: 'e1dee7c0-cff7-11eb-a8bf-f23c91cfbbc9'
+    port: 443
+    server: '5446dfd3-tcxds0-tdd7ea-19xg1.sj.oshuawei.com'
+    sni: '5446dfd3-tcxds0-tdd7ea-19xg1.sj.oshuawei.com'
+    sub_tag: 'R002-260618'
+    tls: true
+    type: 'http'
+    username: 'e1dee7c0-cff7-11eb-a8bf-f23c91cfbbc9'
     udp: true
     _poolOnly: true
   - name: '[zhuhaiuk-free-nodes] SE - zhuhai.uk 02'
@@ -1709,66 +1731,6 @@ proxies:
     username: ''
     udp: true
     _poolOnly: true
-  - name: '巴西 002'
-    type: 'vless'
-    network: 'grpc'
-    server: '201.24.116.192'
-    port: 443
-    uuid: '38308ff1-5aa9-494f-a25a-0f2870d56b3e'
-    servername: 'vps3.nemnogogo.com'
-    tls: true
-    udp: true
-    client-fingerprint: 'firefox'
-    grpc-opts:
-      grpc-mode: 'gun'
-      grpc-service-name: 'mobile.api.Event'
-    _poolOnly: true
-  - name: '巴西 003'
-    type: 'vless'
-    network: 'grpc'
-    server: '201.51.12.98'
-    port: 443
-    uuid: '38308ff1-5aa9-494f-a25a-0f2870d56b3e'
-    servername: 'vps3.nemnogogo.com'
-    tls: true
-    udp: true
-    client-fingerprint: 'firefox'
-    grpc-opts:
-      grpc-mode: 'gun'
-      grpc-service-name: 'mobile.api.Event'
-    _poolOnly: true
-  - name: '[VLESS] 🇺🇸 🇺🇸US(AzadNet.t.me) 133'
-    server: '13.141.36.10'
-    port: 443
-    type: 'vless'
-    tls: true
-    uuid: 'cda0862a-0f87-4be9-8ed8-1d0c9e382839'
-    servername: '5d0319t.nl7.h1clayd.click'
-    host: '5d0319t.nl7.h1clayd.click'
-    reality-opts:
-      public-key: 'l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs'
-      short-id: '361d0dd59c70516f'
-    client-fingerprint: 'random'
-    skip-cert-verify: true
-    tfo: false
-    _poolOnly: true
-  - name: '🇺🇸 美国_02 - v2raydog.com'
-    server: '162.35.101.177'
-    port: 443
-    type: 'vless'
-    udp: true
-    uuid: 'cda0862a-0f87-4be9-8ed8-1d0c9e382839'
-    tls: true
-    skip-cert-verify: true
-    network: 'grpc'
-    reality-opts:
-      public-key: 'cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk'
-      short-id: 'bd8f712209a9c283'
-    servername: '0592efg.us8.h1clayd.click'
-    client-fingerprint: 'edge'
-    grpc-opts:
-      grpc-service-name: '99f2107b03f8'
-    _poolOnly: true
   - name: '🇮🇩ID_1|559KB/s|R002-260618 [1e85b67c9f00]'
     port: 443
     server: '178.248.73.58'
@@ -2119,22 +2081,6 @@ proxies:
     type: 'http'
     udp: true
     x-toolall-mihomo: true
-    _poolOnly: true
-  - name: '[VLESS] 🇷🇺 🆔soskeynet 🔒 VL-GRPC-N/A 🇷🇺 RU 433ms'
-    server: 'leviko-ru0640.shopingggg.ir'
-    port: 443
-    type: 'vless'
-    tls: true
-    uuid: '38308ff1-5aa9-494f-a25a-0f2870d56b3e'
-    servername: 'vps3.nemnogogo.com'
-    alpn:
-      - 'h2'
-    network: 'grpc'
-    grpc-opts:
-      grpc-mode: 'gun'
-      grpc-service-name: 'mobile.api.Event'
-    skip-cert-verify: true
-    tfo: false
     _poolOnly: true
   - name: 'US · HTTP · clashmeta · 8CB87775'
     type: 'http'
