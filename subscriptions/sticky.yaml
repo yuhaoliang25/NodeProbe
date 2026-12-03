@@ -1,8 +1,10 @@
 proxies:
-  - name: '[ermaozi-subscribe] 🇩🇪DE_2|1017KB/s'
+  - name: '[cbusifabcap-clashmeta] ❓Other_23|318KB/s|R002-260618'
     port: 443
-    server: '172.64.69.89'
+    server: '172.64.68.89'
     skip-cert-verify: true
+    sub_tag: 'R002-260618'
     tls: true
     type: 'http'
+    udp: true
     _poolOnly: true
