@@ -266,11 +266,11 @@ jobs:
             if(!match){
               console.error(output);
               writeReport(false,output);
-              const duplicateName=output.match(/proxy\\s+(.+?)\\s+is the duplicate name/i);
+              const duplicateName=output.match(/proxy\s+(.+?)\s+is the duplicate name/i);
               if(duplicateName){
                 throw new Error('Mihomo reported duplicate proxy name after preflight normalization: '+duplicateName[1]);
               }
-              const firstMessage=output.split(/\\r?\\n/).map(line=>line.trim()).filter(Boolean).slice(-3).join(' | ');
+              const firstMessage=output.split(/\r?\n/).map(line=>line.trim()).filter(Boolean).slice(-3).join(' | ');
               throw new Error('Mihomo validation failed with a non-index configuration error; no proxy was removed. See mihomo-validation-diagnostics artifact. '+firstMessage);
             }
             const reported=Number(match[1]);
