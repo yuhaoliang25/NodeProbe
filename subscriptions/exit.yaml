@@ -550,27 +550,11 @@ proxies:
     udp: true
     _poolOnly: true
   - type: 'ss'
-    name: '🇺🇸 US美国(mibei77.com 米贝节点分享)-19cfc0530ae0b8cf'
-    server: '202.50.253.45'
-    port: 19999
-    cipher: 'aes-256-gcm'
-    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-    _poolOnly: true
-  - type: 'ss'
     name: '🇺🇸 美国 | USA-64c72d51751402bc'
     server: '202.50.253.99'
     port: 19999
     cipher: 'aes-256-gcm'
     password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-    _poolOnly: true
-  - name: '🇺🇸US_253|81KB/s|R002-260618 [39215ca34ddc]'
-    port: 443
-    server: '137.175.22.72'
-    skip-cert-verify: true
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
     _poolOnly: true
   - name: '🇺🇸US_199|149KB/s|R002-260618 [f680b3bec0ff]'
     port: 443
@@ -749,21 +733,6 @@ proxies:
     tls: true
     type: 'http'
     udp: true
-    _poolOnly: true
-  - name: '[ermaozi-subscribe] IE_speednode_0013'
-    port: 443
-    server: '34.249.214.108'
-    skip-cert-verify: true
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - name: 'NL - zhuhai.uk'
-    type: 'http'
-    server: '89.150.35.94'
-    port: 443
-    tls: true
-    skip-cert-verify: true
     _poolOnly: true
   - name: '🇩🇪DE_21|7.1MB/s|R002-260618 [7ec6ac94817b]'
     port: 443
@@ -1196,15 +1165,6 @@ proxies:
     tls: true
     skip-cert-verify: true
     _poolOnly: true
-  - name: '🇮🇳IN_50|341KB/s|R002-260618 01'
-    port: 443
-    server: '110.173.188.221'
-    skip-cert-verify: true
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
   - name: '🇺🇸US_417|185KB/s|R002-260618 01'
     port: 443
     server: '38.28.185.222'
@@ -1251,6 +1211,17 @@ proxies:
     tls: true
     type: 'http'
     username: null
+    _poolOnly: true
+  - name: '[ermaozi-subscribe] 🇩🇪DE_2|1.3MB/s|P002-260618'
+    password: 'None'
+    port: 443
+    server: '172.64.68.89'
+    skip-cert-verify: true
+    sub_tag: 'P002-260618'
+    tls: true
+    type: 'http'
+    udp: true
+    x-toolall-mihomo: true
     _poolOnly: true
   - name: '[ermaozi-subscribe] 🇩🇪DE_1|2.5MB/s'
     port: 443
@@ -1711,23 +1682,6 @@ proxies:
     servername: '5d0319t.nl7.h1clayd.click'
     client-fingerprint: 'chrome'
     _poolOnly: true
-  - name: '🇳🇱 荷兰_01 - v2raydog.com'
-    server: '196.245.52.183'
-    port: 443
-    type: 'vless'
-    udp: true
-    uuid: 'cda0862a-0f87-4be9-8ed8-1d0c9e382839'
-    tls: true
-    skip-cert-verify: true
-    network: 'grpc'
-    reality-opts:
-      public-key: 'zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE'
-      short-id: '50a749f0eccb628c'
-    servername: '15b171g.nl7.h1clayd.click'
-    client-fingerprint: 'firefox'
-    grpc-opts:
-      grpc-service-name: '5b79e8a94241'
-    _poolOnly: true
   - name: '🇺🇸US_295|230KB/s|R002-260618 [b04d1f18858c]'
     port: 443
     server: '137.175.77.35'
@@ -1991,4 +1945,50 @@ proxies:
     udp: true
     username: 'null'
     password: 'null'
+    _poolOnly: true
+  - name: 'ZZ · VLESS · clashmeta · F10D5D63'
+    type: 'vless'
+    server: '217.60.57.76'
+    port: 8443
+    reality-opts:
+      public-key: '17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM'
+      short-id: 'c41e35299956dfb4'
+    uuid: 'd6f86ea2-e932-4ee8-aa54-e5203d42c173'
+    flow: 'xtls-rprx-vision'
+    udp: true
+    tls: true
+    servername: 'glyphs.larchstatic.com'
+    sni: 'glyphs.larchstatic.com'
+    skip-cert-verify: false
+    client-fingerprint: 'firefox'
+    _poolOnly: true
+  - name: 'ZZ · VLESS · yudou · AA2A2E60'
+    type: 'vless'
+    server: '83.141.70.167'
+    port: 443
+    reality-opts:
+      public-key: 'rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY'
+      short-id: '8b8dd8a1c0c468d3'
+    uuid: '8c0676ea-ac9f-4de5-9c6f-b0de31e38704'
+    flow: 'xtls-rprx-vision'
+    udp: true
+    tls: true
+    servername: 'ch.primarymaster.online'
+    sni: 'ch.primarymaster.online'
+    skip-cert-verify: false
+    client-fingerprint: 'chrome'
+    _poolOnly: true
+  - name: 'ZZ · VLESS · clashstair · E5D2EC6F'
+    type: 'vless'
+    server: '83.141.73.90'
+    port: 443
+    reality-opts:
+      public-key: 'cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w'
+      short-id: '449f801b009f33f4'
+    uuid: 'e894c08a-fecc-46f5-bf03-c95d0274c79d'
+    udp: true
+    tls: true
+    servername: 'e293c7t.us6.h1clayd.click'
+    client-fingerprint: 'firefox'
+    flow: 'xtls-rprx-vision'
     _poolOnly: true
