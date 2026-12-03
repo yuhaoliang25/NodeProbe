@@ -242,7 +242,7 @@ if(normalizedPoolEntries){
  }
  if(poolNamesChanged){
   poolState.nodes=normalizedPoolEntries;
-  fs.writeFileSync(poolFile,JSON.stringify(poolState,null,2)+'\\n');
+  fs.writeFileSync(poolFile,JSON.stringify(poolState,null,2)+'\n');
   console.log('persistent node pool display names normalized:',poolNamesById.size);
  }
 }
