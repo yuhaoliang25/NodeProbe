@@ -1390,3 +1390,19 @@ Regression coverage belongs in the fast preflight suite, including collisions be
 ## CI preflight coverage
 
 The Global workflow's fast preflight must validate every JavaScript source file, including nested shared modules. Do not pass a shell-expanded list of files to a single `node --check` invocation and assume Node checks every path; invoke Node once per file in a shell loop. Keep lint targets aligned with the same source coverage. Regression tests for shared boundary helpers belong in this preflight so failures are caught before source discovery, B2 transfers and network probing.
+
+
+## B2 restore integrity boundary
+
+The B2 state bucket is authoritative memory, not an optional cache. The Global workflow must stop before discovery/build if a required persistent-state download fails or if a restored JSON file is malformed or has an incompatible top-level shape. Do not allow downstream `readJson(..., fallback)` helpers to silently turn a failed restore into an empty asset/history reset.
+
+Required restored state currently includes:
+- source registry and discovery memory;
+- source history, evolution and reputation;
+- Node Pool and discovery queue;
+- health history;
+- stability snapshot and stability history.
+
+The IP geolocation map is a rebuildable cache and may be absent; a malformed local copy is discarded for regeneration. The country-pool report is derived during subscription generation and is not restored; it remains an output that can be uploaded after a successful build.
+
+If the state schema changes, update the restore validator and its regression tests in the same change as the schema migration.
