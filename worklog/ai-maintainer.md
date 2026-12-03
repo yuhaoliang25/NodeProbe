@@ -86,3 +86,16 @@ The preflight now:
 - lints both top-level scripts and shared library modules.
 
 This is a verification-coverage correction, not the direct cause of Run #367. The old workflow did run ESLint on top-level scripts, but nested shared helpers were outside that lint target.
+
+
+## 2026-12-03 — B2 restore must fail closed for authoritative state
+
+A workflow audit found that all 12 B2 restore steps used `continue-on-error: true`. A transient download/authentication failure could therefore be mistaken by downstream scripts for a missing/empty state file; several consumers intentionally fall back to empty objects when parsing fails. If the run later succeeded, that empty state could be uploaded over authoritative B2 memory.
+
+Correction:
+- Required persistent files now fail the workflow immediately when B2 restore fails.
+- A pre-processing validation step parses each required JSON file and checks its top-level schema before discovery or asset maintenance starts.
+- `ip-geolocation.json` remains an optional rebuildable cache; a missing cache warns, and a malformed local cache is discarded for regeneration.
+- `country-pool.json` is generated from current data and is not read by the workflow's business logic, so it is no longer restored. It remains a generated output and is still saved/pruned as before.
+
+This follows the state-storage design distinction between authoritative memory and rebuildable cache. It prevents a restore problem from silently turning into a state reset.
