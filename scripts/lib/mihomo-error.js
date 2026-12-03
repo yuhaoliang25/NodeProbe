@@ -16,14 +16,14 @@ function classifyMihomoError(output) {
     return { type: 'proxy-index', index: Number(indexed[1]), message: indexed[2].trim() };
   }
 
-  const duplicateProxy = text.match(/proxy\s+(.+?)\s+is the duplicate name/i);
-  if (duplicateProxy) {
-    return { type: 'duplicate-proxy-name', name: duplicateProxy[1].trim(), message: duplicateProxy[0] };
-  }
-
   const duplicateGroup = text.match(/proxy group\s+(.+?)\s+is the duplicate name/i);
   if (duplicateGroup) {
     return { type: 'duplicate-proxy-group-name', name: duplicateGroup[1].trim(), message: duplicateGroup[0] };
+  }
+
+  const duplicateProxy = text.match(/proxy\s+(.+?)\s+is the duplicate name/i);
+  if (duplicateProxy) {
+    return { type: 'duplicate-proxy-name', name: duplicateProxy[1].trim(), message: duplicateProxy[0] };
   }
 
   const summary = lastUsefulLine(text);
