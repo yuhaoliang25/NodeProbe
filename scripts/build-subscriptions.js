@@ -382,17 +382,22 @@ console.log('candidate allocation: maintenance',maintenanceSelected.length,
   'limit',candidateLimit,'maintenanceShare',maintenanceShare);
 // DEAD rechecks are a bounded supplemental workload: they never displace
 // normal maintenance or exploration candidates from candidateLimit.
+const explorationSelectedCount=selected.length-maintenanceSelected.length;
+let deadRecheckSelectedCount=0;
 for(const item of deadRechecks.slice(0,deadRecheckLimit)){
  if(selectedIds.has(item.id))continue;
  selected.push(item.proxy);
  selectedIds.add(item.id);
+ deadRecheckSelectedCount++;
 }
 // Nodes observed in this workflow are retained for the later Best/Stable builds.
+let retainedCurrentRunCount=0;
 for(const id of currentRunObserved){
  if(selectedIds.has(id))continue;
  const p=inventoryById.get(id);
  if(!p)continue;
  selected.push(p); selectedIds.add(id);
+ retainedCurrentRunCount++;
 }
 // Dead rechecks are reconstructed directly from persistent state and bypass
 // the inventory merge above. Normalize names once more at the final workload
@@ -722,4 +727,4 @@ fs.writeFileSync('data/source-history.json',JSON.stringify(sourceRuns,null,2));
  console.log('google/stable/best:',google.size,stableOutput.length,bestOutput.length,'persistent stable:',persistentStableIds.size,'historical best:',bestIds.size);
 }catch(e){console.log('health data unavailable; only all.yaml generated:',e.message)}
 fs.writeFileSync('data/candidates.json',JSON.stringify(selected,null,2));
-console.log('workload:','maintenance selected:',Math.min(maintenance.length,candidateLimit),'exploration selected:',Math.max(0,Math.min(exploration.length,Math.max(0,candidateLimit-maintenance.length))),'dead recheck selected:',Math.min(deadRechecks.length,deadRecheckLimit),'total selected:',selected.length,'clean candidates:',clean.length,'maintenance due:',maintenance.length,'exploration available:',exploration.length,'dead rechecks due:',deadRechecks.length,'retained current-run:',currentRunObserved.size,'capacity:',candidateLimit,'dead recheck cap:',deadRecheckLimit);
+console.log('workload:','maintenance selected:',maintenanceSelected.length,'exploration selected:',explorationSelectedCount,'dead recheck selected:',deadRecheckSelectedCount,'retained current-run:',retainedCurrentRunCount,'total selected:',selected.length,'clean candidates:',clean.length,'maintenance due:',maintenance.length,'exploration available:',exploration.length,'dead rechecks due:',deadRechecks.length,'capacity:',candidateLimit,'dead recheck cap:',deadRecheckLimit);
