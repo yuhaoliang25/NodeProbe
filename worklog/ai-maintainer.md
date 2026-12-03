@@ -1,5 +1,7 @@
 # AI maintainer log
 
+> New maintainers: start with [PROJECT_CHARTER.md](../PROJECT_CHARTER.md), [README.md](../README.md), and [AI_INSTRUCTIONS/README.md](../AI_INSTRUCTIONS/README.md). The latter requires reading the current upstream AI Collaboration Framework before work.
+
 ## GitHub Actions run inspection
 
 When diagnosing NodeProbe, the AI maintainer should inspect recent GitHub Actions runs before proposing a code change. The repository's workflow runs are public and recent runs can be queried directly from GitHub Actions.
