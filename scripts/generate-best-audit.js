@@ -58,5 +58,5 @@ for(const r of results){
  if(r.historical.length)for(const x of r.historical)md.push('- '+x.generatedAt+': '+x.successes+'/'+x.rounds+', '+(x.successRate*100).toFixed(1)+'%, avg '+(x.avgLatency??'N/A')+' ms, p95 '+(x.p95Latency??'N/A')+' ms');
  else md.push('- no historical record');
 }
-fs.writeFileSync(OUT+'/best-audit.md',md.join('\\n')+'\\n');
+fs.writeFileSync(OUT+'/best-audit.md',md.join('\n')+'\n');
 console.log('best audit:',results.length,'nodes');
