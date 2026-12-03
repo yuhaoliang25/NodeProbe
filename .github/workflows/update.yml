@@ -143,7 +143,21 @@ jobs:
 
 
       - name: Validate restored persistent state
+        id: validate_state
         run: node scripts/validate-restored-state.js
+
+      # One-time, narrowly scoped migration: validator repairs only the known
+      # literal backslash-n suffix emitted by older queue writers.
+      - name: Persist repaired discovery queue state
+        if: ${{ success() && steps.validate_state.outputs.queue_repaired == 'true' }}
+        uses: backblaze-labs/b2-action@v1
+        with:
+          action: upload
+          application-key-id: ${{ secrets.B2_APPLICATION_KEY_ID }}
+          application-key: ${{ secrets.B2_APPLICATION_KEY }}
+          bucket: nodeprobe
+          source: data/node-discovery-queue.json
+          destination: nodeprobe-state/node-discovery-queue.json
 
       - name: Snapshot B2 download usage
         run: node scripts/b2-usage.js snapshot-downloads data/sources.json data/discovery-state.json data/source-evolution.json data/source-history.json data/source-reputation.json data/node-pool.json data/node-discovery-queue.json data/history.json data/stability.json data/stability-history.json data/ip-geolocation.json
@@ -614,7 +628,7 @@ jobs:
           destination: nodeprobe-state/china/stable.yaml
 
       - name: Prune overwritten B2 state versions
-        if: ${{ !cancelled() }}
+        if: ${{ success() }}
         env:
           B2_APPLICATION_KEY_ID: ${{ secrets.B2_APPLICATION_KEY_ID }}
           B2_APPLICATION_KEY: ${{ secrets.B2_APPLICATION_KEY }}
