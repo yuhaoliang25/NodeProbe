@@ -208,6 +208,18 @@ jobs:
             return x;
           }).filter(x=>x&&x.name):[];
           if (!p.length) throw new Error('data/candidates.json contains no probe candidates');
+          // Defense in depth: normalize names at the exact boundary where the
+          // isolated probe config is assembled, even if an upstream producer
+          // or historical state bypasses the normal candidate builder.
+          const {ensureUniqueProxyNames}=require('./scripts/lib/proxy-names');
+          const nameResult=ensureUniqueProxyNames(p);
+          p.splice(0,p.length,...nameResult.proxies);
+          if(nameResult.collisions.length){
+            console.warn('Probe-config name collisions normalized:',nameResult.collisions.length,
+              JSON.stringify(nameResult.collisions.slice(0,50)));
+          }
+          const uniqueNames=new Set(p.map(x=>x.name));
+          if(uniqueNames.size!==p.length)throw new Error('Probe config preflight failed: proxy names are not unique');
           // Validate only this run's allocated workload, never the full subscription inventory.
           // This is an isolated probe config, not the published client config.
           // Build it inline so CI does not depend on the removed config-template.yaml.
@@ -254,7 +266,12 @@ jobs:
             if(!match){
               console.error(output);
               writeReport(false,output);
-              throw new Error('Mihomo validation failed without an identifiable proxy index');
+              const duplicateName=output.match(/proxy\\s+(.+?)\\s+is the duplicate name/i);
+              if(duplicateName){
+                throw new Error('Mihomo reported duplicate proxy name after preflight normalization: '+duplicateName[1]);
+              }
+              const firstMessage=output.split(/\\r?\\n/).map(line=>line.trim()).filter(Boolean).slice(-3).join(' | ');
+              throw new Error('Mihomo validation failed with a non-index configuration error; no proxy was removed. See mihomo-validation-diagnostics artifact. '+firstMessage);
             }
             const reported=Number(match[1]);
             const proxies=Array.isArray(cfg.proxies)?cfg.proxies:[];
