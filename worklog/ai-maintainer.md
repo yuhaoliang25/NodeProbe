@@ -74,3 +74,15 @@ The first probe should measure China → Node reachability rather than China →
 - Run #367 assembled 1,550 candidates, including 50 DEAD rechecks. The DEAD-recheck path reconstructs proxies directly from persistent pool records and appends them after normal candidate selection. Before this fix, final candidate assembly had no shared name-uniqueness pass after all paths converged.
 - Structural correction: enforce deterministic unique display names at the final candidate boundary; retain a second guard immediately before isolated Mihomo config generation; test collision handling including generated-suffix collisions; and report non-index Mihomo configuration errors explicitly instead of treating them as unidentified proxy-index errors.
 - The duplicate-name error is confirmed. The precise pair of colliding candidate records was not preserved in the old artifact, so attributing the observed pair specifically to a DEAD recheck remains a code-supported root-cause explanation rather than a recovered record-level proof.
+
+
+## 2026-12-03 — Fast-check coverage audit
+
+The original `node --check scripts/*.js` form does not iterate over every expanded filename: Node checks the first script and treats later paths as arguments. The original command also omitted nested `scripts/lib/*.js` modules. The lint command likewise originally covered only top-level scripts.
+
+The preflight now:
+- loops over every `scripts/*.js` and `scripts/lib/*.js` file and invokes `node --check` separately;
+- runs the focused proxy-name and Mihomo-error-classification regression tests;
+- lints both top-level scripts and shared library modules.
+
+This is a verification-coverage correction, not the direct cause of Run #367. The old workflow did run ESLint on top-level scripts, but nested shared helpers were outside that lint target.
