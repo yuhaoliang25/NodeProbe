@@ -13,6 +13,7 @@ NodeProbe discovers public proxy sources, validates and probes candidate endpoin
 
 ## Main workflows
 
+- [NodeProbe CI](.github/workflows/ci.yml): lightweight push / pull-request checks for syntax, regression tests and lint.
 - [Update free nodes](.github/workflows/update.yml): Global source discovery, candidate allocation, validation, probing, pool maintenance and Global subscription generation.
 - [Publish China results](.github/workflows/china.yml): verifies and publishes the latest China-side release from B2.
 
