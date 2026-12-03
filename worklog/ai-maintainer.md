@@ -165,3 +165,6 @@ Verification:
 - NodeProbe CI #14 passed after the audit-report newline fix.
 - NodeProbe CI #15 is running after the fail-closed queue/Node Pool changes; its syntax and regression test step has passed, lint is pending at the time of this note.
 - A full production Update free nodes run is still required to verify the live B2 migration and subsequent pipeline.
+
+
+CI #15 (Run ID `47010402466`, commit `3d4743276f9b549ed93abf57077162db67dcba5a`) has now completed successfully. Locked dependency installation, full syntax/regression checks and lint all passed after the fail-closed queue and Node Pool changes. The full production workflow has not yet been rerun against B2, so the one-time queue migration and its immediate B2 upload remain pending live verification.
