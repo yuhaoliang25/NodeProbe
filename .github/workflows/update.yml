@@ -24,11 +24,12 @@ jobs:
       - run: npm install
       - name: Fast JavaScript checks
         run: npm run check && npm run lint
+      # B2 is authoritative memory: required-state restore failures must stop the run.
+      # Only the rebuildable IP geolocation cache is allowed to degrade.
       - name: Restore persistent state from B2
         run: mkdir -p data
 
       - name: Restore sources.json from B2
-        continue-on-error: true
         uses: backblaze-labs/b2-action@v1
         with:
           action: download
@@ -39,7 +40,6 @@ jobs:
           destination: data/sources.json
 
       - name: Restore discovery-state.json from B2
-        continue-on-error: true
         uses: backblaze-labs/b2-action@v1
         with:
           action: download
@@ -50,7 +50,6 @@ jobs:
           destination: data/discovery-state.json
 
       - name: Restore source-evolution.json from B2
-        continue-on-error: true
         uses: backblaze-labs/b2-action@v1
         with:
           action: download
@@ -61,7 +60,6 @@ jobs:
           destination: data/source-evolution.json
 
       - name: Restore source-history.json from B2
-        continue-on-error: true
         uses: backblaze-labs/b2-action@v1
         with:
           action: download
@@ -72,7 +70,6 @@ jobs:
           destination: data/source-history.json
 
       - name: Restore source-reputation.json from B2
-        continue-on-error: true
         uses: backblaze-labs/b2-action@v1
         with:
           action: download
@@ -83,7 +80,6 @@ jobs:
           destination: data/source-reputation.json
 
       - name: Restore node-pool.json from B2
-        continue-on-error: true
         uses: backblaze-labs/b2-action@v1
         with:
           action: download
@@ -94,7 +90,6 @@ jobs:
           destination: data/node-pool.json
 
       - name: Restore node-discovery-queue.json from B2
-        continue-on-error: true
         uses: backblaze-labs/b2-action@v1
         with:
           action: download
@@ -105,7 +100,6 @@ jobs:
           destination: data/node-discovery-queue.json
 
       - name: Restore history.json from B2
-        continue-on-error: true
         uses: backblaze-labs/b2-action@v1
         with:
           action: download
@@ -116,7 +110,6 @@ jobs:
           destination: data/history.json
 
       - name: Restore stability.json from B2
-        continue-on-error: true
         uses: backblaze-labs/b2-action@v1
         with:
           action: download
@@ -127,7 +120,6 @@ jobs:
           destination: data/stability.json
 
       - name: Restore stability-history.json from B2
-        continue-on-error: true
         uses: backblaze-labs/b2-action@v1
         with:
           action: download
@@ -149,16 +141,8 @@ jobs:
           destination: data/ip-geolocation.json
 
 
-      - name: Restore country-pool.json from B2
-        continue-on-error: true
-        uses: backblaze-labs/b2-action@v1
-        with:
-          action: download
-          application-key-id: ${{ secrets.B2_APPLICATION_KEY_ID }}
-          application-key: ${{ secrets.B2_APPLICATION_KEY }}
-          bucket: nodeprobe
-          source: nodeprobe-state/country-pool.json
-          destination: data/country-pool.json
+      - name: Validate restored persistent state
+        run: node scripts/validate-restored-state.js
 
       - name: Snapshot B2 download usage
         run: node scripts/b2-usage.js snapshot-downloads data/sources.json data/discovery-state.json data/source-evolution.json data/source-history.json data/source-reputation.json data/node-pool.json data/node-discovery-queue.json data/history.json data/stability.json data/stability-history.json data/ip-geolocation.json data/country-pool.json
