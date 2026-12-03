@@ -1,471 +1,100 @@
 proxies:
-  - type: 'vless'
-    name: '🇳🇱NL_10|1.2MB/s-567b146be8a95e59'
-    server: 'vless3.gem-audio2.us.ci'
-    port: 443
-    tls: true
-    uuid: 'f14f0e7d-bcb0-416b-855a-17344b0242b9'
-    network: 'ws'
-    sni: 'vless3.gem-audio2.us.ci'
-    ws-opts:
-      path: '/fp=chrome'
-    endpoint-id: '567b146be8a95e59'
-  - name: 'ZZ · HYSTERIA2 · wzmwayne · 151279E1'
-    type: 'hysteria2'
-    server: '38.76.150.108'
-    port: 36712
-    skip-cert-verify: true
-    sni: ''
-    password: 'AIcYjw5Oc9Rrrr9SGDUBbBIC'
-    endpoint-id: '986d03da66c69e59'
-  - type: 'vless'
-    name: '🇳🇱NL_4|1.3MB/s-db83a97c8c066bd7'
-    server: 'vless2.gem-audio2.us.ci'
-    port: 443
-    tls: true
-    uuid: 'f14f0e7d-bcb0-416b-855a-17344b0242b9'
-    network: 'ws'
-    sni: 'vless2.gem-audio2.us.ci'
-    ws-opts:
-      path: '/fp=chromefp=chrome'
-    endpoint-id: 'db83a97c8c066bd7'
-  - type: 'vless'
-    name: '🇳🇱NL_7|1.3MB/s-8f8f4c313d9358e9'
-    server: '789156.xyz'
-    port: 443
-    tls: true
-    uuid: '5f11c240-89df-494c-9c81-8b619023bb58'
-    network: 'ws'
-    sni: '789156.xyz'
-    ws-opts:
-      path: '/fp=chromefp=chrome'
-      headers:
-        Host: '789156.xyz'
-    endpoint-id: '8f8f4c313d9358e9'
-  - client-fingerprint: 'chrome'
-    name: '🇳🇱NL_7|1.3MB/s'
-    network: 'ws'
-    port: 443
-    server: '789156.xyz'
-    servername: '789156.xyz'
-    tls: true
-    type: 'vless'
-    udp: true
-    uuid: '5f11c240-89df-494c-9c81-8b619023bb58'
-    ws-opts:
-      headers:
-        Host: '789156.xyz'
-        User-Agent: 'Mozilla/5.0 (Linux; Android 7.0; SM-G570M Build/NRD90M) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36'
-      path: '/fp=chrome'
-    xudp: true
-    endpoint-id: '57504f3777dc1fcf'
-  - type: 'vless'
-    name: '🇳🇱NL_6|1.1MB/s-6d47188deef8cfa5'
-    server: '188.114.98.0'
-    port: 443
-    tls: true
-    uuid: 'b69cf773-da16-486e-afce-a45b94f998b3'
-    network: 'ws'
-    sni: 'senflarelink-node-2ott2x.pages.dev'
-    ws-opts:
-      path: '/flow=fp=unsafe'
-      headers:
-        Host: 'senflarelink-node-2ott2x.pages.dev'
-    endpoint-id: '6d47188deef8cfa5'
   - type: 'vmess'
-    name: 'US 🇺🇸 | @Raydikalx | 8C331C'
-    server: '129.146.143.80'
-    port: 48111
-    uuid: 'd4603cc2-e0ee-4651-83f5-1db5b7168177'
-    alterId: 0
-    cipher: 'auto'
-    tls: false
-    sni: '129.146.143.80'
-    network: 'tcp'
-    endpoint-id: '79cc2305456ee3eb'
-  - client-fingerprint: 'chrome'
-    name: '🇺🇸 美国 | USA #5-source-0eebe8f5665b411d'
-    network: 'ws'
-    port: 2083
-    server: 'www.visa.com'
-    servername: 'v4-77j.pages.dev'
-    tls: true
-    type: 'vless'
-    udp: true
-    uuid: 'bf14dc50-e9f2-49fd-8642-620446edeafb'
-    ws-opts:
-      headers:
-        Host: 'v4-77j.pages.dev'
-      path: '/'
-    endpoint-id: '0eebe8f5665b411d'
-  - alpn:
-      - 'http/1.1'
-    client-fingerprint: 'unsafe'
-    name: '🇳🇱NL_6|1.1MB/s'
-    network: 'ws'
-    port: 443
-    server: '188.114.98.0'
-    servername: 'senflarelink-node-2ott2x.pages.dev'
-    tls: true
-    type: 'vless'
-    udp: true
-    uuid: 'b69cf773-da16-486e-afce-a45b94f998b3'
-    ws-opts:
-      headers:
-        Host: 'senflarelink-node-2ott2x.pages.dev'
-        User-Agent: 'Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/32.0.1700.107 Safari/537.36'
-      path: '/flow='
-    xudp: true
-    endpoint-id: 'ea035e0a8bf44afd'
-  - client-fingerprint: 'chrome'
-    name: '🇳🇱NL_10|1.2MB/s'
-    network: 'ws'
-    port: 443
-    server: 'vless3.gem-audio2.us.ci'
-    servername: 'vless3.gem-audio2.us.ci'
-    tls: true
-    type: 'vless'
-    udp: true
-    uuid: 'f14f0e7d-bcb0-416b-855a-17344b0242b9'
-    ws-opts:
-      headers:
-        Host: ''
-        User-Agent: 'Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36'
-      path: '/'
-    xudp: true
-    endpoint-id: '16121e1d0ebfb138'
-  - type: 'vmess'
-    name: 'US 🇺🇸 | @Raydikalx | 452ED5'
-    server: '129.146.77.248'
-    port: 39495
-    uuid: 'f836c736-87fc-4fde-aabc-00857ecdff3e'
-    alterId: 0
-    cipher: 'auto'
-    tls: false
-    network: 'ws'
-    ws-opts:
-      path: '/cctv13.m3u8'
-      headers:
-        Host: 'none'
-    endpoint-id: '6b66ed88a0da3b7e'
-  - type: 'vless'
-    name: '🇺🇸 美国 | USA #5-88689db226174e32'
-    server: 'www.visa.com'
-    port: 2083
-    tls: true
-    uuid: 'bf14dc50-e9f2-49fd-8642-620446edeafb'
-    network: 'ws'
-    sni: 'v4-77j.pages.dev'
-    ws-opts:
-      path: '/fp=chrome'
-      headers:
-        Host: 'v4-77j.pages.dev'
-    endpoint-id: '88689db226174e32'
-  - client-fingerprint: 'chrome'
-    name: '🇳🇱NL_4|1.3MB/s'
-    network: 'ws'
-    port: 443
-    server: 'vless2.gem-audio2.us.ci'
-    servername: 'vless2.gem-audio2.us.ci'
-    tls: true
-    type: 'vless'
-    udp: true
-    uuid: 'f14f0e7d-bcb0-416b-855a-17344b0242b9'
-    ws-opts:
-      headers:
-        Host: ''
-        User-Agent: 'Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/66.0.3359.117 Safari/537.36'
-      path: '/fp=chrome'
-    xudp: true
-    endpoint-id: 'd143102018166780'
-  - name: 'ZZ · HYSTERIA2 · wzmwayne · 3370D942'
-    type: 'hysteria2'
-    server: '38.76.150.108'
-    port: 36712
-    skip-cert-verify: true
-    sni: 'off'
-    password: 'AIcYjw5Oc9Rrrr9SGDUBbBIC'
-    endpoint-id: '9a39e6accd01e8e2'
-  - name: '🇺🇸 United States 156'
-    type: 'hysteria2'
-    server: '206.189.229.48'
-    port: 443
-    password: 'YV1sd3tfCZngTtnvRmy7'
-    sni: 'www.microsoft.com'
-    skip-cert-verify: true
-    obfs: 'salamander'
-    obfs-password: 'ZuPf4OcXKvotJdDxlTus'
-    endpoint-id: 'df41a2274f135e4a'
-  - name: 'ZZ · HYSTERIA2 · wzmwayne · 0E4674B5'
-    type: 'hysteria2'
-    server: '3.16.50.88'
-    port: 443
-    skip-cert-verify: true
-    sni: 'vpn-us-004.fastervpn.world'
-    password: 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
-    endpoint-id: 'a49bfc6b6a65e3c3'
-  - name: '🇺🇸 United States 012'
-    type: 'hysteria2'
-    server: '47.89.232.46'
-    port: 8443
-    password: '4afd4e1b1b0edd429b10d800a1cf64a7'
-    sni: 'hysteria2.local'
-    skip-cert-verify: true
-    endpoint-id: '534295e827a26399'
-  - name: '🇺🇸 United States 148'
-    type: 'vmess'
-    server: '38.91.100.16'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    servername: 'xmfhlpy.com'
-    endpoint-id: 'c3db0e7ede4068c5'
-  - alpn:
-      - ''
-    alterId: 0
-    cipher: 'auto'
-    http-opts:
-      headers:
-        Host:
-          - 'down-cdn.dingtalk.com'
-      method: 'GET'
-      path:
-        - '/QQqun-737805443'
-    name: '🇺🇸 美国 | USA #4-source-88b5cece8b4451e4'
-    network: 'http'
-    port: 52080
-    server: '23.94.83.37'
-    skip-cert-verify: true
-    tls: false
-    type: 'vmess'
-    udp: true
-    uuid: '355c1760-9bde-4b77-916b-5191e7f704a3'
-    endpoint-id: '88b5cece8b4451e4'
-  - name: '🇹🇼 Taiwan 16'
-    type: 'hysteria2'
-    server: 'vpn-tw-002.fastervpn.world'
-    port: 443
-    password: 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
-    skip-cert-verify: true
-    endpoint-id: 'e2120651bf3f5335'
-  - name: '🇹🇼 Taiwan 14'
-    type: 'hysteria2'
-    server: 'vpn-tw-002.fastervpn.world'
-    port: 443
-    password: 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
-    sni: 'off'
-    skip-cert-verify: true
-    endpoint-id: '989fac0063c19528'
-  - name: '🇹🇼 Taiwan 02'
-    type: 'hysteria2'
-    server: 'vpn-tw-002.fastervpn.world'
-    port: 443
-    password: 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
-    sni: 'www.bing.com'
-    skip-cert-verify: true
-    endpoint-id: '62656c572b65792f'
-  - name: '🇳🇱 Netherlands 54'
-    type: 'hysteria2'
-    server: '5.129.235.85'
-    port: 443
-    password: 'gf1:gfhysteria2024'
-    sni: 'google.com'
-    skip-cert-verify: true
-    endpoint-id: '3345e5070f038327'
-  - name: '🇳🇱 Netherlands 47'
-    type: 'hysteria2'
-    server: '5.129.235.85'
-    port: 443
-    password: 'gf1:gfhysteria2024'
-    skip-cert-verify: true
-    endpoint-id: '6f4a283e8aeb967d'
-  - name: '🐉11@oneclickvpnkeys'
-    obfs: 'salamander'
-    obfs-password: 'HysteriaHowdy'
-    password: 'HowdyHysteria2023w0W'
-    port: 8443
-    server: '51.15.19.206'
-    skip-cert-verify: true
-    sni: 'sni-here.com'
-    tls: false
-    type: 'hysteria2'
-    endpoint-id: '12a7fbf67f0c025e'
-  - name: '🇳🇱 Netherlands 61'
-    type: 'hysteria2'
-    server: '5.129.235.85'
-    port: 443
-    password: 'gf1:gfhysteria2024'
-    sni: 't.me'
-    skip-cert-verify: true
-    endpoint-id: '71ed7b8833a5dd71'
-  - name: '🇳🇱 Netherlands 36'
-    type: 'hysteria2'
-    server: '5.129.235.85'
-    port: 443
-    password: 'gf1:gfhysteria2024'
-    sni: 'vk.com'
-    skip-cert-verify: true
-    endpoint-id: '87df2332f46bb4c4'
-  - type: 'vmess'
-    name: 'CA 🇨🇦 | @Raydikalx | 3876CE'
-    server: '134.195.196.211'
+    name: 'US 🇺🇸 | @Raydikalx | 964397'
+    server: '84.17.41.2'
     port: 18000
     uuid: 'f8c8dc3d-0d37-46b0-8b34-a7232882fcfe'
     alterId: 0
     cipher: 'auto'
     tls: false
-    sni: 'courses.explorecreativejobsandenhanceyourcareerportfolio.com'
+    sni: 'community.fastly.steamstatic.com'
     network: 'tcp'
-    endpoint-id: 'a0630bcfe530dd57'
+    endpoint-id: '48154eca97fd0135'
   - type: 'vmess'
-    name: 'CA 🇨🇦 | @Raydikalx | 91E816'
-    server: '134.195.196.211'
+    name: 'US 🇺🇸 | @Raydikalx | 01E15F'
+    server: '84.17.41.2'
     port: 18000
     uuid: 'f8c8dc3d-0d37-46b0-8b34-a7232882fcfe'
     alterId: 0
     cipher: 'auto'
     tls: false
-    sni: 'learn.healthcarejobshubenhancemedicalprofessionalskillstoday.com'
+    sni: 'vmess.lbw666.dpdns.org'
     network: 'tcp'
-    endpoint-id: 'ee7bac528cea0bfd'
-  - name: '🇳🇱 Netherlands 70'
-    type: 'hysteria2'
-    server: '5.129.235.85'
-    port: 443
-    password: 'gf1:gfhysteria2024'
-    sni: 'speedtest.tinkoff.ru'
-    skip-cert-verify: true
-    endpoint-id: '2d2054dfe5b971fe'
-  - name: '📲34@oneclickvpnkeys'
-    obfs: 'salamander'
-    obfs-password: 'HysteriaHowdy'
-    password: 'HowdyHysteria2023w0W'
-    port: 8443
-    server: 'hysteria.udpgw.com'
-    skip-cert-verify: true
-    sni: 'hysteria.udpgw.com'
+    endpoint-id: '905298b3b3b17c53'
+  - type: 'vmess'
+    name: 'US 🇺🇸 | @Raydikalx | 8EA2A1'
+    server: '84.17.41.2'
+    port: 18000
+    uuid: 'f8c8dc3d-0d37-46b0-8b34-a7232882fcfe'
+    alterId: 0
+    cipher: 'auto'
     tls: false
-    type: 'hysteria2'
-    endpoint-id: 'af4b1dae80d2cef1'
-  - name: 'ZZ · HYSTERIA2 · wzmwayne · 178FC6FC'
-    type: 'hysteria2'
-    server: '153.52.144.31'
-    port: 443
-    skip-cert-verify: false
-    sni: 'netherlands.b240i4.apruxdomain.site'
-    password: '00e78e31-8898-4bb9-a772-98338e9721c5'
-    endpoint-id: '9624f41e6ab0214b'
-  - name: '🇫🇷 France 03'
-    type: 'hysteria2'
-    server: '62.210.7.139'
-    port: 60111
-    password: 'github.com/Alvin9999-newpac/fanqiang'
-    sni: 't.me'
-    skip-cert-verify: true
-    endpoint-id: '98c0b01bfc9d3331'
-  - alpn:
-      - 'http/1.1'
-    client-fingerprint: 'android'
-    name: '🇺🇸 美国 | USA #7-13c6a964a2'
-    network: 'xhttp'
-    port: 443
-    server: 'bbbbbb.1111-08.ccwu.cc'
-    servername: 'bbbbbb.1111-08.ccwu.cc'
-    tls: true
-    type: 'vless'
-    udp: true
-    uuid: 'ec613575-5972-41c9-a50f-9577bcd96ce3'
-    xhttp-opts:
-      host: 'bbbbbb.1111-08.ccwu.cc'
-      mode: 'auto'
-      path: '/NgInAz8EvgxBHueA9ne8tqLzLX'
-    endpoint-id: '13c6a964a2c5b168'
-  - name: '🇫🇷 France 13'
-    type: 'hysteria2'
-    server: '62.210.7.139'
-    port: 60111
-    password: 'github.com/Alvin9999-newpac/fanqiang'
-    skip-cert-verify: true
-    endpoint-id: '0879454d90c5aece'
-  - name: '🇭🇰 Hong Kong 07'
-    type: 'hysteria2'
-    server: '202.146.222.174'
-    port: 443
-    password: 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
-    sni: 'off'
-    skip-cert-verify: true
-    endpoint-id: 'c1c0ff1d6c56a12c'
-  - name: '🇭🇰 Hong Kong 06'
-    type: 'hysteria2'
-    server: '202.146.222.89'
-    port: 443
-    password: 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
-    skip-cert-verify: true
-    endpoint-id: 'e5a47a52386c29b6'
-  - name: '🇭🇰 Hong Kong 10'
-    type: 'hysteria2'
-    server: '202.146.222.174'
-    port: 443
-    password: 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
-    skip-cert-verify: true
-    endpoint-id: 'f4047505d285df8e'
-  - alpn:
-      - 'h2'
-    client-fingerprint: 'chrome'
-    grpc-opts:
-      grpc-mode: 'gun'
-      grpc-service-name: 'mobile.api.Event'
-    name: '🇩🇪 德国 | DEU 2-source-8bc660b9658aad43'
-    network: 'grpc'
-    port: 443
-    server: '77.90.161.15'
-    servername: 'help-b8i3.saffronheath.org'
-    tls: true
-    type: 'vless'
-    udp: true
-    uuid: '0bd8c571-79e9-413a-8d82-e59ee8654834'
-    endpoint-id: '8bc660b9658aad43'
-  - name: '📲13@oneclickvpnkeys'
-    password: '900c8c92-1979-4c7c-8f2f-63e87d53d8fe'
-    port: 13337
-    server: '128.254.186.38'
-    sni: 'mother-earth.fyi'
+    sni: 'blog.findconnectwithemployersandbuildprofessionalnetwork.com'
+    network: 'tcp'
+    endpoint-id: '6b0d0c903f964a4a'
+  - type: 'vmess'
+    name: 'US 🇺🇸 | @Raydikalx | 3A1E2F'
+    server: '84.17.41.2'
+    port: 18000
+    uuid: 'f8c8dc3d-0d37-46b0-8b34-a7232882fcfe'
+    alterId: 0
+    cipher: 'auto'
     tls: false
-    type: 'hysteria2'
-    endpoint-id: '1b5aecf6c001abd0'
-  - name: 'ZZ · HYSTERIA2 · wzmwayne · 64FFDAF4'
-    type: 'hysteria2'
-    server: '128.254.186.213'
-    port: 13337
-    skip-cert-verify: true
-    sni: 'mother-earth.fyi'
-    password: '900c8c92-1979-4c7c-8f2f-63e87d53d8fe'
-    endpoint-id: '1549ba950cc68eec'
-  - name: '📲61@oneclickvpnkeys'
-    password: '900c8c92-1979-4c7c-8f2f-63e87d53d8fe'
-    port: 13337
-    server: '128.254.186.222'
-    sni: 'mother-earth.fyi'
+    sni: 'server22.9966338.xyz'
+    network: 'tcp'
+    endpoint-id: '7d07ae9105f0f199'
+  - type: 'vmess'
+    name: 'US 🇺🇸 | @Raydikalx | 0F101D'
+    server: '84.17.41.2'
+    port: 18000
+    uuid: 'f8c8dc3d-0d37-46b0-8b34-a7232882fcfe'
+    alterId: 0
+    cipher: 'auto'
     tls: false
-    type: 'hysteria2'
-    endpoint-id: '8ea1b780c00987bd'
-  - name: '🇪🇸 西班牙 | ESP-source-a0b9ee478daa1727'
-    server: '4ad17eg.es17.h1clayd.shop'
-    port: 443
-    type: 'vless'
-    uuid: '7937f0f7-a291-4947-82fc-8b2a8e279667'
-    tls: true
-    reality-opts:
-      public-key: 'ud8BcJMtSIoB7zwrLP_hF2eXyNI5i3rSqt8aX58nPxY'
-      short-id: '4861a62f39181e33'
-    servername: '4ad17eg.es17.h1clayd.shop'
-    client-fingerprint: 'firefox'
-    network: 'grpc'
-    grpc-opts:
-      grpc-mode: 'gun'
-      grpc-service-name: '7232d6f110bc'
-    udp: true
-    endpoint-id: 'a0b9ee478daa1727'
+    sni: 'jp01.a0a.xyz'
+    network: 'tcp'
+    endpoint-id: '607176e29a3d9a6f'
+  - type: 'vmess'
+    name: 'US 🇺🇸 | @Raydikalx | 63B49A'
+    server: '84.17.41.2'
+    port: 18000
+    uuid: 'f8c8dc3d-0d37-46b0-8b34-a7232882fcfe'
+    alterId: 0
+    cipher: 'auto'
+    tls: false
+    sni: 'none'
+    network: 'tcp'
+    endpoint-id: '4361f5b018e851f6'
+  - type: 'vmess'
+    name: 'US 🇺🇸 | @Raydikalx | B1AD0A'
+    server: '84.17.41.2'
+    port: 18000
+    uuid: 'f8c8dc3d-0d37-46b0-8b34-a7232882fcfe'
+    alterId: 0
+    cipher: 'auto'
+    tls: false
+    sni: 'us032021.ssgreen.org'
+    network: 'tcp'
+    endpoint-id: '28abba8b03053c54'
+  - type: 'vmess'
+    name: 'US 🇺🇸 | @Raydikalx | A8E44A'
+    server: '84.17.41.2'
+    port: 18000
+    uuid: 'f8c8dc3d-0d37-46b0-8b34-a7232882fcfe'
+    alterId: 0
+    cipher: 'auto'
+    tls: false
+    sni: 'www.91334565.xyz'
+    network: 'tcp'
+    endpoint-id: '6b93655ac1583557'
+  - type: 'vmess'
+    name: 'US 🇺🇸 | @Raydikalx | 26F84C'
+    server: '38.110.1.246'
+    port: 18000
+    uuid: 'f8c8dc3d-0d37-46b0-8b34-a7232882fcfe'
+    alterId: 0
+    cipher: 'auto'
+    tls: false
+    sni: 'community.fastly.steamstatic.com'
+    network: 'tcp'
+    endpoint-id: '12fd07d5fc39cbd2'

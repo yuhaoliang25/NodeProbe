@@ -4,2863 +4,17 @@ mode: 'rule'
 log-level: 'warning'
 ipv6: false
 proxies:
-  - type: 'vless'
-    name: '🇫🇷[www.v2nodes.com] vless-FR-1...'
-    server: '179.255.176.28'
-    port: 8443
-    tls: true
-    uuid: '69da3674-4941-468b-96f0-c17cf5b0a047'
-    network: 'ws'
-    sni: 'fra.yandex-api.store'
-    ws-opts:
-      path: '/assetsfp=firefox'
-    _poolOnly: true
-  - name: '[ermaozi-subscribe] 🇩🇪DE_1|2.5MB/s'
-    port: 443
-    server: '172.64.68.89'
-    skip-cert-verify: true
-    sni: '172.64.68.89'
-    tls: true
-    type: 'http'
-    _poolOnly: true
-  - name: '[ermaozi-subscribe] 🇩🇪DE_2|2.9MB/s'
-    password: 'null'
-    port: 443
-    server: '172.64.68.89'
-    skip-cert-verify: true
-    tls: true
-    type: 'http'
-    username: 'null'
-    _poolOnly: true
-  - name: '[ermaozi-subscribe] 🇩🇪DE_2|1.3MB/s|P002-260618'
-    password: 'None'
-    port: 443
-    server: '172.64.68.89'
-    skip-cert-verify: true
-    sub_tag: 'P002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    x-toolall-mihomo: true
-    _poolOnly: true
-  - name: '[ermaozi-subscribe] 🇩🇪DE_2|1017KB/s'
-    port: 443
-    server: '172.64.69.89'
-    skip-cert-verify: true
-    tls: true
-    type: 'http'
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_23|318KB/s|R002-260618'
-    port: 443
-    server: '172.64.68.89'
-    skip-cert-verify: true
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - type: 'vless'
-    name: '🇳🇱NL_10|1.2MB/s-567b146be8a95e59'
-    server: 'vless3.gem-audio2.us.ci'
-    port: 443
-    tls: true
-    uuid: 'f14f0e7d-bcb0-416b-855a-17344b0242b9'
-    network: 'ws'
-    sni: 'vless3.gem-audio2.us.ci'
-    ws-opts:
-      path: '/fp=chrome'
-    _poolOnly: true
-  - name: 'ZZ · HYSTERIA2 · wzmwayne · 151279E1'
-    type: 'hysteria2'
-    server: '38.76.150.108'
-    port: 36712
-    skip-cert-verify: true
-    sni: ''
-    password: 'AIcYjw5Oc9Rrrr9SGDUBbBIC'
-    _poolOnly: true
-  - name: '🇸🇬SG_1|3.5MB/s'
-    network: 'ws'
-    password: 'ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f'
-    port: 8443
-    server: 'www.wto.org'
-    skip-cert-verify: true
-    sni: 'jiangjc.pages.dev'
-    type: 'trojan'
-    udp: true
-    ws-opts:
-      headers:
-        Host: 'jiangjc.pages.dev'
-      path: '/'
-    _poolOnly: true
-  - type: 'vless'
-    name: '🇳🇱NL_4|1.3MB/s-db83a97c8c066bd7'
-    server: 'vless2.gem-audio2.us.ci'
-    port: 443
-    tls: true
-    uuid: 'f14f0e7d-bcb0-416b-855a-17344b0242b9'
-    network: 'ws'
-    sni: 'vless2.gem-audio2.us.ci'
-    ws-opts:
-      path: '/fp=chromefp=chrome'
-    _poolOnly: true
-  - name: '[chengaopan-base64] ⚙️75@oneclickvpnkeys'
-    type: 'hysteria2'
-    server: '179.254.94.184'
-    port: 8443
-    password: '0b396097d052915ef304b40d2bda6a2d'
-    tls: true
-    sni: 'www.bing.com'
-    skip-cert-verify: true
-    _poolOnly: true
-  - type: 'vless'
-    name: '🇳🇱NL_7|1.3MB/s-8f8f4c313d9358e9'
-    server: '789156.xyz'
-    port: 443
-    tls: true
-    uuid: '5f11c240-89df-494c-9c81-8b619023bb58'
-    network: 'ws'
-    sni: '789156.xyz'
-    ws-opts:
-      path: '/fp=chromefp=chrome'
-      headers:
-        Host: '789156.xyz'
-    _poolOnly: true
-  - client-fingerprint: 'chrome'
-    name: '🇳🇱NL_7|1.3MB/s'
-    network: 'ws'
-    port: 443
-    server: '789156.xyz'
-    servername: '789156.xyz'
-    tls: true
-    type: 'vless'
-    udp: true
-    uuid: '5f11c240-89df-494c-9c81-8b619023bb58'
-    ws-opts:
-      headers:
-        Host: '789156.xyz'
-        User-Agent: 'Mozilla/5.0 (Linux; Android 7.0; SM-G570M Build/NRD90M) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36'
-      path: '/fp=chrome'
-    xudp: true
-    _poolOnly: true
-  - type: 'vless'
-    name: '🇳🇱NL_6|1.1MB/s-6d47188deef8cfa5'
-    server: '188.114.98.0'
-    port: 443
-    tls: true
-    uuid: 'b69cf773-da16-486e-afce-a45b94f998b3'
-    network: 'ws'
-    sni: 'senflarelink-node-2ott2x.pages.dev'
-    ws-opts:
-      path: '/flow=fp=unsafe'
-      headers:
-        Host: 'senflarelink-node-2ott2x.pages.dev'
-    _poolOnly: true
-  - type: 'vmess'
-    name: 'US 🇺🇸 | @Raydikalx | 8C331C'
-    server: '129.146.143.80'
-    port: 48111
-    uuid: 'd4603cc2-e0ee-4651-83f5-1db5b7168177'
-    alterId: 0
-    cipher: 'auto'
-    tls: false
-    sni: '129.146.143.80'
-    network: 'tcp'
-    _poolOnly: true
-  - client-fingerprint: 'chrome'
-    name: '🇺🇸 美国 | USA #5-source-0eebe8f5665b411d'
-    network: 'ws'
-    port: 2083
-    server: 'www.visa.com'
-    servername: 'v4-77j.pages.dev'
-    tls: true
-    type: 'vless'
-    udp: true
-    uuid: 'bf14dc50-e9f2-49fd-8642-620446edeafb'
-    ws-opts:
-      headers:
-        Host: 'v4-77j.pages.dev'
-      path: '/'
-    _poolOnly: true
-  - alpn:
-      - 'http/1.1'
-    client-fingerprint: 'unsafe'
-    name: '🇳🇱NL_6|1.1MB/s'
-    network: 'ws'
-    port: 443
-    server: '188.114.98.0'
-    servername: 'senflarelink-node-2ott2x.pages.dev'
-    tls: true
-    type: 'vless'
-    udp: true
-    uuid: 'b69cf773-da16-486e-afce-a45b94f998b3'
-    ws-opts:
-      headers:
-        Host: 'senflarelink-node-2ott2x.pages.dev'
-        User-Agent: 'Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/32.0.1700.107 Safari/537.36'
-      path: '/flow='
-    xudp: true
-    _poolOnly: true
-  - client-fingerprint: 'chrome'
-    name: '🇳🇱NL_10|1.2MB/s'
-    network: 'ws'
-    port: 443
-    server: 'vless3.gem-audio2.us.ci'
-    servername: 'vless3.gem-audio2.us.ci'
-    tls: true
-    type: 'vless'
-    udp: true
-    uuid: 'f14f0e7d-bcb0-416b-855a-17344b0242b9'
-    ws-opts:
-      headers:
-        Host: ''
-        User-Agent: 'Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36'
-      path: '/'
-    xudp: true
-    _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] US - zhuhai.uk 10'
-    type: 'http'
-    server: '137.175.22.45'
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] US - zhuhai.uk'
-    type: 'http'
-    server: '137.175.22.85'
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_26|168KB/s|R002-260618'
-    port: 443
-    server: '137.175.22.16'
-    skip-cert-verify: true
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] US - zhuhai.uk 13'
-    type: 'http'
-    server: '137.175.22.120'
-    port: 443
-    tls: true
-    sni: '137.175.22.120'
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[ermaozi-subscribe] 🇩🇪DE_5|1.0MB/s'
-    password: 'null'
-    port: 443
-    server: '172.64.69.89'
-    skip-cert-verify: true
-    tls: true
-    type: 'http'
-    username: 'null'
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_7|748KB/s|R002-260618'
-    password: 'null'
-    port: 9002
-    server: '138.199.35.214'
-    skip-cert-verify: true
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    username: 'null'
-    udp: true
-    _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] US - zhuhai.uk 14'
-    type: 'http'
-    server: '138.199.35.196'
-    port: 9002
-    username: 'null'
-    password: 'null'
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] US - zhuhai.uk 09'
-    type: 'http'
-    server: '138.199.35.205'
-    port: 9002
-    username: 'null'
-    password: 'None'
-    tls: true
-    sni: '138.199.35.205'
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[share-daily-node] US-HTTP-08'
-    type: 'http'
-    server: '138.199.35.196'
-    port: 9002
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_25|214KB/s|R002-260618'
-    port: 9002
-    server: '138.199.35.213'
-    skip-cert-verify: true
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] US - zhuhai.uk 16'
-    type: 'http'
-    server: '138.199.35.197'
-    port: 9002
-    username: 'null'
-    password: 'null'
-    tls: true
-    sni: '138.199.35.197'
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[share-daily-node] US-HTTP-33'
-    type: 'http'
-    server: '138.199.35.209'
-    port: 9002
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    password: 'None'
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_24|226KB/s|P002-260618'
-    password: 'null'
-    port: 9002
-    server: '138.199.35.211'
-    skip-cert-verify: true
-    sub_tag: 'P002-260618'
-    tls: true
-    type: 'http'
-    username: 'null'
-    udp: true
-    _poolOnly: true
-  - name: '[share-daily-node] US-HTTP-61'
-    type: 'http'
-    server: '138.199.35.219'
-    port: 9002
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_45|222KB/s|P002-260618'
-    password: 'null'
-    port: 9002
-    server: '138.199.35.206'
-    skip-cert-verify: true
-    sub_tag: 'P002-260618'
-    tls: true
-    type: 'http'
-    username: 'null'
-    udp: true
-    _poolOnly: true
-  - name: '[share-daily-node] US-HTTP-50'
-    type: 'http'
-    server: '138.199.35.208'
-    port: 9002
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_20|150KB/s|P002-260618'
-    password: 'null'
-    port: 9002
-    server: '138.199.35.215'
-    skip-cert-verify: true
-    sub_tag: 'P002-260618'
-    tls: true
-    type: 'http'
-    username: 'null'
-    udp: true
-    _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] US - zhuhai.uk 08'
-    type: 'http'
-    server: '138.199.35.218'
-    port: 9002
-    tls: true
-    sni: '138.199.35.218'
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] US - zhuhai.uk 03'
-    type: 'http'
-    server: '138.199.35.200'
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_12|604KB/s|R002-260618'
-    password: 'None'
-    port: 9002
-    server: '138.199.35.200'
-    skip-cert-verify: true
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - name: '[share-daily-node] US-HTTP-20'
-    type: 'http'
-    server: '138.199.35.203'
-    port: 9002
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_2|104KB/s|P002-260618'
-    password: 'None'
-    port: 9002
-    server: '138.199.35.213'
-    skip-cert-verify: true
-    sub_tag: 'P002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - type: 'vmess'
-    name: 'US 🇺🇸 | @Raydikalx | 452ED5'
-    server: '129.146.77.248'
-    port: 39495
-    uuid: 'f836c736-87fc-4fde-aabc-00857ecdff3e'
-    alterId: 0
-    cipher: 'auto'
-    tls: false
-    network: 'ws'
-    ws-opts:
-      path: '/cctv13.m3u8'
-      headers:
-        Host: 'none'
-    _poolOnly: true
-  - type: 'vless'
-    name: '🇺🇸 美国 | USA #5-88689db226174e32'
-    server: 'www.visa.com'
-    port: 2083
-    tls: true
-    uuid: 'bf14dc50-e9f2-49fd-8642-620446edeafb'
-    network: 'ws'
-    sni: 'v4-77j.pages.dev'
-    ws-opts:
-      path: '/fp=chrome'
-      headers:
-        Host: 'v4-77j.pages.dev'
-    _poolOnly: true
-  - client-fingerprint: 'chrome'
-    name: '🇳🇱NL_4|1.3MB/s'
-    network: 'ws'
-    port: 443
-    server: 'vless2.gem-audio2.us.ci'
-    servername: 'vless2.gem-audio2.us.ci'
-    tls: true
-    type: 'vless'
-    udp: true
-    uuid: 'f14f0e7d-bcb0-416b-855a-17344b0242b9'
-    ws-opts:
-      headers:
-        Host: ''
-        User-Agent: 'Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/66.0.3359.117 Safari/537.36'
-      path: '/fp=chrome'
-    xudp: true
-    _poolOnly: true
-  - name: '[share-daily-node] US-HTTP-12'
-    type: 'http'
-    server: 'mmgr.club'
-    port: 443
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    username: 'null'
-    password: 'null'
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_43|409KB/s|R002-260618'
-    password: 'null'
-    port: 443
-    server: 'tzoa.fun'
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    username: 'null'
-    udp: true
-    sni: 'tzoa.fun'
-    _poolOnly: true
-  - name: 'ZZ · HYSTERIA2 · wzmwayne · 3370D942'
-    type: 'hysteria2'
-    server: '38.76.150.108'
-    port: 36712
-    skip-cert-verify: true
-    sni: 'off'
-    password: 'AIcYjw5Oc9Rrrr9SGDUBbBIC'
-    _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] US - zhuhai.uk 11'
-    type: 'http'
-    server: 'goedkoopgeluid.icu'
-    port: 443
-    username: 'null'
-    password: 'null'
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '🇺🇸 United States 156'
-    type: 'hysteria2'
-    server: '206.189.229.48'
-    port: 443
-    password: 'YV1sd3tfCZngTtnvRmy7'
-    sni: 'www.microsoft.com'
-    skip-cert-verify: true
-    obfs: 'salamander'
-    obfs-password: 'ZuPf4OcXKvotJdDxlTus'
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_57|247KB/s|P002-260618'
-    password: 'None'
-    port: 443
-    server: '129.153.93.183'
-    skip-cert-verify: true
-    sub_tag: 'P002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_35|417KB/s|R002-260618'
-    password: 'null'
-    port: 443
-    server: 'efr-marktplatz.club'
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    username: 'null'
-    udp: true
-    sni: 'efr-marktplatz.club'
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_2|409KB/s|R002-260618'
-    password: 'null'
-    port: 443
-    server: 'webdrone.club'
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    username: 'null'
-    udp: true
-    sni: 'webdrone.club'
-    _poolOnly: true
-  - name: '[share-daily-node] US-HTTP-04'
-    type: 'http'
-    server: 'purposebydesig.club'
-    port: 443
-    udp: true
-    tls: true
-    skip-cert-verify: false
-    password: 'None'
-    _poolOnly: true
-  - name: '[share-daily-node] US-HTTP-02'
-    type: 'http'
-    server: 'voteshirleysew.club'
-    port: 443
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[ermaozi-subscribe] US_speednode_0040'
-    port: 443
-    server: '38.247.141.135'
-    skip-cert-verify: true
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - name: 'ZZ · HYSTERIA2 · wzmwayne · 0E4674B5'
-    type: 'hysteria2'
-    server: '3.16.50.88'
-    port: 443
-    skip-cert-verify: true
-    sni: 'vpn-us-004.fastervpn.world'
-    password: 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_46|508KB/s|R002-260618'
-    password: 'null'
-    port: 443
-    server: 'crosscards.site'
-    sni: 'crosscards.site'
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    username: 'null'
-    udp: true
-    _poolOnly: true
-  - name: '🇺🇸 United States 012'
-    type: 'hysteria2'
-    server: '47.89.232.46'
-    port: 8443
-    password: '4afd4e1b1b0edd429b10d800a1cf64a7'
-    sni: 'hysteria2.local'
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '🇺🇸 United States 148'
-    type: 'vmess'
-    server: '38.91.100.16'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    servername: 'xmfhlpy.com'
-    _poolOnly: true
-  - type: 'vmess'
-    name: '@V2ray_Alpha🦦 2'
-    server: '38.60.224.173'
-    port: 32153
-    uuid: '5cf1f470-3f70-4589-a2a4-4657ea3a1edf'
-    alterId: 0
-    cipher: 'auto'
-    tls: false
-    network: 'tcp'
-    _poolOnly: true
-  - alpn:
-      - ''
-    alterId: 0
-    cipher: 'auto'
-    http-opts:
-      headers:
-        Host:
-          - 'down-cdn.dingtalk.com'
-      method: 'GET'
-      path:
-        - '/QQqun-737805443'
-    name: '🇺🇸 美国 | USA #4-source-88b5cece8b4451e4'
-    network: 'http'
-    port: 52080
-    server: '23.94.83.37'
-    skip-cert-verify: true
-    tls: false
-    type: 'vmess'
-    udp: true
-    uuid: '355c1760-9bde-4b77-916b-5191e7f704a3'
-    _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] US - zhuhai.uk 04'
-    type: 'http'
-    server: 'zebpay.site'
-    port: 443
-    username: 'bnVsbDpudWxs'
-    tls: true
-    _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] US - zhuhai.uk 06'
-    type: 'http'
-    server: 'fullmanfirm.icu'
-    port: 443
-    username: 'null'
-    password: 'null'
-    tls: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_4|356KB/s|R002-260618'
-    port: 443
-    server: 'jgwynphotoarts.pro'
-    sni: 'jgwynphotoarts.pro'
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - name: 'S03-066-hysteria2-8.211.175.236'
-    password: 'u63SxILNwtrQZ7Y1ZrFaZfsA'
-    port: 8443
-    server: '8.211.175.236'
-    skip-cert-verify: true
-    sni: '8.211.175.236'
-    tls: false
-    type: 'hysteria2'
-    udp: true
-    _poolOnly: true
-  - name: 'US · VMESS · radikal · 12D0BFD4'
-    type: 'vmess'
-    server: '66.163.125.149'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    network: 'tcp'
-    tls: true
-    servername: 'xmfhlpy.com'
-    _poolOnly: true
-  - name: '🇹🇼 Taiwan 16'
-    type: 'hysteria2'
-    server: 'vpn-tw-002.fastervpn.world'
-    port: 443
-    password: 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: 'ZZ · VMESS · shaoyouvip · 7C4E2889'
-    type: 'vmess'
-    server: '172.245.106.236'
-    port: 52080
-    uuid: '069b590d-895b-4707-bf71-7c204c3f6e77'
-    alterId: 0
-    cipher: 'auto'
-    network: 'http'
-    skip-cert-verify: true
-    tls: false
-    udp: true
-    http-opts:
-      headers:
-        Host:
-          - 'down-cdn.dingtalk.com'
-      method: 'GET'
-      path:
-        - '/x'
-    _poolOnly: true
-  - name: '🇹🇼 Taiwan 14'
-    type: 'hysteria2'
-    server: 'vpn-tw-002.fastervpn.world'
-    port: 443
-    password: 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
-    sni: 'off'
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '🇹🇼 Taiwan 02'
-    type: 'hysteria2'
-    server: 'vpn-tw-002.fastervpn.world'
-    port: 443
-    password: 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
-    sni: 'www.bing.com'
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[share-daily-node] US-HTTP-19'
-    type: 'http'
-    server: '24.225.10.211'
-    port: 443
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '🇳🇱 Netherlands 54'
-    type: 'hysteria2'
-    server: '5.129.235.85'
-    port: 443
-    password: 'gf1:gfhysteria2024'
-    sni: 'google.com'
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '🇳🇱 Netherlands 47'
-    type: 'hysteria2'
-    server: '5.129.235.85'
-    port: 443
-    password: 'gf1:gfhysteria2024'
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '🐉11@oneclickvpnkeys'
-    obfs: 'salamander'
-    obfs-password: 'HysteriaHowdy'
-    password: 'HowdyHysteria2023w0W'
-    port: 8443
-    server: '51.15.19.206'
-    skip-cert-verify: true
-    sni: 'sni-here.com'
-    tls: false
-    type: 'hysteria2'
-    _poolOnly: true
-  - name: '🇳🇱 Netherlands 61'
-    type: 'hysteria2'
-    server: '5.129.235.85'
-    port: 443
-    password: 'gf1:gfhysteria2024'
-    sni: 't.me'
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[share-daily-node] US-HTTP-13'
-    type: 'http'
-    server: '38.28.193.188'
-    port: 443
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '🇳🇱 Netherlands 36'
-    type: 'hysteria2'
-    server: '5.129.235.85'
-    port: 443
-    password: 'gf1:gfhysteria2024'
-    sni: 'vk.com'
-    skip-cert-verify: true
-    _poolOnly: true
-  - type: 'vmess'
-    name: 'CA 🇨🇦 | @Raydikalx | 3876CE'
-    server: '134.195.196.211'
-    port: 18000
-    uuid: 'f8c8dc3d-0d37-46b0-8b34-a7232882fcfe'
-    alterId: 0
-    cipher: 'auto'
-    tls: false
-    sni: 'courses.explorecreativejobsandenhanceyourcareerportfolio.com'
-    network: 'tcp'
-    _poolOnly: true
-  - type: 'vmess'
-    name: 'CA 🇨🇦 | @Raydikalx | 91E816'
-    server: '134.195.196.211'
-    port: 18000
-    uuid: 'f8c8dc3d-0d37-46b0-8b34-a7232882fcfe'
-    alterId: 0
-    cipher: 'auto'
-    tls: false
-    sni: 'learn.healthcarejobshubenhancemedicalprofessionalskillstoday.com'
-    network: 'tcp'
-    _poolOnly: true
-  - name: '🇳🇱 Netherlands 70'
-    type: 'hysteria2'
-    server: '5.129.235.85'
-    port: 443
-    password: 'gf1:gfhysteria2024'
-    sni: 'speedtest.tinkoff.ru'
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '📲34@oneclickvpnkeys'
-    obfs: 'salamander'
-    obfs-password: 'HysteriaHowdy'
-    password: 'HowdyHysteria2023w0W'
-    port: 8443
-    server: 'hysteria.udpgw.com'
-    skip-cert-verify: true
-    sni: 'hysteria.udpgw.com'
-    tls: false
-    type: 'hysteria2'
-    _poolOnly: true
-  - name: 'ZZ · HYSTERIA2 · wzmwayne · 178FC6FC'
-    type: 'hysteria2'
-    server: '153.52.144.31'
-    port: 443
-    skip-cert-verify: false
-    sni: 'netherlands.b240i4.apruxdomain.site'
-    password: '00e78e31-8898-4bb9-a772-98338e9721c5'
-    _poolOnly: true
-  - name: '🇫🇷 France 03'
-    type: 'hysteria2'
-    server: '62.210.7.139'
-    port: 60111
-    password: 'github.com/Alvin9999-newpac/fanqiang'
-    sni: 't.me'
-    skip-cert-verify: true
-    _poolOnly: true
-  - type: 'vmess'
-    name: 'JP 🇯🇵 | @Raydikalx | 6E31DE'
-    server: '168.110.63.247'
-    port: 8081
-    uuid: 'c3bde296-8e44-4b8c-a325-577d5b3cc7c8'
-    alterId: 0
-    cipher: 'auto'
-    tls: false
-    network: 'ws'
-    ws-opts:
-      path: '/vless'
-      headers:
-        Host: '168.110.63.247'
-    _poolOnly: true
-  - type: 'vmess'
-    name: 'JP 🇯🇵 | @Raydikalx | CE63C1'
-    server: '168.110.63.247'
-    port: 8081
-    uuid: 'c3bde296-8e44-4b8c-a325-577d5b3cc7c8'
-    alterId: 0
-    cipher: 'auto'
-    tls: false
-    sni: '168.110.63.247'
-    network: 'ws'
-    ws-opts:
-      path: '/vless'
-    _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] US - zhuhai.uk 18'
-    type: 'http'
-    server: 'fan.226278.xyz'
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_47|224KB/s|R002-260618'
-    port: 443
-    server: '38.28.193.1'
-    skip-cert-verify: true
-    sni: '38.28.193.1'
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - alpn:
-      - 'http/1.1'
-    client-fingerprint: 'android'
-    name: '🇺🇸 美国 | USA #7-13c6a964a2'
-    network: 'xhttp'
-    port: 443
-    server: 'bbbbbb.1111-08.ccwu.cc'
-    servername: 'bbbbbb.1111-08.ccwu.cc'
-    tls: true
-    type: 'vless'
-    udp: true
-    uuid: 'ec613575-5972-41c9-a50f-9577bcd96ce3'
-    xhttp-opts:
-      host: 'bbbbbb.1111-08.ccwu.cc'
-      mode: 'auto'
-      path: '/NgInAz8EvgxBHueA9ne8tqLzLX'
-    _poolOnly: true
-  - name: '🇫🇷 France 13'
-    type: 'hysteria2'
-    server: '62.210.7.139'
-    port: 60111
-    password: 'github.com/Alvin9999-newpac/fanqiang'
-    skip-cert-verify: true
-    _poolOnly: true
-  - type: 'vmess'
-    name: 'JP 🇯🇵 | @Raydikalx | F2683E'
-    server: '161.33.20.255'
-    port: 8880
-    uuid: 'e0856508-d693-450a-a099-455091dc4f25'
-    alterId: 0
-    cipher: 'auto'
-    tls: false
-    sni: '161.33.20.255'
-    network: 'ws'
-    ws-opts:
-      path: 'e0856508-d693-450a-a099-455091dc4f25-vm'
-      headers:
-        Host: '161.33.20.255'
-    _poolOnly: true
-  - name: 'JP · VMESS · radikal · 014E2A03'
-    type: 'vmess'
-    server: '161.33.20.255'
-    port: 8880
-    uuid: 'e0856508-d693-450a-a099-455091dc4f25'
-    alterId: 0
-    cipher: 'auto'
-    network: 'ws'
-    servername: '161.33.20.255'
-    ws-opts:
-      path: '/e0856508-d693-450a-a099-455091dc4f25-vm'
-      headers:
-        Host: '161.33.20.255'
-    _poolOnly: true
-  - cipher: 'aes-128-gcm'
-    name: 'S03-144-ss-158.173.24.73'
-    password: 'shadowsocks'
-    port: 443
-    server: '158.173.24.73'
-    type: 'ss'
-    udp: true
-    _poolOnly: true
-  - type: 'vmess'
-    name: 'JP 🇯🇵 | @Raydikalx | CC8FC7'
-    server: '161.33.20.255'
-    port: 8880
-    uuid: 'e0856508-d693-450a-a099-455091dc4f25'
-    alterId: 0
-    cipher: 'auto'
-    tls: false
-    sni: '161.33.20.255'
-    network: 'ws'
-    ws-opts:
-      path: '/e0856508-d693-450a-a099-455091dc4f25-vm'
-      headers:
-        Host: '161.33.20.255'
-    _poolOnly: true
-  - alpn:
-      - 'http/1.1'
-    client-fingerprint: 'android'
-    name: '🇺🇸 美国 | USA #17'
-    network: 'xhttp'
-    port: 443
-    server: 'r.260920-006.ccwu.cc'
-    servername: 'r.260920-006.ccwu.cc'
-    tls: true
-    type: 'vless'
-    udp: true
-    uuid: 'ec613575-5972-41c9-a50f-9577bcd96ce3'
-    xhttp-opts:
-      host: 'r.260920-006.ccwu.cc'
-      mode: 'auto'
-      path: '/NgInAz8EvgxBHueA9ne8tqLzLX'
-    _poolOnly: true
-  - name: '🇭🇰 Hong Kong 07'
-    type: 'hysteria2'
-    server: '202.146.222.174'
-    port: 443
-    password: 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
-    sni: 'off'
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '🇭🇰 Hong Kong 06'
-    type: 'hysteria2'
-    server: '202.146.222.89'
-    port: 443
-    password: 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: 'S03-054-hysteria2-50.7.38.243'
-    password: 'd4ca9415f0eac7897472e1e5b86d2e96'
-    port: 443
-    server: '50.7.38.243'
-    sni: 'promo.betust.net'
-    tls: false
-    type: 'hysteria2'
-    udp: true
-    _poolOnly: true
-  - name: '🇭🇰 Hong Kong 10'
-    type: 'hysteria2'
-    server: '202.146.222.174'
-    port: 443
-    password: 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] 🇨🇦CA_15|695KB/s|R002-260618'
-    port: 443
-    server: '142.44.210.129'
-    skip-cert-verify: true
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - type: 'ss'
-    name: '[free18-clash] 🇫🇷_法国'
-    server: '79.137.99.183'
-    port: 19999
-    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-    cipher: 'aes-256-gcm'
-    udp: true
-    tls: false
-    skip-cert-verify: false
-    _poolOnly: true
-  - alpn:
-      - 'h2'
-    client-fingerprint: 'chrome'
-    grpc-opts:
-      grpc-mode: 'gun'
-      grpc-service-name: 'mobile.api.Event'
-    name: '🇩🇪 德国 | DEU 2-source-8bc660b9658aad43'
-    network: 'grpc'
-    port: 443
-    server: '77.90.161.15'
-    servername: 'help-b8i3.saffronheath.org'
-    tls: true
-    type: 'vless'
-    udp: true
-    uuid: '0bd8c571-79e9-413a-8d82-e59ee8654834'
-    _poolOnly: true
   - cipher: 'aes-256-gcm'
-    name: 'S03-137-ss-167.17.64.22'
-    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-    port: 19999
-    server: '167.17.64.22'
+    name: 'shadowsocks-1827147377'
+    password: 'pKEW8JPByTVTLtM'
+    port: 4444
+    server: '15.204.247.244'
     type: 'ss'
     udp: true
     _poolOnly: true
-  - name: 'ZZ · SS · yudou · 9C8EF904'
-    type: 'ss'
-    server: '47.254.170.95'
-    port: 443
-    cipher: '2022-blake3-chacha20-poly1305'
-    udp: true
-    tls: false
-    skip-cert-verify: false
-    password: '8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y='
-    _poolOnly: true
-  - name: '📲13@oneclickvpnkeys'
-    password: '900c8c92-1979-4c7c-8f2f-63e87d53d8fe'
-    port: 13337
-    server: '128.254.186.38'
-    sni: 'mother-earth.fyi'
-    tls: false
-    type: 'hysteria2'
-    _poolOnly: true
-  - name: 'ZZ · HYSTERIA2 · wzmwayne · 64FFDAF4'
-    type: 'hysteria2'
-    server: '128.254.186.213'
-    port: 13337
-    skip-cert-verify: true
-    sni: 'mother-earth.fyi'
-    password: '900c8c92-1979-4c7c-8f2f-63e87d53d8fe'
-    _poolOnly: true
-  - name: '📲61@oneclickvpnkeys'
-    password: '900c8c92-1979-4c7c-8f2f-63e87d53d8fe'
-    port: 13337
-    server: '128.254.186.222'
-    sni: 'mother-earth.fyi'
-    tls: false
-    type: 'hysteria2'
-    _poolOnly: true
-  - name: '🇪🇸 西班牙 | ESP-source-a0b9ee478daa1727'
-    server: '4ad17eg.es17.h1clayd.shop'
-    port: 443
-    type: 'vless'
-    uuid: '7937f0f7-a291-4947-82fc-8b2a8e279667'
-    tls: true
-    reality-opts:
-      public-key: 'ud8BcJMtSIoB7zwrLP_hF2eXyNI5i3rSqt8aX58nPxY'
-      short-id: '4861a62f39181e33'
-    servername: '4ad17eg.es17.h1clayd.shop'
-    client-fingerprint: 'firefox'
-    network: 'grpc'
-    grpc-opts:
-      grpc-mode: 'gun'
-      grpc-service-name: '7232d6f110bc'
-    udp: true
-    _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] JP - zhuhai.uk 04'
-    type: 'http'
-    server: 'jpgmo102-cdn-route.couldflare-cdn.com'
-    port: 443
-    username: 'mrwdfNTD8M79LCukCieldrqZWqs='
-    password: 'exaxgqkKkd0TAMrCxeonWg=='
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: 'US · SOCKS5 · wzmwayne · 4AD0684E'
-    type: 'socks5'
-    server: '45.61.188.134'
-    port: 44499
-    _poolOnly: true
-  - cipher: 'aes-256-gcm'
-    name: 'S03-175-ss-138.199.55.243'
-    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-    port: 19999
-    server: '138.199.55.243'
-    type: 'ss'
-    udp: true
-    _poolOnly: true
-  - name: '📲12@oneclickvpnkeys'
-    password: '900c8c92-1979-4c7c-8f2f-63e87d53d8fe'
-    port: 13337
-    server: '128.254.186.82'
-    skip-cert-verify: true
-    sni: '127.0.0.1'
-    tls: false
-    type: 'hysteria2'
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_21|208KB/s|R002-260618'
-    password: 'exaxgqkKkd0TAMrCxeonWg=='
-    port: 443
-    server: 'jpgmo102-cdn-route.couldflare-cdn.com'
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    username: 'mrwdfNTD8M79LCukCieldrqZWqs='
-    udp: true
-    sni: 'jpgmo102-cdn-route.couldflare-cdn.com'
-    _poolOnly: true
-  - type: 'vless'
-    name: '🇳🇱[www.v2nodes.com] vless-NL-1... #2-efd823f7fe04ce77'
-    server: 'free-server.techsonic.dev'
-    port: 443
-    tls: true
-    uuid: '9afdc92d-4e88-4787-8d75-c95f7685d294'
-    network: 'tcp'
-    sni: 'aka.ms'
-    _poolOnly: true
-  - name: '🇷🇴 Romania 01'
-    type: 'hysteria2'
-    server: '185.156.44.99'
-    port: 443
-    password: 'gf1:gfhysteria2024'
-    sni: 'speedtest.tinkoff.ru'
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: 'ZZ · VLESS · wzmwayne · 1610B1B3'
-    type: 'vless'
-    server: '31.77.9.66'
-    port: 443
-    reality-opts:
-      public-key: 'Ab7oAUxKPnFWCtz_KKs1iUgAZyV8-AxbBo6ojcngQjM'
-      short-id: 'db0ba51484982eb2'
-    uuid: 'e894c08a-fecc-46f5-bf03-c95d0274c79d'
-    flow: 'xtls-rprx-vision'
-    udp: true
-    tls: true
-    servername: 'lesson36.schoolpizorbz.xyz'
-    sni: 'lesson36.schoolpizorbz.xyz'
-    skip-cert-verify: true
-    client-fingerprint: 'qq'
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_67|224KB/s|P002-260618'
-    password: 'None'
-    port: 343
-    server: '133.18.200.207'
-    skip-cert-verify: true
-    sub_tag: 'P002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - name: '🇷🇴 Romania 02'
-    type: 'hysteria2'
-    server: '185.156.44.99'
-    port: 443
-    password: 'gf1:gfhysteria2024'
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: 'ZZ · VLESS · wzmwayne · 09B04284'
-    type: 'vless'
-    server: '191.44.118.152'
-    port: 443
-    reality-opts:
-      public-key: '9-1h5QIACA5yQlzJDGh5ag_n4cvNhH4n6Ca2y3HDBjc'
-      short-id: 'b07db271aacb7c23'
-    uuid: '8c0676ea-ac9f-4de5-9c6f-b0de31e38704'
-    client-fingerprint: 'firefox'
-    flow: 'xtls-rprx-vision'
-    network: 'tcp'
-    servername: 'node-de.webstealing.cc'
-    tls: true
-    udp: true
-    _poolOnly: true
-  - name: '🇷🇴 Romania 01-b0ca30cdbb'
-    type: 'hysteria2'
-    server: '185.156.44.99'
-    port: 443
-    password: 'gf1:gfhysteria2024'
-    sni: 'www.amazon.com'
-    skip-cert-verify: true
-    _poolOnly: true
-  - down: ''
-    fingerprint: ''
-    name: '[cbusifabcap-clashmeta] 🇧🇷BR_9|729KB/s|A001-260618'
-    obfs: 'salamander'
-    obfs-password: 'CyG0RFxMjzs41uQD4OLuHQ=='
-    password: 'CyG0RFxMjzs41uQD4OLuHQ=='
-    port: 20000
-    server: '150.230.229.100'
-    skip-cert-verify: false
-    sni: 'hy2-br2.whuiy.xyz'
-    sub_tag: 'A001-260618'
-    type: 'hysteria2'
-    up: ''
-    udp: true
-    _poolOnly: true
-  - name: 'ZZ · VLESS · clashmeta · F10D5D63'
-    type: 'vless'
-    server: '217.60.57.76'
-    port: 8443
-    reality-opts:
-      public-key: '17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM'
-      short-id: 'c41e35299956dfb4'
-    uuid: 'd6f86ea2-e932-4ee8-aa54-e5203d42c173'
-    flow: 'xtls-rprx-vision'
-    udp: true
-    tls: true
-    servername: 'glyphs.larchstatic.com'
-    sni: 'glyphs.larchstatic.com'
-    skip-cert-verify: false
-    client-fingerprint: 'firefox'
-    _poolOnly: true
-  - name: 'ZZ · VLESS · clashstair · 17F7E17C'
-    type: 'vless'
-    server: '217.60.57.76'
-    port: 8443
-    reality-opts:
-      public-key: '17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM'
-      short-id: 'c41e35299956dfb4'
-    uuid: 'd6f86ea2-e932-4ee8-aa54-e5203d42c173'
-    udp: true
-    tls: true
-    servername: 'glyphs.larchstatic.com'
-    client-fingerprint: 'chrome'
-    flow: 'xtls-rprx-vision'
-    _poolOnly: true
-  - name: '🇳🇱 荷兰 | NLD 6-source-1ce94c1d865f85c9'
-    server: '196.240.125.18'
-    port: 8443
-    type: 'vless'
-    uuid: 'f961f022-999a-4ab0-b875-d19c03ad2c1c'
-    tls: true
-    flow: 'xtls-rprx-vision'
-    servername: 'api-v1-6b0eb825.vmagnum.win'
-    client-fingerprint: 'firefox'
-    network: 'tcp'
-    udp: true
-    _poolOnly: true
-  - name: '[ermaozi-subscribe] IE_speednode_0013'
-    port: 443
-    server: '34.249.214.108'
-    skip-cert-verify: true
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - client-fingerprint: 'firefox'
-    grpc-opts:
-      grpc-mode: 'gun'
-      grpc-service-name: '/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/'
-    name: '🇩🇪 德国 | DEU-source-58fde7f9364a4f16'
-    network: 'grpc'
-    port: 443
-    server: '179.254.166.8'
-    servername: 'rankbackoff.cleanfoodshop.org'
-    tls: true
-    type: 'vless'
-    udp: true
-    uuid: 'ae63fc82-33cf-4e57-abf1-431067ee54ff'
-    _poolOnly: true
-  - name: '[ermaozi-subscribe] IE_speednode_0010'
-    port: 443
-    server: '18.200.158.139'
-    skip-cert-verify: true
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - name: 'ZZ · VLESS · wzmwayne · 1A9ED083'
-    type: 'vless'
-    server: '23.166.88.229'
-    port: 52014
-    reality-opts:
-      public-key: 'JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s'
-      short-id: 'd4b7e8c1a9f2b3e5'
-    uuid: '652c1a22-1b2a-42f0-8b01-16de5ca99da3'
-    client-fingerprint: 'firefox'
-    flow: 'xtls-rprx-vision'
-    network: 'tcp'
-    servername: 'cloudflare.com'
-    tls: true
-    udp: true
-    _poolOnly: true
-  - name: 'ZZ · VLESS · clashmeta · 03C1860B'
-    type: 'vless'
-    server: '31.58.212.76'
-    port: 8443
-    reality-opts:
-      public-key: 'wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM'
-      short-id: '8c5d1aac44870976'
-    uuid: 'd6f86ea2-e932-4ee8-aa54-e5203d42c173'
-    flow: 'xtls-rprx-vision'
-    udp: true
-    tls: true
-    servername: 'frames.larchstatic.com'
-    sni: 'frames.larchstatic.com'
-    skip-cert-verify: false
-    client-fingerprint: 'firefox'
-    _poolOnly: true
-  - name: 'S03-035-hysteria2-24.233.8.109'
-    obfs: 'salamander'
-    obfs-password: 'c8827ab99e316c5bd414e21afa915ddf'
-    password: '8294f130408299df8cab08c80bf6f819'
-    port: 443
-    server: '24.233.8.109'
-    skip-cert-verify: true
-    sni: 'www.bing.com'
-    tls: false
-    type: 'hysteria2'
-    udp: true
-    _poolOnly: true
-  - name: '🇮🇱 Israel 01'
-    type: 'hysteria2'
-    server: '129.159.156.109'
-    port: 50160
-    password: 'f25f19f29ce3fb53a35bf1b35b452a43'
-    sni: 'www.bing.com'
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[ermaozi-subscribe] 🔵10@oneclickvpnkeys'
-    obfs: 'salamander'
-    obfs-password: 'HysteriaHowdy'
-    password: 'HowdyHysteria2023w0W'
-    port: 8443
-    server: 'hysteria.udpgw.com'
-    skip-cert-verify: true
-    sni: 'sni-here.com'
-    tls: false
-    type: 'hysteria2'
-    _poolOnly: true
-  - name: 'EE · VLESS · shaoyouvip · 2B323477'
-    type: 'vless'
-    server: '31.58.212.76'
-    port: 8443
-    reality-opts:
-      public-key: 'wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM'
-      short-id: '8c5d1aac44870976'
-    uuid: 'd6f86ea2-e932-4ee8-aa54-e5203d42c173'
-    client-fingerprint: 'chrome'
-    encryption: 'none'
-    flow: 'xtls-rprx-vision'
-    network: 'tcp'
-    tls: true
-    udp: true
-    xudp: true
-    packet-encoding: 'xudp'
-    servername: 'frames.larchstatic.com'
-    _poolOnly: true
-  - name: 'NL · VLESS · shaoyouvip · E67A30BD'
-    type: 'vless'
-    server: 'data4.inboxlv.app'
-    port: 443
-    reality-opts:
-      public-key: '12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM'
-    uuid: 'e3b4183a-a631-4afa-ba34-e092ed662b6c'
-    client-fingerprint: 'firefox'
-    flow: 'xtls-rprx-vision'
-    network: 'tcp'
-    tls: true
-    udp: true
-    servername: 'data4.inboxlv.app'
-    _poolOnly: true
-  - name: '[ermaozi-subscribe] 🇮🇪IE_2|2.4MB/s'
-    password: 'None'
-    port: 443
-    server: '34.249.214.108'
-    skip-cert-verify: true
-    tls: true
-    type: 'http'
-    _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] TW - zhuhai.uk'
-    type: 'http'
-    server: 'twmoon1-cdn-route.couldflare-cdn.com'
-    port: 1443
-    username: 'mrwdfNTD8M79LCukCieldrqZWqs='
-    password: 'exaxgqkKkd0TAMrCxeonWg=='
-    tls: true
-    sni: 'twmoon1-cdn-route.couldflare-cdn.com'
-    _poolOnly: true
-  - name: '[share-daily-node] US-HTTP-10'
-    type: 'http'
-    server: '162.244.227.36'
-    port: 443
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: 'S03-093-vless-152.69.226.63'
-    network: 'ws'
-    port: 25555
-    server: '152.69.226.63'
-    tls: false
-    type: 'vless'
-    uuid: '27c5483f-17f4-48ae-9a04-def53d88440d'
-    ws-opts:
-      path: '/'
-    udp: true
-    _poolOnly: true
-  - name: '[ermaozi-subscribe] FR_speednode_0011'
-    port: 23856
-    server: '51.159.225.196'
-    skip-cert-verify: true
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_15|316KB/s|R002-260618'
-    port: 443
-    server: '103.82.101.43'
-    skip-cert-verify: true
-    sni: '76d1d3ecadca44efa2339867d7dfc9a1-8e928736d0f8dbdc.apache-iv.com'
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_19|209KB/s|R002-260618'
-    port: 443
-    server: '185.140.209.235'
-    skip-cert-verify: true
-    sni: '482c8436a1f7c908b48a1757abb5dd79-ce85c45206570905.apache-iv.com'
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - name: '[ermaozi-subscribe] 🇫🇷FR_3|1.1MB/s|P002-260618'
-    password: 'None'
-    port: 6103
-    server: '87.98.174.157'
-    skip-cert-verify: true
-    sub_tag: 'P002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    x-toolall-mihomo: true
-    _poolOnly: true
-  - name: '[free-v2ray-verified-clash] DE 🇩🇪 | @Raydikalx | 0F237F'
-    server: '179.254.115.118'
-    port: 443
-    type: 'vless'
-    uuid: '26843758-24de-4f76-b5d0-624038e353c4'
-    udp: true
-    tls: true
-    servername: '15d7fft.nl11.h1clayd.click'
-    reality-opts:
-      public-key: 'xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4'
-      short-id: 'c71118d9399fb8c2'
-    client-fingerprint: 'firefox'
-    network: 'tcp'
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_11|243KB/s|R002-260618'
-    port: 6103
-    server: '87.98.174.157'
-    skip-cert-verify: true
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - name: 'NL · VLESS · shaoyouvip · F1F2CEEF'
-    type: 'vless'
-    server: 'data5.inboxlv.app'
-    port: 443
-    reality-opts:
-      public-key: '12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM'
-    uuid: 'e3b4183a-a631-4afa-ba34-e092ed662b6c'
-    client-fingerprint: 'firefox'
-    flow: 'xtls-rprx-vision'
-    network: 'tcp'
-    tls: true
-    udp: true
-    servername: 'data5.inboxlv.app'
-    _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] NL - zhuhai.uk 04'
-    type: 'http'
-    server: '84.17.47.124'
-    port: 9002
-    tls: true
-    sni: '84.17.47.124'
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_11|430KB/s'
-    password: 'null'
-    port: 9002
-    server: '84.17.47.148'
-    skip-cert-verify: true
-    tls: true
-    type: 'http'
-    username: 'null'
-    udp: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_72|492KB/s|R002-260618'
-    port: 9002
-    server: '84.17.47.150'
-    skip-cert-verify: true
-    sni: '84.17.47.150'
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_17|327KB/s|P002-260618'
-    password: ''
-    port: 9002
-    server: '84.17.47.146'
-    skip-cert-verify: true
-    sub_tag: 'P002-260618'
-    tls: true
-    type: 'http'
-    username: ''
-    udp: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_39|227KB/s|R002-260618'
-    password: 'null'
-    port: 9002
-    server: '84.17.47.146'
-    skip-cert-verify: true
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    username: 'null'
-    udp: true
-    _poolOnly: true
-  - alterId: '0'
-    cipher: 'auto'
-    name: '[cbusifabcap-clashmeta] 🇧🇷BR_7|666KB/s|S004-260618'
-    network: 'tcp'
-    port: 1270
-    server: '103.14.27.207'
-    skip-cert-verify: false
-    sub_tag: 'S004-260618'
-    tls: true
-    type: 'vmess'
-    udp: true
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    xudp: true
-    packet-encoding: 'xudp'
-    servername: 'xmfhlpy.com'
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_20|579KB/s|K001-260618'
-    password: 'null'
-    port: 443
-    server: '213.109.163.119'
-    skip-cert-verify: true
-    sub_tag: 'K001-260618'
-    tls: true
-    type: 'http'
-    username: 'null'
-    udp: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_77|210KB/s'
-    password: 'null'
-    port: 9002
-    server: '158.173.154.5'
-    skip-cert-verify: true
-    tls: true
-    type: 'http'
-    username: 'null'
-    udp: true
-    _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] KR - zhuhai.uk'
-    type: 'http'
-    server: '152.69.230.221'
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - alterId: '0'
-    cipher: 'auto'
-    name: '[cbusifabcap-clashmeta] 🇧🇷BR_6|647KB/s|M003-260806'
-    network: 'tcp'
-    port: 1270
-    server: '103.88.232.55'
-    skip-cert-verify: false
-    sub_tag: 'M003-260806'
-    tls: true
-    type: 'vmess'
-    udp: true
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    xudp: true
-    packet-encoding: 'xudp'
-    servername: 'xmfhlpy.com'
-    _poolOnly: true
   - type: 'vmess'
-    name: 'HK 🇭🇰 | @Raydikalx | 95AE71'
-    server: '156.245.232.239'
-    port: 35043
-    uuid: 'b15e481d-17e4-41a8-84c2-23d4f0514d9a'
-    alterId: 0
-    cipher: 'auto'
-    tls: false
-    sni: '156.245.232.239'
-    network: 'ws'
-    ws-opts:
-      path: '/'
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] 🇩🇪DE_174|2.7MB/s|K001-260618'
-    password: 'None'
-    port: 9002
-    server: '158.173.154.3'
-    skip-cert-verify: true
-    sub_tag: 'K001-260618'
-    tls: true
-    type: 'http'
-    username: ''
-    udp: true
-    _poolOnly: true
-  - name: '[ermaozi-subscribe] 🇩🇪DE_11|2.5MB/s'
-    port: 9002
-    server: '158.173.154.3'
-    skip-cert-verify: true
-    tls: true
-    type: 'http'
-    _poolOnly: true
-  - name: '[share-daily-node] US-HTTP-97'
-    type: 'http'
-    server: '107.151.238.27'
-    port: 443
-    udp: true
-    tls: true
-    sni: '6b97ee1b.acsnet.co'
-    skip-cert-verify: false
-    username: 'testuser1'
-    password: 'e4b72b531a2d10900519'
-    _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] NL - zhuhai.uk 02'
-    type: 'http'
-    server: '84.17.47.125'
-    port: 9002
-    tls: true
-    sni: '84.17.47.125'
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] 🇩🇪DE_19|4.6MB/s|R002-260618'
-    port: 9002
-    server: '158.173.154.4'
-    skip-cert-verify: true
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] 🇩🇪DE_43|5.8MB/s|R002-260618'
-    port: 9002
-    server: '158.173.154.2'
-    skip-cert-verify: true
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_37|279KB/s|R002-260618'
-    port: 443
-    server: '91.92.250.33'
-    skip-cert-verify: true
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - name: '[share-daily-node] DE-HTTP-06'
-    type: 'http'
-    server: '159.69.94.125'
-    port: 443
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - type: 'vmess'
-    name: 'US 🇺🇸 | @Raydikalx | 4CCAC4'
-    server: '142.171.48.179'
-    port: 28167
-    uuid: 'c5d9e8a0-6281-4d0e-8a8a-63adf30b7478'
-    alterId: 0
-    cipher: 'auto'
-    tls: false
-    network: 'ws'
-    ws-opts:
-      path: '/'
-      headers:
-        Host: 'gw.alicdn.com'
-    _poolOnly: true
-  - name: '[ermaozi-subscribe] 🇭🇰HK_1|1.3MB/s'
-    port: 3128
-    server: '119.28.24.235'
-    skip-cert-verify: true
-    tls: true
-    type: 'http'
-    _poolOnly: true
-  - type: 'vmess'
-    name: 'US 🇺🇸 | @Raydikalx | A645A9'
-    server: '142.171.48.179'
-    port: 28167
-    uuid: '6da034c2-fc93-4f06-bee0-0714db94c61f'
-    alterId: 0
-    cipher: 'auto'
-    tls: false
-    network: 'ws'
-    ws-opts:
-      path: '/'
-      headers:
-        Host: 'gw.alicdn.com'
-    _poolOnly: true
-  - type: 'vmess'
-    name: 'US 🇺🇸 | @Raydikalx | 9FB739'
-    server: '142.171.48.179'
-    port: 28167
-    uuid: 'ebb4ecd5-4838-4c80-8064-68a084cc46dd'
-    alterId: 0
-    cipher: 'auto'
-    tls: false
-    network: 'ws'
-    ws-opts:
-      path: '/'
-      headers:
-        Host: 'gw.alicdn.com'
-    _poolOnly: true
-  - name: '[share-daily-node] NL-HTTP-05'
-    type: 'http'
-    server: '84.17.47.125'
-    port: 9002
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    password: 'None'
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_112|325KB/s'
-    password: 'null'
-    port: 9002
-    server: '158.173.154.2'
-    skip-cert-verify: true
-    tls: true
-    type: 'http'
-    username: 'null'
-    udp: true
-    _poolOnly: true
-  - name: '[ermaozi-subscribe] 🇩🇪DE_7|3.4MB/s|P002-260618'
-    password: 'None'
-    port: 9002
-    server: '158.173.154.2'
-    skip-cert-verify: true
-    sub_tag: 'P002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    x-toolall-mihomo: true
-    _poolOnly: true
-  - name: '[ermaozi-subscribe] 🇫🇷FR_2|1.6MB/s|R002-260618'
-    port: 443
-    server: '82.66.235.221'
-    skip-cert-verify: true
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    x-toolall-mihomo: true
-    _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] SG - zhuhai.uk'
-    type: 'http'
-    server: '43.160.239.37'
-    port: 443
-    tls: true
-    sni: '43.160.239.37'
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[ermaozi-subscribe] 🇫🇷FR_1|2.7MB/s|K001-260618'
-    password: 'None'
-    port: 443
-    server: '82.66.235.221'
-    skip-cert-verify: true
-    sub_tag: 'K001-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    x-toolall-mihomo: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_116|222KB/s|P002-260618'
-    password: 'None'
-    port: 443
-    server: '87.106.223.158'
-    skip-cert-verify: true
-    sub_tag: 'P002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - name: '🇮🇱 以色列 | ISR'
-    server: '196.196.148.247'
-    port: 443
-    type: 'vless'
-    uuid: 'd667b167-9fb1-46b9-a1fc-0893028bc8da'
-    tls: true
-    reality-opts:
-      public-key: 'pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8'
-      short-id: '3fa7061ba75a8305'
-    servername: '6bab49t.pl4.h1clayd.click'
-    client-fingerprint: 'firefox'
-    network: 'tcp'
-    udp: true
-    _poolOnly: true
-  - name: '[free-v2ray-verified-clash] CY 🇨🇾 | @Raydikalx | 772702'
-    server: '45.88.176.223'
-    port: 443
-    type: 'vless'
-    uuid: 'd73e3cdc-a80b-4e73-a11b-cc467d7a84f8'
-    udp: true
-    tls: true
-    servername: 'm.yourvibe.my'
-    client-fingerprint: 'firefox'
-    network: 'xhttp'
-    xhttp-opts:
-      path: '/media/e1c76c'
-      host: 'm.yourvibe.my'
-      mode: 'auto'
-    _poolOnly: true
-  - name: '[ermaozi-subscribe] 🇩🇪DE_8|2.6MB/s|R002-260618'
-    port: 443
-    server: '87.106.223.158'
-    skip-cert-verify: true
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    x-toolall-mihomo: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_15|598KB/s'
-    password: ''
-    port: 9002
-    server: '84.17.47.147'
-    skip-cert-verify: true
-    tls: true
-    type: 'http'
-    username: ''
-    udp: true
-    _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] NL - zhuhai.uk'
-    type: 'http'
-    server: '84.17.47.126'
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[share-daily-node] PL-HTTP-01'
-    type: 'http'
-    server: '151.115.54.133'
-    port: 443
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - type: 'anytls'
-    name: '🇹🇼_TW_台湾_IPV4'
-    server: 'mfjh645drfj1dr6j5.df6h451rh.xin'
-    port: 443
-    password: '0324fbc29561'
-    tls: true
-    servername: 'px.ads.linkedin.com'
-    sni: 'px.ads.linkedin.com'
-    skip-cert-verify: true
-    client-fingerprint: 'chrome'
-    _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] PL - zhuhai.uk'
-    type: 'http'
-    server: '151.115.54.133'
-    port: 443
-    username: 'null'
-    password: 'None'
-    tls: true
-    sni: '151.115.54.133'
-    skip-cert-verify: true
-    _poolOnly: true
-  - type: 'vmess'
-    name: 'HK 🇭🇰 | @Raydikalx | 9D01B9'
-    server: '156.245.232.239'
-    port: 35043
-    uuid: 'b15e481d-17e4-41a8-84c2-23d4f0514d9a'
-    alterId: 0
-    cipher: 'auto'
-    tls: false
-    sni: 'www.pubgmobile.com'
-    network: 'ws'
-    ws-opts:
-      path: '/'
-    _poolOnly: true
-  - name: '[ermaozi-subscribe] NL_speednode_0015'
-    port: 9002
-    server: '84.17.47.125'
-    skip-cert-verify: true
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] 🇩🇪DE_17|968KB/s|R002-260618'
-    port: 443
-    server: '176.94.74.21'
-    skip-cert-verify: true
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - name: '[share-daily-node] NL-HTTP-78'
-    type: 'http'
-    server: '82.196.9.7'
-    port: 443
-    udp: true
-    tls: true
-    sni: '52c40907.acsnet.co'
-    skip-cert-verify: false
-    username: 'testuser1'
-    password: 'e4b72b531a2d10900519'
-    _poolOnly: true
-  - type: 'vmess'
-    name: 'HK 🇭🇰 | @Raydikalx | 570F14'
-    server: '156.245.232.239'
-    port: 35043
-    uuid: 'b15e481d-17e4-41a8-84c2-23d4f0514d9a'
-    alterId: 0
-    cipher: 'auto'
-    tls: false
-    sni: 'www.pubgmobile.com'
-    network: 'ws'
-    ws-opts:
-      path: '/'
-      headers:
-        Host: 'www.pubgmobile.com'
-    _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] DE - zhuhai.uk 03'
-    type: 'http'
-    server: '217.92.132.233'
-    port: 443
-    tls: true
-    sni: '217.92.132.233'
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '🇸🇦[www.v2nodes.com] vless-SA-1...'
-    network: 'ws'
-    port: 80
-    server: 'platform128.golnamakcert.top'
-    tls: false
-    type: 'vless'
-    uuid: 'e13cf851-b4fd-413b-8d49-146e6eb8e5d4'
-    ws-opts:
-      headers:
-        Host: 'platform128.halalkhor.info'
-      path: '/platform128'
-    _poolOnly: true
-  - type: 'vless'
-    name: '🇦🇹[www.v2nodes.com] vless-AT-a0cb60f048c0544c'
-    server: '91.199.147.41'
-    port: 443
-    tls: true
-    uuid: '4d945644-69ab-47e0-98b3-d43a6313135d'
-    network: 'ws'
-    sni: 'mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV'
-    ws-opts:
-      path: '/vl/SaXqikbSPA3ImtmZKAFin?ed=2560fp=chromefp=chrome'
-      headers:
-        Host: 'mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV'
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_48|344KB/s|R002-260618'
-    port: 443
-    server: '217.92.132.233'
-    skip-cert-verify: true
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] SE - zhuhai.uk 02'
-    type: 'http'
-    server: '77.221.136.60'
-    port: 8443
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_70|276KB/s|K001-260618'
-    password: 'None'
-    port: 443
-    server: '89.124.11.9'
-    skip-cert-verify: true
-    sub_tag: 'K001-260618'
-    tls: true
-    type: 'http'
-    username: ''
-    udp: true
-    _poolOnly: true
-  - name: '[share-daily-node] NL-HTTP-80'
-    type: 'http'
-    server: '5.2.73.112'
-    port: 443
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_5|198KB/s|P002-260618'
-    password: 'e4b72b531a2d10900519'
-    port: 443
-    server: '167.172.172.190'
-    skip-cert-verify: true
-    sub_tag: 'P002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    username: 'testuser1'
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] 🇩🇪DE_2|581KB/s|R002-260618'
-    password: 'e4b72b531a2d10900519'
-    port: 443
-    server: '167.172.172.190'
-    skip-cert-verify: true
-    sni: 'a7acacbe.acsnet.co'
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    username: 'testuser1'
-    udp: true
-    _poolOnly: true
-  - type: 'vless'
-    name: '🇸🇦[www.v2nodes.com] vless-SA-1...-e8212b85b883b485'
-    server: 'platform128.golnamakcert.top'
-    port: 80
-    tls: false
-    uuid: 'e13cf851-b4fd-413b-8d49-146e6eb8e5d4'
-    network: 'ws'
-    sni: 'platform128.halalkhor.info'
-    ws-opts:
-      path: '/platform128'
-      headers:
-        Host: 'platform128.halalkhor.info'
-    _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] ID - zhuhai.uk'
-    type: 'http'
-    server: '103.86.117.202'
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[share-daily-node] SG-HTTP-05'
-    type: 'http'
-    server: '185.250.38.137'
-    port: 443
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[ermaozi-subscribe] LV_speednode_0020'
-    port: 443
-    server: '185.219.159.15'
-    skip-cert-verify: true
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_22|407KB/s|R002-260618'
-    port: 443
-    server: '185.219.159.16'
-    skip-cert-verify: true
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - name: '[share-daily-node] RO-HTTP-19'
-    type: 'http'
-    server: '193.176.84.25'
-    port: 9002
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - client-fingerprint: 'chrome'
-    name: '🇦🇹[www.v2nodes.com] vless-AT'
-    network: 'ws'
-    port: 443
-    server: '91.199.147.41'
-    servername: 'mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV'
-    tls: true
-    type: 'vless'
-    uuid: '4d945644-69ab-47e0-98b3-d43a6313135d'
-    ws-opts:
-      headers:
-        Host: 'mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV'
-      path: '/vl/SaXqikbSPA3ImtmZKAFin?ed=2560fp=chrome'
-    _poolOnly: true
-  - name: '[share-daily-node] FR-HTTP-01'
-    type: 'http'
-    server: '141.94.16.4'
-    port: 443
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_67|167KB/s|K001-260618'
-    password: 'None'
-    port: 443
-    server: '62.90.77.30'
-    skip-cert-verify: true
-    sub_tag: 'K001-260618'
-    tls: true
-    type: 'http'
-    username: ''
-    udp: true
-    _poolOnly: true
-  - name: '[share-daily-node] RO-HTTP-24'
-    type: 'http'
-    server: '193.176.84.20'
-    port: 9002
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] 🇧🇷BR_1|567KB/s|R002-260618'
-    port: 443
-    server: '134.65.17.77'
-    skip-cert-verify: true
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] IL - zhuhai.uk'
-    type: 'http'
-    server: '62.90.77.30'
-    port: 443
-    username: 'null'
-    password: 'null'
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[ermaozi-subscribe] IL_speednode_0011'
-    port: 443
-    server: '62.90.77.30'
-    skip-cert-verify: true
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] 🇧🇷BR_5|569KB/s|K001-260618'
-    password: 'null'
-    port: 443
-    server: '134.65.17.77'
-    skip-cert-verify: true
-    sub_tag: 'K001-260618'
-    tls: true
-    type: 'http'
-    username: 'null'
-    udp: true
-    _poolOnly: true
-  - name: '[ermaozi-subscribe] RO_speednode_0021'
-    port: 9002
-    server: '193.176.84.26'
-    skip-cert-verify: true
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - name: '[share-daily-node] RO-HTTP-16'
-    type: 'http'
-    server: '193.176.84.24'
-    port: 9002
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_4|858KB/s'
-    port: 9002
-    server: '193.176.84.39'
-    skip-cert-verify: true
-    sni: 'www.bing.com'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - name: '[share-daily-node] RO-HTTP-57'
-    type: 'http'
-    server: '193.176.84.21'
-    port: 9002
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[share-daily-node] RO-HTTP-63'
-    type: 'http'
-    server: '193.176.84.36'
-    port: 9002
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    password: 'None'
-    _poolOnly: true
-  - name: '[share-daily-node] RO-HTTP-04'
-    type: 'http'
-    server: '193.176.84.31'
-    port: 9002
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    password: 'None'
-    _poolOnly: true
-  - name: '[share-daily-node] RO-HTTP-01'
-    type: 'http'
-    server: '193.176.84.27'
-    port: 9002
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[share-daily-node] SG-HTTP-24'
-    type: 'http'
-    server: '154.26.139.14'
-    port: 443
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_42|228KB/s|P002-260618'
-    password: 'null'
-    port: 9002
-    server: '193.176.84.30'
-    skip-cert-verify: true
-    sub_tag: 'P002-260618'
-    tls: true
-    type: 'http'
-    username: 'null'
-    udp: true
-    _poolOnly: true
-  - name: '[share-daily-node] RO-HTTP-02'
-    type: 'http'
-    server: '193.176.84.17'
-    port: 9002
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: 'ZZ · VLESS · yudou · AA2A2E60'
-    type: 'vless'
-    server: '83.141.70.167'
-    port: 443
-    reality-opts:
-      public-key: 'rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY'
-      short-id: '8b8dd8a1c0c468d3'
-    uuid: '8c0676ea-ac9f-4de5-9c6f-b0de31e38704'
-    flow: 'xtls-rprx-vision'
-    udp: true
-    tls: true
-    servername: 'ch.primarymaster.online'
-    sni: 'ch.primarymaster.online'
-    skip-cert-verify: false
-    client-fingerprint: 'chrome'
-    _poolOnly: true
-  - name: '[share-daily-node] RO-HTTP-10'
-    type: 'http'
-    server: '193.176.84.34'
-    port: 9002
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    password: 'None'
-    _poolOnly: true
-  - name: '[share-daily-node] SG-HTTP-17'
-    type: 'http'
-    server: '154.26.138.216'
-    port: 443
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_13|210KB/s|R002-260618'
-    password: 'null'
-    port: 9002
-    server: '193.176.84.17'
-    skip-cert-verify: true
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    username: 'null'
-    udp: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_54|96KB/s|K001-260618'
-    password: 'None'
-    port: 443
-    server: '154.26.139.24'
-    skip-cert-verify: true
-    sub_tag: 'K001-260618'
-    tls: true
-    type: 'http'
-    username: ''
-    udp: true
-    _poolOnly: true
-  - name: '[share-daily-node] RO-HTTP-13'
-    type: 'http'
-    server: '193.176.84.32'
-    port: 9002
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[share-daily-node] RO-HTTP-23'
-    type: 'http'
-    server: '193.176.84.35'
-    port: 9002
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    username: 'null'
-    password: 'null'
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_25|261KB/s'
-    port: 9002
-    server: '193.176.84.20'
-    skip-cert-verify: true
-    sni: 'www.bing.com'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_40|505KB/s|P002-260618'
-    password: ''
-    port: 9002
-    server: '193.176.84.16'
-    skip-cert-verify: true
-    sub_tag: 'P002-260618'
-    tls: true
-    type: 'http'
-    username: ''
-    udp: true
-    _poolOnly: true
-  - name: '[share-daily-node] RO-HTTP-06'
-    type: 'http'
-    server: '193.176.84.33'
-    port: 9002
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[share-daily-node] SG-HTTP-20'
-    type: 'http'
-    server: '194.233.73.140'
-    port: 443
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] RO - zhuhai.uk 02'
-    type: 'http'
-    server: '193.176.84.32'
-    port: 9002
-    username: 'null'
-    password: 'null'
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[share-daily-node] SG-HTTP-16'
-    type: 'http'
-    server: '154.26.138.241'
-    port: 443
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] RO - zhuhai.uk 04'
-    type: 'http'
-    server: '193.176.84.17'
-    port: 9002
-    tls: true
-    sni: 'www.bing.com'
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[share-daily-node] RO-HTTP-11'
-    type: 'http'
-    server: '193.176.84.23'
-    port: 9002
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    password: 'None'
-    _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] SG - zhuhai.uk 02'
-    type: 'http'
-    server: '154.26.139.24'
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[ermaozi-subscribe] RO_speednode_0022'
-    port: 9002
-    server: '193.176.84.34'
-    skip-cert-verify: true
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - name: '[share-daily-node] SG-HTTP-21'
-    type: 'http'
-    server: '154.26.139.7'
-    port: 443
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[share-daily-node] RO-HTTP-12'
-    type: 'http'
-    server: '193.176.84.30'
-    port: 9002
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[share-daily-node] RO-HTTP-65'
-    type: 'http'
-    server: '193.176.84.37'
-    port: 9002
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - type: 'vmess'
-    name: 'US 🇺🇸 | @Raydikalx | 3C1FC9'
-    server: 'sg-vm.5577472.xyz'
-    port: 443
-    uuid: '367d1b1c-65b0-4b6c-a969-6eabc66e5824'
-    alterId: 0
-    cipher: 'auto'
-    tls: true
-    network: 'ws'
-    ws-opts:
-      path: '/vmess-argo'
-      headers:
-        Host: 'sg-vm.5577472.xyz'
-    _poolOnly: true
-  - name: '[share-daily-node] SG-HTTP-03'
-    type: 'http'
-    server: '154.26.138.248'
-    port: 443
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_45|840KB/s|R002-260618'
-    port: 9002
-    server: '193.176.84.18'
-    skip-cert-verify: true
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] SG - zhuhai.uk 03'
-    type: 'http'
-    server: '213.35.107.110'
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: 'FR · HTTP · shaoyouvip · F699D302'
-    type: 'http'
-    server: '83.206.1.225'
-    port: 8090
-    skip-cert-verify: true
-    tls: true
-    udp: true
-    username: 'null'
-    password: 'null'
-    _poolOnly: true
-  - name: '[share-daily-node] SG-HTTP-12'
-    type: 'http'
-    server: '154.26.138.236'
-    port: 443
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[share-daily-node] SG-HTTP-07'
-    type: 'http'
-    server: '154.26.139.23'
-    port: 443
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[share-daily-node] SG-HTTP-31'
-    type: 'http'
-    server: '154.26.139.27'
-    port: 443
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[share-daily-node] SG-HTTP-09'
-    type: 'http'
-    server: '154.26.138.233'
-    port: 443
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[share-daily-node] SG-HTTP-25'
-    type: 'http'
-    server: '154.26.138.156'
-    port: 443
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[share-daily-node] SG-HTTP-06'
-    type: 'http'
-    server: '185.250.38.135'
-    port: 443
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[share-daily-node] SG-HTTP-14'
-    type: 'http'
-    server: '154.26.138.249'
-    port: 443
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: 'US · VMESS · ts-sf-clash · 23A1855D'
-    type: 'vmess'
-    server: 'sg-vm.5577472.xyz'
-    port: 443
-    uuid: '367d1b1c-65b0-4b6c-a969-6eabc66e5824'
-    alterId: 0
-    cipher: 'auto'
-    tls: true
-    skip-cert-verify: true
-    network: 'ws'
-    ws-opts:
-      path: '/vmess-argo'
-      headers:
-        host: 'sg-vm.5577472.xyz'
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓OtherT1_1|342KB/s|R002-260618'
-    port: 8443
-    server: '45.142.141.5'
-    skip-cert-verify: true
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - type: 'hysteria'
-    name: 'S03-007-hysteria-38.6.222.132'
-    server: '38.6.222.132'
-    port: 11008
-    password: 'dongtaiwang.com'
-    tls: true
-    servername: 'bing.com'
-    sni: 'bing.com'
-    skip-cert-verify: true
-    alpn:
-      - 'h3'
-    up: '11'
-    down: '55'
-    auth-str: 'dongtaiwang.com'
-    udp: true
-    _poolOnly: true
-  - name: '🇳🇱 荷兰 | NLD 5-source-6b7a6617c83a4453'
-    server: 'data2.inboxlv.app'
-    port: 443
-    type: 'vless'
-    uuid: 'e3b4183a-a631-4afa-ba34-e092ed662b6c'
-    tls: true
-    flow: 'xtls-rprx-vision'
-    reality-opts:
-      public-key: '12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM'
-    servername: 'data2.inboxlv.app'
-    client-fingerprint: 'firefox'
-    network: 'tcp'
-    udp: true
-    _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] IT - zhuhai.uk 04'
-    type: 'http'
-    server: '109.116.41.154'
-    port: 443
-    tls: true
-    sni: '109.116.41.154'
-    skip-cert-verify: true
-    _poolOnly: true
-  - type: 'vmess'
-    name: 'US 🇺🇸 | @Raydikalx | 53C905'
-    server: '141.193.213.21'
-    port: 8443
-    uuid: 'bd67fcd2-ec34-40a6-aac6-67731f2d7011'
-    alterId: 0
-    cipher: 'auto'
-    tls: true
-    network: 'ws'
-    ws-opts:
-      path: '/'
-      headers:
-        Host: 'matrix.phonicsindia.mobi'
-    _poolOnly: true
-  - type: 'vmess'
-    name: 'US 🇺🇸 | @Raydikalx | F2A500'
-    server: '141.193.213.20'
-    port: 8443
-    uuid: 'bd67fcd2-ec34-40a6-aac6-67731f2d7011'
-    alterId: 0
-    cipher: 'auto'
-    tls: true
-    sni: 'matrix.phonicsindia.mobi'
-    network: 'ws'
-    ws-opts:
-      path: '/'
-      headers:
-        Host: 'matrix.phonicsindia.mobi'
-    _poolOnly: true
-  - type: 'vmess'
-    name: 'US 🇺🇸 | @Raydikalx | 828A98'
-    server: '141.193.213.21'
-    port: 8443
-    uuid: 'bd67fcd2-ec34-40a6-aac6-67731f2d7011'
-    alterId: 0
-    cipher: 'auto'
-    tls: true
-    sni: 'matrix.phonicsindia.mobi'
-    network: 'ws'
-    ws-opts:
-      path: '/'
-      headers:
-        Host: 'matrix.phonicsindia.mobi'
-    _poolOnly: true
-  - name: '[share-daily-node] SG-HTTP-08'
-    type: 'http'
-    server: '154.26.138.166'
-    port: 443
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_5|1.7MB/s|K001-260618'
-    password: 'None'
-    port: 1446
-    server: '46.29.166.134'
-    skip-cert-verify: true
-    sub_tag: 'K001-260618'
-    tls: true
-    type: 'http'
-    username: ''
-    udp: true
-    _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] ID - zhuhai.uk 02'
-    type: 'socks5'
-    server: '198.87.102.86'
-    port: 62000
-    username: 'Q7rN4d2S'
-    password: 'KzL82W3E'
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_34|242KB/s|R002-260618'
-    port: 8090
-    server: '80.24.34.107'
-    skip-cert-verify: true
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] GB - zhuhai.uk'
-    type: 'http'
-    server: '206.189.118.214'
-    port: 443
-    username: 'testuser1'
-    password: 'e4b72b531a2d10900519'
-    tls: true
-    sni: 'cebd76d6.acsnet.co'
-    _poolOnly: true
-  - name: 'ZZ · VLESS · clashstair · E5D2EC6F'
-    type: 'vless'
-    server: '83.141.73.90'
-    port: 443
-    reality-opts:
-      public-key: 'cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w'
-      short-id: '449f801b009f33f4'
-    uuid: 'e894c08a-fecc-46f5-bf03-c95d0274c79d'
-    udp: true
-    tls: true
-    servername: 'e293c7t.us6.h1clayd.click'
-    client-fingerprint: 'firefox'
-    flow: 'xtls-rprx-vision'
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_4|227KB/s|R002-260618'
-    password: 'null'
-    port: 9002
-    server: '193.176.84.37'
-    skip-cert-verify: true
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    username: 'null'
-    udp: true
-    _poolOnly: true
-  - type: 'hysteria'
-    name: 'S03-002-hysteria-137.175.82.41'
-    server: '137.175.82.41'
-    port: 20022
-    password: 'dongtaiwang.com'
-    tls: true
-    servername: 'bing.com'
-    sni: 'bing.com'
-    skip-cert-verify: true
-    alpn:
-      - 'h3'
-    up: '11'
-    down: '55'
-    auth-str: 'dongtaiwang.com'
-    udp: true
-    _poolOnly: true
-  - name: 'US · HYSTERIA · shaoyouvip · B44441D2'
-    type: 'hysteria'
-    server: '137.175.82.42'
-    port: 20022
-    alpn:
-      - 'h3'
-    down: '20'
-    servername: 'bing.com'
-    skip-cert-verify: true
-    sni: 'bing.com'
-    up: '20'
-    udp: true
-    password: 'dongtaiwang.com'
-    auth-str: 'dongtaiwang.com'
-    _poolOnly: true
-  - type: 'hysteria'
-    name: '🇺🇸_US_美国_IPV4 (3)'
-    server: '137.175.82.42'
-    port: 20022
-    password: 'dongtaiwang.com'
-    tls: true
-    servername: 'bing.com'
-    sni: 'bing.com'
-    skip-cert-verify: true
-    alpn:
-      - 'h3'
-    up: '20'
-    down: '20'
-    auth-str: 'dongtaiwang.com'
-    _poolOnly: true
-  - name: '🇺🇸 United States 146'
-    type: 'hysteria'
-    server: '137.175.82.44'
-    port: 20022
-    auth-str: 'dongtaiwang.com'
-    up: '11 Mbps'
-    down: '55 Mbps'
-    skip-cert-verify: true
-    alpn:
-      - 'h3'
-    _poolOnly: true
-  - type: 'vmess'
-    name: 'US 🇺🇸 | @Raydikalx | A2D3B1'
-    server: '169.197.142.22'
-    port: 18000
-    uuid: 'f8c8dc3d-0d37-46b0-8b34-a7232882fcfe'
-    alterId: 0
-    cipher: 'auto'
-    tls: false
-    sni: '/?telegram---planb_net---planb_net---planb_net---planb_net'
-    network: 'tcp'
-    _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] US - zhuhai.uk 15'
-    type: 'http'
-    server: '137.175.22.52'
-    port: 443
-    tls: true
-    sni: '137.175.22.52'
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[cbusifabcap-uri] 🇨🇭CH_5|4.9MB/s|R002-260618'
-    type: 'hysteria2'
-    server: '140.238.213.114'
-    port: 50160
-    password: '84a506ca5aca505696a454d828420b3f'
-    tls: true
-    sni: 'www.bing.com'
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '🇺🇸 United States 134'
-    type: 'hysteria'
-    server: '137.175.82.43'
-    port: 20022
-    auth-str: 'dongtaiwang.com'
-    up: '20 Mbps'
-    down: '20 Mbps'
-    sni: 'bing.com'
-    skip-cert-verify: true
-    alpn:
-      - 'h3'
-    _poolOnly: true
-  - name: 'FR · HYSTERIA · shaoyouvip · D37A67E2'
-    type: 'hysteria'
-    server: '163.172.117.163'
-    port: 36699
-    alpn:
-      - 'h3'
-    down: '55'
-    obfs: ''
-    protocol: ''
-    skip-cert-verify: true
-    sni: 'bing.com'
-    up: '11'
-    udp: true
-    auth-str: 'dongtaiwang.com'
-    _poolOnly: true
-  - name: 'ZZ · VLESS · yudou · F16F5628'
-    type: 'vless'
-    server: '13.141.36.10'
-    port: 443
-    reality-opts:
-      public-key: 'zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE'
-      short-id: '50a749f0eccb628c'
-    uuid: 'cda0862a-0f87-4be9-8ed8-1d0c9e382839'
-    udp: true
-    tls: true
-    servername: '15b171g.nl7.h1clayd.click'
-    sni: '15b171g.nl7.h1clayd.click'
-    skip-cert-verify: false
-    client-fingerprint: 'firefox'
-    network: 'grpc'
-    grpc-opts:
-      grpc-service-name: '5b79e8a94241'
-    _poolOnly: true
-  - type: 'vmess'
-    name: 'US 🇺🇸 | @Raydikalx | E0A4A0'
-    server: '169.197.142.22'
+    name: 'US 🇺🇸 | @Raydikalx | C88267'
+    server: '67.220.85.46'
     port: 18000
     uuid: 'f8c8dc3d-0d37-46b0-8b34-a7232882fcfe'
     alterId: 0
@@ -2869,533 +23,439 @@ proxies:
     sni: 'community.fastly.steamstatic.com'
     network: 'tcp'
     _poolOnly: true
-  - name: '[share-daily-node] JP-HTTP-03'
+  - cipher: 'chacha20-ietf-poly1305'
+    name: 'shadowsocks-1827146529'
+    password: 'eDfN7SODQceIOmIAbtJJtK'
+    port: 443
+    server: '198.98.53.130'
+    type: 'ss'
+    udp: true
+    _poolOnly: true
+  - cipher: 'aes-256-gcm'
+    name: 'shadowsocks-1827147869'
+    password: 'cdBIDV42DCwnfIN'
+    port: 8119
+    server: '51.79.64.198'
+    type: 'ss'
+    udp: true
+    _poolOnly: true
+  - name: '[cbusifabcap-clashmeta] ❓Other_20|273KB/s|K001-260618'
+    password: ''
+    port: 443
+    server: 'berniesbodybla.fun'
+    skip-cert-verify: true
+    sub_tag: 'K001-260618'
+    tls: true
     type: 'http'
-    server: 'fan.587475.xyz'
-    port: 443
+    username: ''
     udp: true
-    tls: true
-    sni: 'fan.587475.xyz'
-    skip-cert-verify: false
+    sni: 'berniesbodybla.fun'
     _poolOnly: true
-  - name: '🇳🇱 荷兰 | NLD 8'
-    server: '196.245.52.178'
-    port: 443
-    type: 'vless'
-    uuid: 'cda0862a-0f87-4be9-8ed8-1d0c9e382839'
-    tls: true
-    reality-opts:
-      public-key: 'jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q'
-      short-id: '2d2598d60447a967'
-    servername: 'e60833x.nl7.h1clayd.click'
-    client-fingerprint: 'firefox'
-    network: 'xhttp'
-    xhttp-opts:
-      path: '/d20896a4ce30'
-      host: 'e60833x.nl7.h1clayd.click'
-    udp: true
-    _poolOnly: true
-  - name: '🇭🇰 Hong Kong 12'
-    type: 'hysteria2'
-    server: '31.57.248.176'
-    port: 50160
-    password: 'b0917015b656b3dd2286b5633af0c5c1'
-    sni: '31.57.248.176'
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: 'FR · HYSTERIA · shaoyouvip · 23EB299B'
-    type: 'hysteria'
-    server: '62.210.124.132'
-    port: 24667
-    alpn:
-      - 'h3'
-    down: '55'
-    servername: 'bing.com'
-    skip-cert-verify: true
-    sni: 'bing.com'
-    up: '11'
-    udp: true
+  - name: 'hysteria2-1827145474'
     password: 'dongtaiwang.com'
-    auth-str: 'dongtaiwang.com'
-    _poolOnly: true
-  - type: 'anytls'
-    name: '🇹🇼_TW_台湾_IPV4 (2)'
-    server: 'a54ge.df6h451rh.xin'
-    port: 443
-    password: '0324fbc29561'
-    tls: true
-    servername: 'docs.microsoft.com'
-    sni: 'docs.microsoft.com'
+    port: 22000
+    server: '62.210.124.146'
     skip-cert-verify: true
-    client-fingerprint: 'chrome'
+    sni: 'www.microsoft.com'
+    type: 'hysteria2'
     _poolOnly: true
-  - alpn:
-      - 'h3'
-    auth-str: 'dongtaiwang.com'
-    down: '55 Mbps'
-    name: 'S03-023-hysteria-62.210.124.132'
-    port: 24667
-    protocol: 'udp'
-    server: '62.210.124.132'
-    skip-cert-verify: true
-    sni: 'bing.com'
-    type: 'hysteria'
-    up: '11 Mbps'
-    udp: true
-    _poolOnly: true
-  - name: 'ZZ · VMESS · wzmwayne · 1B059D66'
-    type: 'vmess'
-    server: '107.172.18.132'
-    port: 52080
-    uuid: '2ceddc69-0f1a-44b2-b7b3-fd6674c3fc59'
+  - type: 'vmess'
+    name: 'JP 🇯🇵 | @Raydikalx | 23C275'
+    server: '172.111.146.64'
+    port: 80
+    uuid: '05b8c783-7f59-47f9-9923-06a465679f6a'
     alterId: 0
     cipher: 'auto'
-    network: 'http'
-    skip-cert-verify: true
     tls: false
-    udp: true
-    http-opts:
-      method: 'GET'
-      path:
-        - '/3x'
+    network: 'ws'
+    ws-opts:
+      path: '/vmess/'
+      headers:
+        Host: '172.111.146.64'
     _poolOnly: true
-  - alpn:
-      - 'http/1.1'
-    client-fingerprint: 'android'
-    name: '🇺🇸 美国 | USA #39'
-    network: 'xhttp'
-    port: 443
-    server: 'ooooo.000-3.kdns.fr'
-    servername: 'ooooo.000-3.kdns.fr'
-    tls: true
-    type: 'vless'
+  - cipher: 'chacha20-ietf-poly1305'
+    name: 'shadowsocks-1827146557'
+    password: 'k1dBOmOB4oqi7Ump37a1bQ'
+    port: 8080
+    server: '82.38.31.185'
+    type: 'ss'
     udp: true
-    uuid: '33275620-4a54-4c21-b7e2-4297f07ee92d'
-    xhttp-opts:
-      host: 'ooooo.000-3.kdns.fr'
-      mode: 'auto'
-      path: '/1GW9HhXbMLBqRcqr4PeJdwP0bZt'
     _poolOnly: true
-  - alpn:
-      - 'http/1.1'
-    client-fingerprint: 'android'
-    name: '🇺🇸 美国 | USA #13'
-    network: 'xhttp'
-    port: 443
-    server: 'cc.88-02.kdns.fr'
-    servername: 'cc.88-02.kdns.fr'
-    tls: true
-    type: 'vless'
+  - cipher: 'chacha20-ietf-poly1305'
+    name: 'shadowsocks-1827146533'
+    password: 'k1dBOmOB4oqi7Ump37a1bQ'
+    port: 8080
+    server: '82.38.31.210'
+    type: 'ss'
     udp: true
-    uuid: '33275620-4a54-4c21-b7e2-4297f07ee92d'
-    xhttp-opts:
-      host: 'cc.88-02.kdns.fr'
-      mode: 'auto'
-      path: '/1GW9HhXbMLBqRcqr4PeJdwP0bZt'
     _poolOnly: true
-  - name: 'ZZ · VLESS · yudou · 4C8AF44E'
-    type: 'vless'
-    server: 'free.fugui.lol'
-    port: 54075
-    reality-opts:
-      public-key: 'IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ'
-      short-id: 'fa514b83'
-    uuid: '1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9'
-    flow: 'xtls-rprx-vision'
+  - cipher: 'chacha20-ietf-poly1305'
+    name: 'shadowsocks-1827146711'
+    password: 'k1dBOmOB4oqi7Ump37a1bQ'
+    port: 8080
+    server: '82.38.31.211'
+    type: 'ss'
     udp: true
-    tls: true
-    servername: 'swdist.apple.com'
-    sni: 'swdist.apple.com'
-    skip-cert-verify: false
-    client-fingerprint: 'ios'
     _poolOnly: true
   - type: 'ss'
-    name: '🇩🇪_DE_德国_IPV4-source-d19683146cc1b037'
-    server: '47.254.171.1'
+    name: '🇳🇱NL_327|8.8MB/s|A004-260618 [fba1c64cad1b]'
+    server: '82.38.31.165'
     port: 443
-    password: '8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y='
-    cipher: '2022-blake3-chacha20-poly1305'
-    tls: false
-    skip-cert-verify: false
+    cipher: 'chacha20-ietf-poly1305'
+    password: 'oZIoA69Q8yhcQV8ka3Pa3A'
     _poolOnly: true
-  - alpn:
-      - 'http/1.1'
-    client-fingerprint: 'android'
-    name: '🇺🇸 美国 | USA #2-source-89ec80eafef36bfc'
-    network: 'xhttp'
-    port: 443
-    server: 'cccccccc.88-02.kdns.fr'
-    servername: 'cccccccc.88-02.kdns.fr'
-    tls: true
-    type: 'vless'
-    udp: true
-    uuid: '33275620-4a54-4c21-b7e2-4297f07ee92d'
-    xhttp-opts:
-      host: 'cccccccc.88-02.kdns.fr'
-      mode: 'auto'
-      path: '/1GW9HhXbMLBqRcqr4PeJdwP0bZt'
-    _poolOnly: true
-  - name: '🇭🇰 Hong Kong 19'
-    type: 'vmess'
-    server: '156.245.232.239'
-    port: 35043
-    uuid: 'b15e481d-17e4-41a8-84c2-23d4f0514d9a'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    network: 'ws'
-    ws-opts:
-      path: '/'
-      headers:
-        Host: 'www.pubgmobile.com'
-    _poolOnly: true
-  - type: 'vmess'
-    name: 'IN 🇮🇳 | @Raydikalx | AD4812'
-    server: '152.67.8.205'
-    port: 80
-    uuid: '9db4c708-aef8-4359-821b-38e47990be0d'
-    alterId: 0
-    cipher: 'auto'
-    tls: false
-    sni: 'in-152.67.8.205-0204'
-    network: 'ws'
-    ws-opts:
-      path: '/'
-    _poolOnly: true
-  - name: '🇳🇱 荷兰 | NLD 7'
-    server: '13.141.36.43'
-    port: 443
-    type: 'vless'
-    uuid: 'e894c08a-fecc-46f5-bf03-c95d0274c79d'
-    tls: true
-    flow: 'xtls-rprx-vision'
-    reality-opts:
-      public-key: 'p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM'
-      short-id: '92aee92130b46fe2'
-    servername: '6bf329t.nl18.h1clayd.click'
-    client-fingerprint: 'chrome'
-    network: 'tcp'
+  - cipher: 'chacha20-ietf-poly1305'
+    name: 'shadowsocks-1827145438'
+    password: '4a2rfixophdjffa8KVA4Aa'
+    port: 8080
+    server: '193.29.139.234'
+    type: 'ss'
     udp: true
     _poolOnly: true
-  - type: 'vmess'
-    name: 'IN 🇮🇳 | @Raydikalx | A7120B'
-    server: '152.67.8.205'
-    port: 80
-    uuid: '9db4c708-aef8-4359-821b-38e47990be0d'
-    alterId: 0
-    cipher: 'auto'
-    tls: false
-    sni: 'in-152.67.8.205-0200'
-    network: 'ws'
-    ws-opts:
-      path: '/'
+  - cipher: 'chacha20-ietf-poly1305'
+    name: 'shadowsocks-1827146306'
+    password: 'k1dBOmOB4oqi7Ump37a1bQ'
+    port: 8080
+    server: '82.38.31.190'
+    type: 'ss'
+    udp: true
     _poolOnly: true
-  - name: '🇰🇷 South Korea 11'
-    type: 'hysteria2'
-    server: '152.67.200.82'
+  - cipher: 'chacha20-ietf-poly1305'
+    name: 'shadowsocks-1827146314'
+    password: 'k1dBOmOB4oqi7Ump37a1bQ'
+    port: 8080
+    server: '82.38.31.186'
+    type: 'ss'
+    udp: true
+    _poolOnly: true
+  - cipher: 'chacha20-ietf-poly1305'
+    name: 'shadowsocks-1827146801'
+    password: 'k1dBOmOB4oqi7Ump37a1bQ'
+    port: 8080
+    server: '82.38.31.198'
+    type: 'ss'
+    udp: true
+    _poolOnly: true
+  - cipher: 'chacha20-ietf-poly1305'
+    name: 'shadowsocks-1827146304'
+    password: 'k1dBOmOB4oqi7Ump37a1bQ'
+    port: 8080
+    server: '193.29.139.223'
+    type: 'ss'
+    udp: true
+    _poolOnly: true
+  - cipher: 'chacha20-ietf-poly1305'
+    name: 'shadowsocks-1827146590'
+    password: 'k1dBOmOB4oqi7Ump37a1bQ'
+    port: 8080
+    server: '82.38.31.189'
+    type: 'ss'
+    udp: true
+    _poolOnly: true
+  - name: 'hysteria2-1832766149'
+    password: 'b0917015b656b3dd2286b5633af0c5c1'
     port: 50160
-    password: '3d7634af8cb2c6cb4bac1c0efad8b43d'
-    sni: 'off'
+    server: '31.57.248.176'
     skip-cert-verify: true
+    sni: 'www.bing.com%23%e9%a6%83%e5%9a%9f%e9%a6%83%e5%9a%a2%7chk%7c%40wxgqlfx%7c147'
+    type: 'hysteria2'
+    _poolOnly: true
+  - type: 'vmess'
+    name: 'US 🇺🇸 | @Raydikalx | 964397'
+    server: '84.17.41.2'
+    port: 18000
+    uuid: 'f8c8dc3d-0d37-46b0-8b34-a7232882fcfe'
+    alterId: 0
+    cipher: 'auto'
+    tls: false
+    sni: 'community.fastly.steamstatic.com'
+    network: 'tcp'
+    _poolOnly: true
+  - type: 'vmess'
+    name: 'US 🇺🇸 | @Raydikalx | 01E15F'
+    server: '84.17.41.2'
+    port: 18000
+    uuid: 'f8c8dc3d-0d37-46b0-8b34-a7232882fcfe'
+    alterId: 0
+    cipher: 'auto'
+    tls: false
+    sni: 'vmess.lbw666.dpdns.org'
+    network: 'tcp'
+    _poolOnly: true
+  - type: 'vmess'
+    name: 'US 🇺🇸 | @Raydikalx | 8EA2A1'
+    server: '84.17.41.2'
+    port: 18000
+    uuid: 'f8c8dc3d-0d37-46b0-8b34-a7232882fcfe'
+    alterId: 0
+    cipher: 'auto'
+    tls: false
+    sni: 'blog.findconnectwithemployersandbuildprofessionalnetwork.com'
+    network: 'tcp'
+    _poolOnly: true
+  - type: 'vmess'
+    name: 'US 🇺🇸 | @Raydikalx | 3A1E2F'
+    server: '84.17.41.2'
+    port: 18000
+    uuid: 'f8c8dc3d-0d37-46b0-8b34-a7232882fcfe'
+    alterId: 0
+    cipher: 'auto'
+    tls: false
+    sni: 'server22.9966338.xyz'
+    network: 'tcp'
+    _poolOnly: true
+  - type: 'vmess'
+    name: 'US 🇺🇸 | @Raydikalx | 0F101D'
+    server: '84.17.41.2'
+    port: 18000
+    uuid: 'f8c8dc3d-0d37-46b0-8b34-a7232882fcfe'
+    alterId: 0
+    cipher: 'auto'
+    tls: false
+    sni: 'jp01.a0a.xyz'
+    network: 'tcp'
+    _poolOnly: true
+  - type: 'vmess'
+    name: 'US 🇺🇸 | @Raydikalx | 63B49A'
+    server: '84.17.41.2'
+    port: 18000
+    uuid: 'f8c8dc3d-0d37-46b0-8b34-a7232882fcfe'
+    alterId: 0
+    cipher: 'auto'
+    tls: false
+    sni: 'none'
+    network: 'tcp'
+    _poolOnly: true
+  - type: 'vmess'
+    name: 'US 🇺🇸 | @Raydikalx | B1AD0A'
+    server: '84.17.41.2'
+    port: 18000
+    uuid: 'f8c8dc3d-0d37-46b0-8b34-a7232882fcfe'
+    alterId: 0
+    cipher: 'auto'
+    tls: false
+    sni: 'us032021.ssgreen.org'
+    network: 'tcp'
+    _poolOnly: true
+  - type: 'vmess'
+    name: 'US 🇺🇸 | @Raydikalx | A8E44A'
+    server: '84.17.41.2'
+    port: 18000
+    uuid: 'f8c8dc3d-0d37-46b0-8b34-a7232882fcfe'
+    alterId: 0
+    cipher: 'auto'
+    tls: false
+    sni: 'www.91334565.xyz'
+    network: 'tcp'
+    _poolOnly: true
+  - name: 'hysteria2-1827145061'
+    password: 'gf1:gfhysteria2024'
+    port: 443
+    server: '185.156.44.99'
+    skip-cert-verify: true
+    sni: 'css.rbxcdn.com'
+    type: 'hysteria2'
+    _poolOnly: true
+  - type: 'vmess'
+    name: 'US 🇺🇸 | @Raydikalx | 26F84C'
+    server: '38.110.1.246'
+    port: 18000
+    uuid: 'f8c8dc3d-0d37-46b0-8b34-a7232882fcfe'
+    alterId: 0
+    cipher: 'auto'
+    tls: false
+    sni: 'community.fastly.steamstatic.com'
+    network: 'tcp'
+    _poolOnly: true
+  - cipher: 'chacha20-ietf-poly1305'
+    name: 'shadowsocks-1827146118'
+    password: 'k1dBOmOB4oqi7Ump37a1bQ'
+    port: 8080
+    server: '193.29.139.132'
+    type: 'ss'
+    udp: true
+    _poolOnly: true
+  - client-fingerprint: 'chrome'
+    flow: 'xtls-rprx-vision'
+    name: 'vless-1827155025'
+    network: 'tcp'
+    port: 443
+    reality-opts:
+      public-key: '8yMLSTbkpJFfbgTjNzotzz7U8OT6AERrclgKdKrXXW8'
+      short-id: '150a627d15154cf2'
+    server: '150.251.113.34'
+    servername: 'www.cloudflare.com'
+    tls: true
+    type: 'vless'
+    udp: true
+    uuid: 'd7d724b5-17ce-4f3c-877d-dfbf0f07afa1'
+    _poolOnly: true
+  - client-fingerprint: 'chrome'
+    flow: 'xtls-rprx-vision'
+    name: 'vless-1827155009'
+    network: 'tcp'
+    port: 443
+    reality-opts:
+      public-key: 'StPbcmBuzpuYUfa4oZ5SI3Bq1OSF_-oU1vp2AcyvQVE'
+      short-id: '19296c9f1bf9c7b1'
+    server: '195.123.240.65'
+    servername: 'www.cloudflare.com'
+    tls: true
+    type: 'vless'
+    udp: true
+    uuid: 'ce18d0eb-5c71-41f9-96e5-1632e22456e4'
+    _poolOnly: true
+  - type: 'vmess'
+    name: 'US 🇺🇸 | @Raydikalx | 6E4D7F'
+    server: '67.220.95.3'
+    port: 18000
+    uuid: 'f8c8dc3d-0d37-46b0-8b34-a7232882fcfe'
+    alterId: 0
+    cipher: 'auto'
+    tls: false
+    sni: 'www.searchnationwidecareerchangehelperandguidancetoday.com'
+    network: 'tcp'
+    _poolOnly: true
+  - type: 'vmess'
+    name: '🇺🇸US_372|164KB/s|M003-260806 [b7ca55dc1a7c]'
+    server: '172.67.167.78'
+    port: 8443
+    uuid: '60441548-b68e-43b2-8191-e3b884be4b3c'
+    alterId: 0
+    cipher: 'auto'
+    tls: true
+    sni: 'v2ray1.dozapp.xyz'
+    network: 'ws'
+    ws-opts:
+      path: '/lMnsZUN4/'
+      headers:
+        Host: 'v2ray1.dozapp.xyz'
+    _poolOnly: true
+  - cipher: 'chacha20-ietf-poly1305'
+    name: 'shadowsocks-1827146892'
+    password: 'k1dBOmOB4oqi7Ump37a1bQ'
+    port: 8080
+    server: '82.38.31.206'
+    type: 'ss'
+    udp: true
+    _poolOnly: true
+  - cipher: 'chacha20-ietf-poly1305'
+    name: 'shadowsocks-1827146568'
+    password: 'k1dBOmOB4oqi7Ump37a1bQ'
+    port: 8080
+    server: '82.38.31.207'
+    type: 'ss'
+    udp: true
+    _poolOnly: true
+  - name: 'vless-1827154159'
+    network: 'raw'
+    port: 2086
+    server: '150.95.109.109'
+    type: 'vless'
+    udp: true
+    uuid: 'b83faafc-cbb7-4655-99d4-2c4c39a49d1b'
+    _poolOnly: true
+  - name: 'vless-1827975328'
+    network: 'tcp'
+    port: 2086
+    server: '150.95.109.109'
+    type: 'vless'
+    udp: true
+    uuid: 'b83faafc-cbb7-4655-99d4-2c4c39a49d1b'
+    _poolOnly: true
+  - type: 'vmess'
+    name: '🇩🇪 🇩🇪 | @WhiteDNS | DE353|30.1MB/s|DNSOK|GPT⁺-DE'
+    server: '178.105.180.142'
+    port: 4443
+    uuid: 'b99e21ea-def6-4645-ae5b-a304f906f32b'
+    alterId: 0
+    cipher: 'auto'
+    tls: false
+    network: 'tcp'
+    _poolOnly: true
+  - type: 'vmess'
+    name: 'HK 🇭🇰 | @Raydikalx | 174983'
+    server: '47.86.90.31'
+    port: 443
+    uuid: '234a8041-2b4d-44a3-a8d8-523cbfd58dc4'
+    alterId: 0
+    cipher: 'auto'
+    tls: true
+    sni: 'bywxdhirqkjj8xaz.v.3dns.vip'
+    network: 'ws'
+    ws-opts:
+      path: '/ws-vmess'
+      headers:
+        Host: 'bywxdhirqkjj8xaz.v.3dns.vip'
+    _poolOnly: true
+  - client-fingerprint: 'chrome'
+    flow: 'xtls-rprx-vision'
+    name: 'vless-1830353660'
+    network: 'raw'
+    port: 443
+    reality-opts:
+      public-key: 'R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU'
+      short-id: 'cd6065902eea7a02'
+    server: '82.118.16.187'
+    servername: 'www.cloudflare.com'
+    tls: true
+    type: 'vless'
+    udp: true
+    uuid: 'dc2259c4-388e-4285-ba18-df619b6672b6'
+    _poolOnly: true
+  - cipher: 'aes-256-gcm'
+    name: 'shadowsocks-1827147678'
+    password: 'zDNVedRFPQexG9v'
+    port: 445
+    server: '51.222.12.127'
+    type: 'ss'
+    udp: true
     _poolOnly: true
 proxy-groups:
   - name: 'PROXY'
     type: 'select'
     proxies:
       - 'DIRECT'
-      - '🇫🇷[www.v2nodes.com] vless-FR-1...'
-      - '[ermaozi-subscribe] 🇩🇪DE_1|2.5MB/s'
-      - '[ermaozi-subscribe] 🇩🇪DE_2|2.9MB/s'
-      - '[ermaozi-subscribe] 🇩🇪DE_2|1.3MB/s|P002-260618'
-      - '[ermaozi-subscribe] 🇩🇪DE_2|1017KB/s'
-      - '[cbusifabcap-clashmeta] ❓Other_23|318KB/s|R002-260618'
-      - '🇳🇱NL_10|1.2MB/s-567b146be8a95e59'
-      - 'ZZ · HYSTERIA2 · wzmwayne · 151279E1'
-      - '🇸🇬SG_1|3.5MB/s'
-      - '🇳🇱NL_4|1.3MB/s-db83a97c8c066bd7'
-      - '[chengaopan-base64] ⚙️75@oneclickvpnkeys'
-      - '🇳🇱NL_7|1.3MB/s-8f8f4c313d9358e9'
-      - '🇳🇱NL_7|1.3MB/s'
-      - '🇳🇱NL_6|1.1MB/s-6d47188deef8cfa5'
-      - 'US 🇺🇸 | @Raydikalx | 8C331C'
-      - '🇺🇸 美国 | USA #5-source-0eebe8f5665b411d'
-      - '🇳🇱NL_6|1.1MB/s'
-      - '🇳🇱NL_10|1.2MB/s'
-      - '[zhuhaiuk-free-nodes] US - zhuhai.uk 10'
-      - '[zhuhaiuk-free-nodes] US - zhuhai.uk'
-      - '[cbusifabcap-clashmeta] ❓Other_26|168KB/s|R002-260618'
-      - '[zhuhaiuk-free-nodes] US - zhuhai.uk 13'
-      - '[ermaozi-subscribe] 🇩🇪DE_5|1.0MB/s'
-      - '[cbusifabcap-clashmeta] ❓Other_7|748KB/s|R002-260618'
-      - '[zhuhaiuk-free-nodes] US - zhuhai.uk 14'
-      - '[zhuhaiuk-free-nodes] US - zhuhai.uk 09'
-      - '[share-daily-node] US-HTTP-08'
-      - '[cbusifabcap-clashmeta] ❓Other_25|214KB/s|R002-260618'
-      - '[zhuhaiuk-free-nodes] US - zhuhai.uk 16'
-      - '[share-daily-node] US-HTTP-33'
-      - '[cbusifabcap-clashmeta] ❓Other_24|226KB/s|P002-260618'
-      - '[share-daily-node] US-HTTP-61'
-      - '[cbusifabcap-clashmeta] ❓Other_45|222KB/s|P002-260618'
-      - '[share-daily-node] US-HTTP-50'
-      - '[cbusifabcap-clashmeta] ❓Other_20|150KB/s|P002-260618'
-      - '[zhuhaiuk-free-nodes] US - zhuhai.uk 08'
-      - '[zhuhaiuk-free-nodes] US - zhuhai.uk 03'
-      - '[cbusifabcap-clashmeta] ❓Other_12|604KB/s|R002-260618'
-      - '[share-daily-node] US-HTTP-20'
-      - '[cbusifabcap-clashmeta] ❓Other_2|104KB/s|P002-260618'
-      - 'US 🇺🇸 | @Raydikalx | 452ED5'
-      - '🇺🇸 美国 | USA #5-88689db226174e32'
-      - '🇳🇱NL_4|1.3MB/s'
-      - '[share-daily-node] US-HTTP-12'
-      - '[cbusifabcap-clashmeta] ❓Other_43|409KB/s|R002-260618'
-      - 'ZZ · HYSTERIA2 · wzmwayne · 3370D942'
-      - '[zhuhaiuk-free-nodes] US - zhuhai.uk 11'
-      - '🇺🇸 United States 156'
-      - '[cbusifabcap-clashmeta] ❓Other_57|247KB/s|P002-260618'
-      - '[cbusifabcap-clashmeta] ❓Other_35|417KB/s|R002-260618'
-      - '[cbusifabcap-clashmeta] ❓Other_2|409KB/s|R002-260618'
-      - '[share-daily-node] US-HTTP-04'
-      - '[share-daily-node] US-HTTP-02'
-      - '[ermaozi-subscribe] US_speednode_0040'
-      - 'ZZ · HYSTERIA2 · wzmwayne · 0E4674B5'
-      - '[cbusifabcap-clashmeta] ❓Other_46|508KB/s|R002-260618'
-      - '🇺🇸 United States 012'
-      - '🇺🇸 United States 148'
-      - '@V2ray_Alpha🦦 2'
-      - '🇺🇸 美国 | USA #4-source-88b5cece8b4451e4'
-      - '[zhuhaiuk-free-nodes] US - zhuhai.uk 04'
-      - '[zhuhaiuk-free-nodes] US - zhuhai.uk 06'
-      - '[cbusifabcap-clashmeta] ❓Other_4|356KB/s|R002-260618'
-      - 'S03-066-hysteria2-8.211.175.236'
-      - 'US · VMESS · radikal · 12D0BFD4'
-      - '🇹🇼 Taiwan 16'
-      - 'ZZ · VMESS · shaoyouvip · 7C4E2889'
-      - '🇹🇼 Taiwan 14'
-      - '🇹🇼 Taiwan 02'
-      - '[share-daily-node] US-HTTP-19'
-      - '🇳🇱 Netherlands 54'
-      - '🇳🇱 Netherlands 47'
-      - '🐉11@oneclickvpnkeys'
-      - '🇳🇱 Netherlands 61'
-      - '[share-daily-node] US-HTTP-13'
-      - '🇳🇱 Netherlands 36'
-      - 'CA 🇨🇦 | @Raydikalx | 3876CE'
-      - 'CA 🇨🇦 | @Raydikalx | 91E816'
-      - '🇳🇱 Netherlands 70'
-      - '📲34@oneclickvpnkeys'
-      - 'ZZ · HYSTERIA2 · wzmwayne · 178FC6FC'
-      - '🇫🇷 France 03'
-      - 'JP 🇯🇵 | @Raydikalx | 6E31DE'
-      - 'JP 🇯🇵 | @Raydikalx | CE63C1'
-      - '[zhuhaiuk-free-nodes] US - zhuhai.uk 18'
-      - '[cbusifabcap-clashmeta] ❓Other_47|224KB/s|R002-260618'
-      - '🇺🇸 美国 | USA #7-13c6a964a2'
-      - '🇫🇷 France 13'
-      - 'JP 🇯🇵 | @Raydikalx | F2683E'
-      - 'JP · VMESS · radikal · 014E2A03'
-      - 'S03-144-ss-158.173.24.73'
-      - 'JP 🇯🇵 | @Raydikalx | CC8FC7'
-      - '🇺🇸 美国 | USA #17'
-      - '🇭🇰 Hong Kong 07'
-      - '🇭🇰 Hong Kong 06'
-      - 'S03-054-hysteria2-50.7.38.243'
-      - '🇭🇰 Hong Kong 10'
-      - '[cbusifabcap-clashmeta] 🇨🇦CA_15|695KB/s|R002-260618'
-      - '[free18-clash] 🇫🇷_法国'
-      - '🇩🇪 德国 | DEU 2-source-8bc660b9658aad43'
-      - 'S03-137-ss-167.17.64.22'
-      - 'ZZ · SS · yudou · 9C8EF904'
-      - '📲13@oneclickvpnkeys'
-      - 'ZZ · HYSTERIA2 · wzmwayne · 64FFDAF4'
-      - '📲61@oneclickvpnkeys'
-      - '🇪🇸 西班牙 | ESP-source-a0b9ee478daa1727'
-      - '[zhuhaiuk-free-nodes] JP - zhuhai.uk 04'
-      - 'US · SOCKS5 · wzmwayne · 4AD0684E'
-      - 'S03-175-ss-138.199.55.243'
-      - '📲12@oneclickvpnkeys'
-      - '[cbusifabcap-clashmeta] ❓Other_21|208KB/s|R002-260618'
-      - '🇳🇱[www.v2nodes.com] vless-NL-1... #2-efd823f7fe04ce77'
-      - '🇷🇴 Romania 01'
-      - 'ZZ · VLESS · wzmwayne · 1610B1B3'
-      - '[cbusifabcap-clashmeta] ❓Other_67|224KB/s|P002-260618'
-      - '🇷🇴 Romania 02'
-      - 'ZZ · VLESS · wzmwayne · 09B04284'
-      - '🇷🇴 Romania 01-b0ca30cdbb'
-      - '[cbusifabcap-clashmeta] 🇧🇷BR_9|729KB/s|A001-260618'
-      - 'ZZ · VLESS · clashmeta · F10D5D63'
-      - 'ZZ · VLESS · clashstair · 17F7E17C'
-      - '🇳🇱 荷兰 | NLD 6-source-1ce94c1d865f85c9'
-      - '[ermaozi-subscribe] IE_speednode_0013'
-      - '🇩🇪 德国 | DEU-source-58fde7f9364a4f16'
-      - '[ermaozi-subscribe] IE_speednode_0010'
-      - 'ZZ · VLESS · wzmwayne · 1A9ED083'
-      - 'ZZ · VLESS · clashmeta · 03C1860B'
-      - 'S03-035-hysteria2-24.233.8.109'
-      - '🇮🇱 Israel 01'
-      - '[ermaozi-subscribe] 🔵10@oneclickvpnkeys'
-      - 'EE · VLESS · shaoyouvip · 2B323477'
-      - 'NL · VLESS · shaoyouvip · E67A30BD'
-      - '[ermaozi-subscribe] 🇮🇪IE_2|2.4MB/s'
-      - '[zhuhaiuk-free-nodes] TW - zhuhai.uk'
-      - '[share-daily-node] US-HTTP-10'
-      - 'S03-093-vless-152.69.226.63'
-      - '[ermaozi-subscribe] FR_speednode_0011'
-      - '[cbusifabcap-clashmeta] ❓Other_15|316KB/s|R002-260618'
-      - '[cbusifabcap-clashmeta] ❓Other_19|209KB/s|R002-260618'
-      - '[ermaozi-subscribe] 🇫🇷FR_3|1.1MB/s|P002-260618'
-      - '[free-v2ray-verified-clash] DE 🇩🇪 | @Raydikalx | 0F237F'
-      - '[cbusifabcap-clashmeta] ❓Other_11|243KB/s|R002-260618'
-      - 'NL · VLESS · shaoyouvip · F1F2CEEF'
-      - '[zhuhaiuk-free-nodes] NL - zhuhai.uk 04'
-      - '[cbusifabcap-clashmeta] ❓Other_11|430KB/s'
-      - '[cbusifabcap-clashmeta] ❓Other_72|492KB/s|R002-260618'
-      - '[cbusifabcap-clashmeta] ❓Other_17|327KB/s|P002-260618'
-      - '[cbusifabcap-clashmeta] ❓Other_39|227KB/s|R002-260618'
-      - '[cbusifabcap-clashmeta] 🇧🇷BR_7|666KB/s|S004-260618'
-      - '[cbusifabcap-clashmeta] ❓Other_20|579KB/s|K001-260618'
-      - '[cbusifabcap-clashmeta] ❓Other_77|210KB/s'
-      - '[zhuhaiuk-free-nodes] KR - zhuhai.uk'
-      - '[cbusifabcap-clashmeta] 🇧🇷BR_6|647KB/s|M003-260806'
-      - 'HK 🇭🇰 | @Raydikalx | 95AE71'
-      - '[cbusifabcap-clashmeta] 🇩🇪DE_174|2.7MB/s|K001-260618'
-      - '[ermaozi-subscribe] 🇩🇪DE_11|2.5MB/s'
-      - '[share-daily-node] US-HTTP-97'
-      - '[zhuhaiuk-free-nodes] NL - zhuhai.uk 02'
-      - '[cbusifabcap-clashmeta] 🇩🇪DE_19|4.6MB/s|R002-260618'
-      - '[cbusifabcap-clashmeta] 🇩🇪DE_43|5.8MB/s|R002-260618'
-      - '[cbusifabcap-clashmeta] ❓Other_37|279KB/s|R002-260618'
-      - '[share-daily-node] DE-HTTP-06'
-      - 'US 🇺🇸 | @Raydikalx | 4CCAC4'
-      - '[ermaozi-subscribe] 🇭🇰HK_1|1.3MB/s'
-      - 'US 🇺🇸 | @Raydikalx | A645A9'
-      - 'US 🇺🇸 | @Raydikalx | 9FB739'
-      - '[share-daily-node] NL-HTTP-05'
-      - '[cbusifabcap-clashmeta] ❓Other_112|325KB/s'
-      - '[ermaozi-subscribe] 🇩🇪DE_7|3.4MB/s|P002-260618'
-      - '[ermaozi-subscribe] 🇫🇷FR_2|1.6MB/s|R002-260618'
-      - '[zhuhaiuk-free-nodes] SG - zhuhai.uk'
-      - '[ermaozi-subscribe] 🇫🇷FR_1|2.7MB/s|K001-260618'
-      - '[cbusifabcap-clashmeta] ❓Other_116|222KB/s|P002-260618'
-      - '🇮🇱 以色列 | ISR'
-      - '[free-v2ray-verified-clash] CY 🇨🇾 | @Raydikalx | 772702'
-      - '[ermaozi-subscribe] 🇩🇪DE_8|2.6MB/s|R002-260618'
-      - '[cbusifabcap-clashmeta] ❓Other_15|598KB/s'
-      - '[zhuhaiuk-free-nodes] NL - zhuhai.uk'
-      - '[share-daily-node] PL-HTTP-01'
-      - '🇹🇼_TW_台湾_IPV4'
-      - '[zhuhaiuk-free-nodes] PL - zhuhai.uk'
-      - 'HK 🇭🇰 | @Raydikalx | 9D01B9'
-      - '[ermaozi-subscribe] NL_speednode_0015'
-      - '[cbusifabcap-clashmeta] 🇩🇪DE_17|968KB/s|R002-260618'
-      - '[share-daily-node] NL-HTTP-78'
-      - 'HK 🇭🇰 | @Raydikalx | 570F14'
-      - '[zhuhaiuk-free-nodes] DE - zhuhai.uk 03'
-      - '🇸🇦[www.v2nodes.com] vless-SA-1...'
-      - '🇦🇹[www.v2nodes.com] vless-AT-a0cb60f048c0544c'
-      - '[cbusifabcap-clashmeta] ❓Other_48|344KB/s|R002-260618'
-      - '[zhuhaiuk-free-nodes] SE - zhuhai.uk 02'
-      - '[cbusifabcap-clashmeta] ❓Other_70|276KB/s|K001-260618'
-      - '[share-daily-node] NL-HTTP-80'
-      - '[cbusifabcap-clashmeta] ❓Other_5|198KB/s|P002-260618'
-      - '[cbusifabcap-clashmeta] 🇩🇪DE_2|581KB/s|R002-260618'
-      - '🇸🇦[www.v2nodes.com] vless-SA-1...-e8212b85b883b485'
-      - '[zhuhaiuk-free-nodes] ID - zhuhai.uk'
-      - '[share-daily-node] SG-HTTP-05'
-      - '[ermaozi-subscribe] LV_speednode_0020'
-      - '[cbusifabcap-clashmeta] ❓Other_22|407KB/s|R002-260618'
-      - '[share-daily-node] RO-HTTP-19'
-      - '🇦🇹[www.v2nodes.com] vless-AT'
-      - '[share-daily-node] FR-HTTP-01'
-      - '[cbusifabcap-clashmeta] ❓Other_67|167KB/s|K001-260618'
-      - '[share-daily-node] RO-HTTP-24'
-      - '[cbusifabcap-clashmeta] 🇧🇷BR_1|567KB/s|R002-260618'
-      - '[zhuhaiuk-free-nodes] IL - zhuhai.uk'
-      - '[ermaozi-subscribe] IL_speednode_0011'
-      - '[cbusifabcap-clashmeta] 🇧🇷BR_5|569KB/s|K001-260618'
-      - '[ermaozi-subscribe] RO_speednode_0021'
-      - '[share-daily-node] RO-HTTP-16'
-      - '[cbusifabcap-clashmeta] ❓Other_4|858KB/s'
-      - '[share-daily-node] RO-HTTP-57'
-      - '[share-daily-node] RO-HTTP-63'
-      - '[share-daily-node] RO-HTTP-04'
-      - '[share-daily-node] RO-HTTP-01'
-      - '[share-daily-node] SG-HTTP-24'
-      - '[cbusifabcap-clashmeta] ❓Other_42|228KB/s|P002-260618'
-      - '[share-daily-node] RO-HTTP-02'
-      - 'ZZ · VLESS · yudou · AA2A2E60'
-      - '[share-daily-node] RO-HTTP-10'
-      - '[share-daily-node] SG-HTTP-17'
-      - '[cbusifabcap-clashmeta] ❓Other_13|210KB/s|R002-260618'
-      - '[cbusifabcap-clashmeta] ❓Other_54|96KB/s|K001-260618'
-      - '[share-daily-node] RO-HTTP-13'
-      - '[share-daily-node] RO-HTTP-23'
-      - '[cbusifabcap-clashmeta] ❓Other_25|261KB/s'
-      - '[cbusifabcap-clashmeta] ❓Other_40|505KB/s|P002-260618'
-      - '[share-daily-node] RO-HTTP-06'
-      - '[share-daily-node] SG-HTTP-20'
-      - '[zhuhaiuk-free-nodes] RO - zhuhai.uk 02'
-      - '[share-daily-node] SG-HTTP-16'
-      - '[zhuhaiuk-free-nodes] RO - zhuhai.uk 04'
-      - '[share-daily-node] RO-HTTP-11'
-      - '[zhuhaiuk-free-nodes] SG - zhuhai.uk 02'
-      - '[ermaozi-subscribe] RO_speednode_0022'
-      - '[share-daily-node] SG-HTTP-21'
-      - '[share-daily-node] RO-HTTP-12'
-      - '[share-daily-node] RO-HTTP-65'
-      - 'US 🇺🇸 | @Raydikalx | 3C1FC9'
-      - '[share-daily-node] SG-HTTP-03'
-      - '[cbusifabcap-clashmeta] ❓Other_45|840KB/s|R002-260618'
-      - '[zhuhaiuk-free-nodes] SG - zhuhai.uk 03'
-      - 'FR · HTTP · shaoyouvip · F699D302'
-      - '[share-daily-node] SG-HTTP-12'
-      - '[share-daily-node] SG-HTTP-07'
-      - '[share-daily-node] SG-HTTP-31'
-      - '[share-daily-node] SG-HTTP-09'
-      - '[share-daily-node] SG-HTTP-25'
-      - '[share-daily-node] SG-HTTP-06'
-      - '[share-daily-node] SG-HTTP-14'
-      - 'US · VMESS · ts-sf-clash · 23A1855D'
-      - '[cbusifabcap-clashmeta] ❓OtherT1_1|342KB/s|R002-260618'
-      - 'S03-007-hysteria-38.6.222.132'
-      - '🇳🇱 荷兰 | NLD 5-source-6b7a6617c83a4453'
-      - '[zhuhaiuk-free-nodes] IT - zhuhai.uk 04'
-      - 'US 🇺🇸 | @Raydikalx | 53C905'
-      - 'US 🇺🇸 | @Raydikalx | F2A500'
-      - 'US 🇺🇸 | @Raydikalx | 828A98'
-      - '[share-daily-node] SG-HTTP-08'
-      - '[cbusifabcap-clashmeta] ❓Other_5|1.7MB/s|K001-260618'
-      - '[zhuhaiuk-free-nodes] ID - zhuhai.uk 02'
-      - '[cbusifabcap-clashmeta] ❓Other_34|242KB/s|R002-260618'
-      - '[zhuhaiuk-free-nodes] GB - zhuhai.uk'
-      - 'ZZ · VLESS · clashstair · E5D2EC6F'
-      - '[cbusifabcap-clashmeta] ❓Other_4|227KB/s|R002-260618'
-      - 'S03-002-hysteria-137.175.82.41'
-      - 'US · HYSTERIA · shaoyouvip · B44441D2'
-      - '🇺🇸_US_美国_IPV4 (3)'
-      - '🇺🇸 United States 146'
-      - 'US 🇺🇸 | @Raydikalx | A2D3B1'
-      - '[zhuhaiuk-free-nodes] US - zhuhai.uk 15'
-      - '[cbusifabcap-uri] 🇨🇭CH_5|4.9MB/s|R002-260618'
-      - '🇺🇸 United States 134'
-      - 'FR · HYSTERIA · shaoyouvip · D37A67E2'
-      - 'ZZ · VLESS · yudou · F16F5628'
-      - 'US 🇺🇸 | @Raydikalx | E0A4A0'
-      - '[share-daily-node] JP-HTTP-03'
-      - '🇳🇱 荷兰 | NLD 8'
-      - '🇭🇰 Hong Kong 12'
-      - 'FR · HYSTERIA · shaoyouvip · 23EB299B'
-      - '🇹🇼_TW_台湾_IPV4 (2)'
-      - 'S03-023-hysteria-62.210.124.132'
-      - 'ZZ · VMESS · wzmwayne · 1B059D66'
-      - '🇺🇸 美国 | USA #39'
-      - '🇺🇸 美国 | USA #13'
-      - 'ZZ · VLESS · yudou · 4C8AF44E'
-      - '🇩🇪_DE_德国_IPV4-source-d19683146cc1b037'
-      - '🇺🇸 美国 | USA #2-source-89ec80eafef36bfc'
-      - '🇭🇰 Hong Kong 19'
-      - 'IN 🇮🇳 | @Raydikalx | AD4812'
-      - '🇳🇱 荷兰 | NLD 7'
-      - 'IN 🇮🇳 | @Raydikalx | A7120B'
-      - '🇰🇷 South Korea 11'
+      - 'shadowsocks-1827147377'
+      - 'US 🇺🇸 | @Raydikalx | C88267'
+      - 'shadowsocks-1827146529'
+      - 'shadowsocks-1827147869'
+      - '[cbusifabcap-clashmeta] ❓Other_20|273KB/s|K001-260618'
+      - 'hysteria2-1827145474'
+      - 'JP 🇯🇵 | @Raydikalx | 23C275'
+      - 'shadowsocks-1827146557'
+      - 'shadowsocks-1827146533'
+      - 'shadowsocks-1827146711'
+      - '🇳🇱NL_327|8.8MB/s|A004-260618 [fba1c64cad1b]'
+      - 'shadowsocks-1827145438'
+      - 'shadowsocks-1827146306'
+      - 'shadowsocks-1827146314'
+      - 'shadowsocks-1827146801'
+      - 'shadowsocks-1827146304'
+      - 'shadowsocks-1827146590'
+      - 'hysteria2-1832766149'
+      - 'US 🇺🇸 | @Raydikalx | 964397'
+      - 'US 🇺🇸 | @Raydikalx | 01E15F'
+      - 'US 🇺🇸 | @Raydikalx | 8EA2A1'
+      - 'US 🇺🇸 | @Raydikalx | 3A1E2F'
+      - 'US 🇺🇸 | @Raydikalx | 0F101D'
+      - 'US 🇺🇸 | @Raydikalx | 63B49A'
+      - 'US 🇺🇸 | @Raydikalx | B1AD0A'
+      - 'US 🇺🇸 | @Raydikalx | A8E44A'
+      - 'hysteria2-1827145061'
+      - 'US 🇺🇸 | @Raydikalx | 26F84C'
+      - 'shadowsocks-1827146118'
+      - 'vless-1827155025'
+      - 'vless-1827155009'
+      - 'US 🇺🇸 | @Raydikalx | 6E4D7F'
+      - '🇺🇸US_372|164KB/s|M003-260806 [b7ca55dc1a7c]'
+      - 'shadowsocks-1827146892'
+      - 'shadowsocks-1827146568'
+      - 'vless-1827154159'
+      - 'vless-1827975328'
+      - '🇩🇪 🇩🇪 | @WhiteDNS | DE353|30.1MB/s|DNSOK|GPT⁺-DE'
+      - 'HK 🇭🇰 | @Raydikalx | 174983'
+      - 'vless-1830353660'
+      - 'shadowsocks-1827147678'
 rules:
   - 'MATCH,PROXY'
