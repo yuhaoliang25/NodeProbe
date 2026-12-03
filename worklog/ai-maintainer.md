@@ -136,3 +136,10 @@ Reusable lessons were fed back to the upstream AI Collaboration Framework:
 - separate authoritative persistent state from rebuildable caches and fail closed on required-state restore errors;
 - verify the real coverage semantics of CI commands and include nested modules / workflow YAML;
 - log actual selected/completed counts rather than infer them from capacity or due totals.
+
+
+## 2026-12-03 — CI run #5 after workload-log correction
+
+NodeProbe CI run #5 (ID `47005113261`, commit `0b5d65b542b29d1c4a24ff19c400f8dd6003512a`) completed successfully after the candidate workload counters were corrected. Dependency installation, syntax/regression checks and lint all passed. The workflow-YAML validator parsed every workflow in `.github/workflows/`, including `update.yml`, `china.yml` and the new lightweight `ci.yml`.
+
+This remains code-level verification. A full scheduled/manual `Update free nodes` run is still required to validate the restored production B2 state and the live Mihomo execution path.
