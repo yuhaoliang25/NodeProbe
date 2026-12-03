@@ -4,630 +4,523 @@ mode: 'rule'
 log-level: 'warning'
 ipv6: false
 proxies:
-  - name: '@SylphNet | 1405-09-07 #120'
-    type: 'vless'
-    server: '66.94.113.190'
-    port: 443
-    uuid: '31ce0fbd-130b-4188-82ac-5db19bc9debd'
-    udp: true
-    tls: true
-    servername: 'www.tesla.com'
-    flow: 'xtls-rprx-vision'
-    client-fingerprint: 'firefox'
-    reality-opts:
-      public-key: '02Yg4to3gnD2VkzaE9qBZlhsMqzE_oL5tZETE-8yx1Q'
-      short-id: '53050dd29221b30f'
-    endpoint-id: '85d0456b34e4e699'
-  - name: 'FR · VLESS · clashmeta · 243AB508'
-    type: 'vless'
-    server: '188.114.98.0'
-    port: 443
-    uuid: '53bbdad4-2f4e-45db-8df4-fa491a6a7227'
-    network: 'ws'
-    tls: true
-    servername: 'freeceshi6.frii.site'
-    client-fingerprint: 'unsafe'
-    ws-opts:
-      path: '/proxyip=ProxyIP.JP.CMLiussss.net'
-      headers:
-        Host: 'freeceshi6.frii.site'
-    endpoint-id: '4fb4d0678a3523cb'
   - type: 'vless'
-    name: 'vpnbaz-880a57ca944aa7c2'
-    server: '188.114.98.0'
+    name: '🇳🇱NL_10|1.2MB/s-567b146be8a95e59'
+    server: 'vless3.gem-audio2.us.ci'
     port: 443
     tls: true
-    uuid: '53bbdad4-2f4e-45db-8df4-fa491a6a7227'
+    uuid: 'f14f0e7d-bcb0-416b-855a-17344b0242b9'
     network: 'ws'
-    sni: 'freeceshi6.frii.site'
+    sni: 'vless3.gem-audio2.us.ci'
     ws-opts:
-      path: '/proxyip'
-      headers:
-        Host: 'freeceshi6.frii.site'
-    endpoint-id: '880a57ca944aa7c2'
-  - name: 'vpnbaz'
-    type: 'vless'
-    server: '188.114.98.0'
-    port: 443
-    uuid: '53bbdad4-2f4e-45db-8df4-fa491a6a7227'
-    udp: true
-    tls: true
-    servername: 'freeceshi6.frii.site'
-    network: 'ws'
-    ws-opts:
-      path: '/proxyip'
-      headers:
-        Host: 'freeceshi6.frii.site'
-    endpoint-id: 'd50a88fdd6860246'
-  - name: 'US · HTTP · clashmeta · 8CB87775'
-    type: 'http'
-    server: '38.247.141.135'
-    port: 443
-    skip-cert-verify: true
-    tls: true
-    udp: true
-    username: 'null'
-    password: 'null'
-    endpoint-id: '1fa22ac9757e3dca'
-  - name: 'ProxyRift 266'
-    server: '172.87.24.53'
-    port: 8443
+      path: '/fp=chrome'
+    endpoint-id: '567b146be8a95e59'
+  - name: 'ZZ · HYSTERIA2 · wzmwayne · 151279E1'
     type: 'hysteria2'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'hy2k2p.local'
-    password: 'fce629d692a7b1ad71a17dae29d8b3c6'
-    endpoint-id: '104ff61aaf78ab89'
-  - name: 'ProxyRift 115'
-    server: 'xray1-direct-mci1-fs-ce.freesocks.work'
-    port: 443
-    type: 'vless'
-    udp: true
-    tls: true
-    servername: 'dl.google.com'
-    uuid: '8c31325d-0f8f-4d25-8fc2-ac6199ca83ab'
-    flow: 'xtls-rprx-vision'
-    reality-opts:
-      public-key: '7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI'
-    client-fingerprint: 'chrome'
-    endpoint-id: '44850066a15f73c2'
-  - name: 'ProxyRift 010'
-    server: '172.111.36.244'
-    port: 1270
-    type: 'vmess'
-    udp: true
-    tls: true
-    servername: 'xmfhlpy.com'
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    endpoint-id: 'e0c02d1e50e9d10b'
-  - name: 'ProxyRift 428'
-    server: '50.7.38.243'
-    port: 443
-    type: 'hysteria2'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'promo.betust.net'
-    password: 'd4ca9415f0eac7897472e1e5b86d2e96'
-    endpoint-id: 'd9b1118d7cf3f8bc'
-  - name: 'ProxyRift 043'
-    server: '38.22.17.197'
-    port: 1270
-    type: 'vmess'
-    udp: true
-    tls: true
-    servername: 'xmfhlpy.com'
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    endpoint-id: 'b030277b91e47808'
-  - name: 'JP · SS · clashnode · 561CF728'
-    type: 'ss'
-    server: '8.216.18.173'
-    port: 5555
-    cipher: 'aes-256-gcm'
-    udp: true
-    tls: false
-    skip-cert-verify: false
-    password: '123456'
-    endpoint-id: '326726644a17a9d7'
-  - name: 'ProxyRift 429'
-    server: '5.129.235.85'
-    port: 443
-    type: 'hysteria2'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'www.linux.com'
-    password: 'gf1:gfhysteria2024'
-    endpoint-id: '50b828384b5a58ae'
-  - name: 'ZZ · HYSTERIA2 · wzmwayne · BD9E7879'
-    type: 'hysteria2'
-    server: '62.210.7.139'
-    port: 60111
-    skip-cert-verify: true
-    sni: 'google.com'
-    password: 'github.com/Alvin9999-newpac/fanqiang'
-    endpoint-id: 'd7661d028c089afb'
-  - name: 'ZZ · HYSTERIA2 · wzmwayne · 2DC1A419'
-    type: 'hysteria2'
-    server: '152.69.231.175'
-    port: 50160
+    server: '38.76.150.108'
+    port: 36712
     skip-cert-verify: true
     sni: ''
-    password: '1beb216e3f60aea9555dae60d219a5ca'
-    endpoint-id: 'de88123b756c218a'
-  - name: 'ZZ · HYSTERIA2 · wzmwayne · 4F599030'
-    type: 'hysteria2'
-    server: '62.210.7.139'
-    port: 60111
-    skip-cert-verify: true
-    sni: 'css.rbxcdn.com'
-    password: 'github.com/Alvin9999-newpac/fanqiang'
-    endpoint-id: '7bfd93dbfd71f434'
-  - name: 'ZZ · HYSTERIA2 · wzmwayne · 275C8A96'
-    type: 'hysteria2'
-    server: '160.187.100.109'
+    password: 'AIcYjw5Oc9Rrrr9SGDUBbBIC'
+    endpoint-id: '986d03da66c69e59'
+  - type: 'vless'
+    name: '🇳🇱NL_4|1.3MB/s-db83a97c8c066bd7'
+    server: 'vless2.gem-audio2.us.ci'
     port: 443
+    tls: true
+    uuid: 'f14f0e7d-bcb0-416b-855a-17344b0242b9'
+    network: 'ws'
+    sni: 'vless2.gem-audio2.us.ci'
+    ws-opts:
+      path: '/fp=chromefp=chrome'
+    endpoint-id: 'db83a97c8c066bd7'
+  - type: 'vless'
+    name: '🇳🇱NL_7|1.3MB/s-8f8f4c313d9358e9'
+    server: '789156.xyz'
+    port: 443
+    tls: true
+    uuid: '5f11c240-89df-494c-9c81-8b619023bb58'
+    network: 'ws'
+    sni: '789156.xyz'
+    ws-opts:
+      path: '/fp=chromefp=chrome'
+      headers:
+        Host: '789156.xyz'
+    endpoint-id: '8f8f4c313d9358e9'
+  - client-fingerprint: 'chrome'
+    name: '🇳🇱NL_7|1.3MB/s'
+    network: 'ws'
+    port: 443
+    server: '789156.xyz'
+    servername: '789156.xyz'
+    tls: true
+    type: 'vless'
+    udp: true
+    uuid: '5f11c240-89df-494c-9c81-8b619023bb58'
+    ws-opts:
+      headers:
+        Host: '789156.xyz'
+        User-Agent: 'Mozilla/5.0 (Linux; Android 7.0; SM-G570M Build/NRD90M) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36'
+      path: '/fp=chrome'
+    xudp: true
+    endpoint-id: '57504f3777dc1fcf'
+  - type: 'vless'
+    name: '🇳🇱NL_6|1.1MB/s-6d47188deef8cfa5'
+    server: '188.114.98.0'
+    port: 443
+    tls: true
+    uuid: 'b69cf773-da16-486e-afce-a45b94f998b3'
+    network: 'ws'
+    sni: 'senflarelink-node-2ott2x.pages.dev'
+    ws-opts:
+      path: '/flow=fp=unsafe'
+      headers:
+        Host: 'senflarelink-node-2ott2x.pages.dev'
+    endpoint-id: '6d47188deef8cfa5'
+  - type: 'vmess'
+    name: 'US 🇺🇸 | @Raydikalx | 8C331C'
+    server: '129.146.143.80'
+    port: 48111
+    uuid: 'd4603cc2-e0ee-4651-83f5-1db5b7168177'
+    alterId: 0
+    cipher: 'auto'
+    tls: false
+    sni: '129.146.143.80'
+    network: 'tcp'
+    endpoint-id: '79cc2305456ee3eb'
+  - client-fingerprint: 'chrome'
+    name: '🇺🇸 美国 | USA #5-source-0eebe8f5665b411d'
+    network: 'ws'
+    port: 2083
+    server: 'www.visa.com'
+    servername: 'v4-77j.pages.dev'
+    tls: true
+    type: 'vless'
+    udp: true
+    uuid: 'bf14dc50-e9f2-49fd-8642-620446edeafb'
+    ws-opts:
+      headers:
+        Host: 'v4-77j.pages.dev'
+      path: '/'
+    endpoint-id: '0eebe8f5665b411d'
+  - alpn:
+      - 'http/1.1'
+    client-fingerprint: 'unsafe'
+    name: '🇳🇱NL_6|1.1MB/s'
+    network: 'ws'
+    port: 443
+    server: '188.114.98.0'
+    servername: 'senflarelink-node-2ott2x.pages.dev'
+    tls: true
+    type: 'vless'
+    udp: true
+    uuid: 'b69cf773-da16-486e-afce-a45b94f998b3'
+    ws-opts:
+      headers:
+        Host: 'senflarelink-node-2ott2x.pages.dev'
+        User-Agent: 'Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/32.0.1700.107 Safari/537.36'
+      path: '/flow='
+    xudp: true
+    endpoint-id: 'ea035e0a8bf44afd'
+  - client-fingerprint: 'chrome'
+    name: '🇳🇱NL_10|1.2MB/s'
+    network: 'ws'
+    port: 443
+    server: 'vless3.gem-audio2.us.ci'
+    servername: 'vless3.gem-audio2.us.ci'
+    tls: true
+    type: 'vless'
+    udp: true
+    uuid: 'f14f0e7d-bcb0-416b-855a-17344b0242b9'
+    ws-opts:
+      headers:
+        Host: ''
+        User-Agent: 'Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36'
+      path: '/'
+    xudp: true
+    endpoint-id: '16121e1d0ebfb138'
+  - type: 'vmess'
+    name: 'US 🇺🇸 | @Raydikalx | 452ED5'
+    server: '129.146.77.248'
+    port: 39495
+    uuid: 'f836c736-87fc-4fde-aabc-00857ecdff3e'
+    alterId: 0
+    cipher: 'auto'
+    tls: false
+    network: 'ws'
+    ws-opts:
+      path: '/cctv13.m3u8'
+      headers:
+        Host: 'none'
+    endpoint-id: '6b66ed88a0da3b7e'
+  - type: 'vless'
+    name: '🇺🇸 美国 | USA #5-88689db226174e32'
+    server: 'www.visa.com'
+    port: 2083
+    tls: true
+    uuid: 'bf14dc50-e9f2-49fd-8642-620446edeafb'
+    network: 'ws'
+    sni: 'v4-77j.pages.dev'
+    ws-opts:
+      path: '/fp=chrome'
+      headers:
+        Host: 'v4-77j.pages.dev'
+    endpoint-id: '88689db226174e32'
+  - client-fingerprint: 'chrome'
+    name: '🇳🇱NL_4|1.3MB/s'
+    network: 'ws'
+    port: 443
+    server: 'vless2.gem-audio2.us.ci'
+    servername: 'vless2.gem-audio2.us.ci'
+    tls: true
+    type: 'vless'
+    udp: true
+    uuid: 'f14f0e7d-bcb0-416b-855a-17344b0242b9'
+    ws-opts:
+      headers:
+        Host: ''
+        User-Agent: 'Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/66.0.3359.117 Safari/537.36'
+      path: '/fp=chrome'
+    xudp: true
+    endpoint-id: 'd143102018166780'
+  - name: 'ZZ · HYSTERIA2 · wzmwayne · 3370D942'
+    type: 'hysteria2'
+    server: '38.76.150.108'
+    port: 36712
     skip-cert-verify: true
     sni: 'off'
+    password: 'AIcYjw5Oc9Rrrr9SGDUBbBIC'
+    endpoint-id: '9a39e6accd01e8e2'
+  - name: '🇺🇸 United States 156'
+    type: 'hysteria2'
+    server: '206.189.229.48'
+    port: 443
+    password: 'YV1sd3tfCZngTtnvRmy7'
+    sni: 'www.microsoft.com'
+    skip-cert-verify: true
+    obfs: 'salamander'
+    obfs-password: 'ZuPf4OcXKvotJdDxlTus'
+    endpoint-id: 'df41a2274f135e4a'
+  - name: 'ZZ · HYSTERIA2 · wzmwayne · 0E4674B5'
+    type: 'hysteria2'
+    server: '3.16.50.88'
+    port: 443
+    skip-cert-verify: true
+    sni: 'vpn-us-004.fastervpn.world'
     password: 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
-    endpoint-id: '2cd7eef479553913'
-  - name: 'ZZ · HYSTERIA2 · wzmwayne · 72018354'
+    endpoint-id: 'a49bfc6b6a65e3c3'
+  - name: '🇺🇸 United States 012'
     type: 'hysteria2'
-    server: 'promo.betust.net'
-    port: 443
-    skip-cert-verify: false
-    sni: ''
-    password: 'd4ca9415f0eac7897472e1e5b86d2e96'
-    endpoint-id: '1d68bc80eedf76ce'
-  - name: 'BE · SS · ts-sf-clash · 95959416'
-    type: 'ss'
-    server: 'waic.pro.main.sys-metric-report.com'
-    port: 28014
-    cipher: 'chacha20-ietf-poly1305'
-    alterId: 0
-    tls: true
-    skip-cert-verify: true
-    password: 'abc62f00-95a8-4c2e-a85d-36a2cdc977da'
-    endpoint-id: 'c42c7cbb4395bee2'
-  - name: '@SylphNet | 1405-09-07 #188'
-    type: 'vless'
-    server: '188.114.98.0'
-    port: 443
-    uuid: 'eee8ae65-bc48-438f-a606-a96f10bfb3b8'
-    udp: true
-    tls: true
-    servername: 'x.m-90.xyz'
-    client-fingerprint: 'unsafe'
-    network: 'ws'
-    ws-opts:
-      path: 't.me/TEAMNETGRATISCOL'
-      headers:
-        Host: 'x.m-90.xyz'
-    endpoint-id: '6e676e982988b6da'
-  - name: 'US · VLESS · wzmwayne · 0450F840'
-    type: 'vless'
-    server: 'x.m-90.xyz'
-    port: 443
-    uuid: 'eee8ae65-bc48-438f-a606-a96f10bfb3b8'
-    udp: true
-    tls: true
-    servername: 'x.m-90.xyz'
-    sni: 'x.m-90.xyz'
-    skip-cert-verify: true
-    network: 'ws'
-    ws-opts:
-      path: 't.me/TEAMNETGRATISCOL'
-    endpoint-id: '97b6ae9653ab3600'
-  - type: 'vless'
-    name: '@SylphNet | 1405-09-07 #188-ddf7482b838e656e'
-    server: '188.114.98.0'
-    port: 443
-    tls: true
-    uuid: 'eee8ae65-bc48-438f-a606-a96f10bfb3b8'
-    network: 'ws'
-    sni: 'x.m-90.xyz'
-    ws-opts:
-      path: 't.me/TEAMNETGRATISCOL'
-      headers:
-        Host: 'x.m-90.xyz'
-    endpoint-id: 'ddf7482b838e656e'
-  - name: 'ZZ · VLESS · yudou · DD72D3A0'
-    type: 'vless'
-    server: 'jp2music.xyy123.win'
-    port: 443
-    reality-opts:
-      public-key: 'GeKuYNeAqQQkTN9OMJxXA9I-rXs7IiGh4Sl82crCITc'
-      short-id: '253e450553a2'
-    uuid: '8816de02-ceeb-4155-a539-074e8de44ee6'
-    flow: 'xtls-rprx-vision'
-    udp: true
-    tls: true
-    servername: 'us.amazon.com'
-    sni: 'us.amazon.com'
-    skip-cert-verify: false
-    client-fingerprint: 'chrome'
-    endpoint-id: 'd872c86e6d84f718'
-  - name: '@SylphNet | 1405-09-07 #27'
-    type: 'vless'
-    server: '51.158.206.97'
-    port: 23576
-    uuid: '48ff2b70-e180-582f-8866-d9a2edeed5f5'
-    udp: true
-    tls: true
-    servername: 'fuck.rkn'
-    flow: 'xtls-rprx-vision'
-    client-fingerprint: 'chrome'
-    reality-opts:
-      public-key: '1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s'
-      short-id: '01'
-    network: 'raw'
-    endpoint-id: 'e256b8b909d91313'
-  - name: '@SylphNet | 1405-09-07 #31'
-    type: 'vless'
-    server: '51.158.206.25'
-    port: 23576
-    uuid: '48ff2b70-e180-582f-8866-d9a2edeed5f5'
-    udp: true
-    tls: true
-    servername: 'fuck.rkn'
-    flow: 'xtls-rprx-vision'
-    client-fingerprint: 'random'
-    reality-opts:
-      public-key: '1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s'
-    endpoint-id: 'e5f386e01fe0dcef'
-  - name: '@SylphNet | 1405-09-07 #12'
-    type: 'vless'
-    server: '51.158.206.86'
-    port: 23576
-    uuid: '48ff2b70-e180-582f-8866-d9a2edeed5f5'
-    udp: true
-    tls: true
-    servername: 'fuck.rkn'
-    flow: 'xtls-rprx-vision'
-    client-fingerprint: 'chrome'
-    reality-opts:
-      public-key: '1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s'
-      short-id: '01'
-    network: 'raw'
-    endpoint-id: '0fe0f7974645d0fb'
-  - name: '@SylphNet | 1405-09-07 #84'
-    type: 'vless'
-    server: '51.158.206.29'
-    port: 23576
-    uuid: '48ff2b70-e180-582f-8866-d9a2edeed5f5'
-    udp: true
-    tls: true
-    servername: 'fuck.rkn'
-    flow: 'xtls-rprx-vision'
-    client-fingerprint: 'chrome'
-    reality-opts:
-      public-key: '1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s'
-      short-id: '01'
-    network: 'raw'
-    endpoint-id: '4a1fead4185f754c'
-  - name: '@SylphNet | 1405-09-07 #49'
-    type: 'vless'
-    server: '51.158.206.103'
-    port: 23576
-    uuid: '48ff2b70-e180-582f-8866-d9a2edeed5f5'
-    udp: true
-    tls: true
-    servername: 'fuck.rkn'
-    flow: 'xtls-rprx-vision'
-    client-fingerprint: 'chrome'
-    reality-opts:
-      public-key: '1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s'
-      short-id: '01'
-    network: 'raw'
-    endpoint-id: '91fb1da969a1093f'
-  - name: '@SylphNet | 1405-09-07 #30'
-    type: 'vless'
-    server: '51.158.206.98'
-    port: 23576
-    uuid: '48ff2b70-e180-582f-8866-d9a2edeed5f5'
-    udp: true
-    tls: true
-    servername: 'fuck.rkn'
-    flow: 'xtls-rprx-vision'
-    client-fingerprint: 'chrome'
-    reality-opts:
-      public-key: '1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s'
-      short-id: '01'
-    network: 'raw'
-    endpoint-id: 'ebd8785e98b281f7'
-  - name: '@SylphNet | 1405-09-07 #10'
-    type: 'vless'
-    server: '51.158.206.8'
-    port: 23576
-    uuid: '48ff2b70-e180-582f-8866-d9a2edeed5f5'
-    udp: true
-    tls: true
-    servername: 'fuck.rkn'
-    flow: 'xtls-rprx-vision'
-    client-fingerprint: 'chrome'
-    reality-opts:
-      public-key: '1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s'
-      short-id: '01'
-    network: 'raw'
-    endpoint-id: 'b7f36bd03a498ccc'
-  - name: '@SylphNet | 1405-09-07 #25'
-    type: 'vless'
-    server: '51.158.206.12'
-    port: 23576
-    uuid: '48ff2b70-e180-582f-8866-d9a2edeed5f5'
-    udp: true
-    tls: true
-    servername: 'fuck.rkn'
-    flow: 'xtls-rprx-vision'
-    client-fingerprint: 'chrome'
-    reality-opts:
-      public-key: '1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s'
-      short-id: '01'
-    network: 'raw'
-    endpoint-id: '7446d9bee762e8c7'
-  - name: '@SylphNet | 1405-09-07 #17'
-    type: 'vless'
-    server: '51.158.206.19'
-    port: 23576
-    uuid: '48ff2b70-e180-582f-8866-d9a2edeed5f5'
-    udp: true
-    tls: true
-    servername: 'fuck.rkn'
-    flow: 'xtls-rprx-vision'
-    client-fingerprint: 'chrome'
-    reality-opts:
-      public-key: '1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s'
-      short-id: '01'
-    network: 'raw'
-    endpoint-id: '6cc99d2ba082bd4f'
-  - name: '@SylphNet | 1405-09-07 #24'
-    type: 'vless'
-    server: '51.158.206.20'
-    port: 23576
-    uuid: '48ff2b70-e180-582f-8866-d9a2edeed5f5'
-    udp: true
-    tls: true
-    servername: 'fuck.rkn'
-    flow: 'xtls-rprx-vision'
-    client-fingerprint: 'chrome'
-    reality-opts:
-      public-key: '1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s'
-      short-id: '01'
-    network: 'raw'
-    endpoint-id: '2e31f0434c14c656'
-  - name: '@SylphNet | 1405-09-07 #29'
-    type: 'vless'
-    server: '51.158.206.80'
-    port: 23576
-    uuid: '48ff2b70-e180-582f-8866-d9a2edeed5f5'
-    udp: true
-    tls: true
-    servername: 'fuck.rkn'
-    flow: 'xtls-rprx-vision'
-    client-fingerprint: 'chrome'
-    reality-opts:
-      public-key: '1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s'
-      short-id: '01'
-    network: 'raw'
-    endpoint-id: '258fade5c96e3f08'
-  - name: 'ZZ · VLESS · yudou · A79CCB0B'
-    type: 'vless'
-    server: 'w.fugui.us'
-    port: 443
-    reality-opts:
-      public-key: 'J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4'
-      short-id: '9cab9354c40d5f68'
-    uuid: '21096a6d-88df-49c7-8882-d09e73b4da95'
-    flow: 'xtls-rprx-vision'
-    udp: true
-    tls: true
-    servername: 'w.fugui.us'
-    sni: 'w.fugui.us'
-    skip-cert-verify: false
-    client-fingerprint: 'chrome'
-    endpoint-id: '4ede51e75faed5e0'
-  - name: 'ZZ · VLESS · clashstair · 80848E9E'
-    type: 'vless'
-    server: '8.210.92.38'
-    port: 443
-    reality-opts:
-      public-key: 'vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA'
-      short-id: 'd78318845237d9a9'
-    uuid: '4fc9dc3d-0d57-49e7-9bc0-e323165241bf'
-    udp: true
-    tls: true
-    servername: 'www.ebay.com'
-    client-fingerprint: 'chrome'
-    flow: 'xtls-rprx-vision'
-    endpoint-id: '5524e547235acbe0'
-  - name: 'ZZ · VLESS · yudou · 00F41693'
-    type: 'vless'
-    server: 'jp2music.xyy123.win'
-    port: 443
-    reality-opts:
-      public-key: 'KBPuCiAKJQQtlsodm5MIBFfYf-TGsrjCK5GGJzJJli4'
-      short-id: '6a3c0a718181'
-    uuid: '330a570e-c0ba-4a9d-8e37-d20540cc8eaa'
-    flow: 'xtls-rprx-vision'
-    udp: true
-    tls: true
-    servername: 'stg.nvbugspro.nvidia.com'
-    sni: 'stg.nvbugspro.nvidia.com'
-    skip-cert-verify: false
-    client-fingerprint: 'chrome'
-    endpoint-id: 'c02ec9c92b7fe3ff'
-  - name: 'ZZ · VLESS · yudou · C5645F35'
-    type: 'vless'
-    server: 'jp2game.xyy123.win'
-    port: 443
-    reality-opts:
-      public-key: 'KBPuCiAKJQQtlsodm5MIBFfYf-TGsrjCK5GGJzJJli4'
-      short-id: '6a3c0a718181'
-    uuid: '330a570e-c0ba-4a9d-8e37-d20540cc8eaa'
-    flow: 'xtls-rprx-vision'
-    udp: true
-    tls: true
-    servername: 'stg.nvbugspro.nvidia.com'
-    sni: 'stg.nvbugspro.nvidia.com'
-    skip-cert-verify: false
-    client-fingerprint: 'chrome'
-    endpoint-id: '847795441533caa8'
-  - name: 'MX · SOCKS5 · clashmeta · E54CBC97'
-    type: 'socks5'
-    server: '144.225.47.161'
-    port: 42000
-    skip-cert-verify: true
-    sub_tag: 'P002-260618'
-    udp: true
-    username: 'Tek2x6av'
-    password: 'DJy1T0dt'
-    endpoint-id: '5537c39e082d06ef'
-  - name: 'MX · SOCKS5 · clashmeta · A4FC8A9A'
-    type: 'socks5'
-    server: '144.225.47.158'
-    port: 42000
-    skip-cert-verify: true
-    sub_tag: 'P002-260618'
-    udp: true
-    username: 'DJy1T0dt'
-    password: 'sZnD8GTz'
-    endpoint-id: '0ec32bbe1e063edc'
-  - name: 'PL · VLESS · clashmeta · 24C96318'
-    type: 'vless'
-    server: '45.194.66.177'
-    port: 443
-    uuid: '352a250d-080b-47b5-b7db-f9f8fa31c551'
-    network: 'tcp'
-    tls: true
-    servername: '31tawwo0.virtual-network.lol'
-    flow: 'xtls-rprx-vision'
-    client-fingerprint: 'firefox'
-    endpoint-id: '1fcbf4faaffe0f92'
-  - name: 'ZZ · VLESS · clashstair · 94968721'
-    type: 'vless'
-    server: 'jp2chat.xyy123.win'
-    port: 443
-    reality-opts:
-      public-key: 'I4sC7wO_OjKQcby3249aC1qGAmoMgHEFtRUvoLUy2yc'
-      short-id: 'c92cbef726ee8169'
-    uuid: '218345b7-3589-4c5e-9c6c-15a6c2de6895'
-    udp: true
-    tls: true
-    servername: 'blog.api.www.cloudflare.com'
-    client-fingerprint: 'chrome'
-    flow: 'xtls-rprx-vision'
-    endpoint-id: 'c173881cb41c87af'
-  - name: 'ZZ · VLESS · yudou · FF861AAA'
-    type: 'vless'
-    server: 'jp2chat.xyy123.win'
-    port: 443
-    reality-opts:
-      public-key: 'I4sC7wO_OjKQcby3249aC1qGAmoMgHEFtRUvoLUy2yc'
-      short-id: 'c92cbef726ee8169'
-    uuid: '218345b7-3589-4c5e-9c6c-15a6c2de6895'
-    flow: 'xtls-rprx-vision'
-    udp: true
-    tls: true
-    servername: 'blog.api.www.cloudflare.com'
-    sni: 'blog.api.www.cloudflare.com'
-    skip-cert-verify: false
-    client-fingerprint: 'chrome'
-    endpoint-id: 'add0f3913ad9de4d'
-  - name: 'ZZ · HYSTERIA2 · clashmeta · 9096D6F1'
-    type: 'hysteria2'
-    server: '128.254.186.57'
-    port: 13337
-    udp: true
-    servername: 'mother-earth.fyi'
-    sni: 'mother-earth.fyi'
-    skip-cert-verify: false
-    password: '900c8c92-1979-4c7c-8f2f-63e87d53d8fe'
-    endpoint-id: '7c839ebf64c80ce7'
-  - name: 'ProxyRift 398'
-    server: '179.254.94.184'
+    server: '47.89.232.46'
     port: 8443
-    type: 'hysteria2'
+    password: '4afd4e1b1b0edd429b10d800a1cf64a7'
+    sni: 'hysteria2.local'
+    skip-cert-verify: true
+    endpoint-id: '534295e827a26399'
+  - name: '🇺🇸 United States 148'
+    type: 'vmess'
+    server: '38.91.100.16'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
     udp: true
     tls: true
+    servername: 'xmfhlpy.com'
+    endpoint-id: 'c3db0e7ede4068c5'
+  - alpn:
+      - ''
+    alterId: 0
+    cipher: 'auto'
+    http-opts:
+      headers:
+        Host:
+          - 'down-cdn.dingtalk.com'
+      method: 'GET'
+      path:
+        - '/QQqun-737805443'
+    name: '🇺🇸 美国 | USA #4-source-88b5cece8b4451e4'
+    network: 'http'
+    port: 52080
+    server: '23.94.83.37'
     skip-cert-verify: true
-    servername: 'www.bing.com'
-    password: '0b396097d052915ef304b40d2bda6a2d'
-    endpoint-id: 'a74d4ce7369a3e3c'
-  - name: '🇩🇪DE_6|3.2MB/s'
-    server: '128.254.186.163'
-    port: 13337
+    tls: false
+    type: 'vmess'
+    udp: true
+    uuid: '355c1760-9bde-4b77-916b-5191e7f704a3'
+    endpoint-id: '88b5cece8b4451e4'
+  - name: '🇹🇼 Taiwan 16'
     type: 'hysteria2'
+    server: 'vpn-tw-002.fastervpn.world'
+    port: 443
+    password: 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
+    skip-cert-verify: true
+    endpoint-id: 'e2120651bf3f5335'
+  - name: '🇹🇼 Taiwan 14'
+    type: 'hysteria2'
+    server: 'vpn-tw-002.fastervpn.world'
+    port: 443
+    password: 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
+    sni: 'off'
+    skip-cert-verify: true
+    endpoint-id: '989fac0063c19528'
+  - name: '🇹🇼 Taiwan 02'
+    type: 'hysteria2'
+    server: 'vpn-tw-002.fastervpn.world'
+    port: 443
+    password: 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
+    sni: 'www.bing.com'
+    skip-cert-verify: true
+    endpoint-id: '62656c572b65792f'
+  - name: '🇳🇱 Netherlands 54'
+    type: 'hysteria2'
+    server: '5.129.235.85'
+    port: 443
+    password: 'gf1:gfhysteria2024'
+    sni: 'google.com'
+    skip-cert-verify: true
+    endpoint-id: '3345e5070f038327'
+  - name: '🇳🇱 Netherlands 47'
+    type: 'hysteria2'
+    server: '5.129.235.85'
+    port: 443
+    password: 'gf1:gfhysteria2024'
+    skip-cert-verify: true
+    endpoint-id: '6f4a283e8aeb967d'
+  - name: '🐉11@oneclickvpnkeys'
+    obfs: 'salamander'
+    obfs-password: 'HysteriaHowdy'
+    password: 'HowdyHysteria2023w0W'
+    port: 8443
+    server: '51.15.19.206'
+    skip-cert-verify: true
+    sni: 'sni-here.com'
+    tls: false
+    type: 'hysteria2'
+    endpoint-id: '12a7fbf67f0c025e'
+  - name: '🇳🇱 Netherlands 61'
+    type: 'hysteria2'
+    server: '5.129.235.85'
+    port: 443
+    password: 'gf1:gfhysteria2024'
+    sni: 't.me'
+    skip-cert-verify: true
+    endpoint-id: '71ed7b8833a5dd71'
+  - name: '🇳🇱 Netherlands 36'
+    type: 'hysteria2'
+    server: '5.129.235.85'
+    port: 443
+    password: 'gf1:gfhysteria2024'
+    sni: 'vk.com'
+    skip-cert-verify: true
+    endpoint-id: '87df2332f46bb4c4'
+  - type: 'vmess'
+    name: 'CA 🇨🇦 | @Raydikalx | 3876CE'
+    server: '134.195.196.211'
+    port: 18000
+    uuid: 'f8c8dc3d-0d37-46b0-8b34-a7232882fcfe'
+    alterId: 0
+    cipher: 'auto'
+    tls: false
+    sni: 'courses.explorecreativejobsandenhanceyourcareerportfolio.com'
+    network: 'tcp'
+    endpoint-id: 'a0630bcfe530dd57'
+  - type: 'vmess'
+    name: 'CA 🇨🇦 | @Raydikalx | 91E816'
+    server: '134.195.196.211'
+    port: 18000
+    uuid: 'f8c8dc3d-0d37-46b0-8b34-a7232882fcfe'
+    alterId: 0
+    cipher: 'auto'
+    tls: false
+    sni: 'learn.healthcarejobshubenhancemedicalprofessionalskillstoday.com'
+    network: 'tcp'
+    endpoint-id: 'ee7bac528cea0bfd'
+  - name: '🇳🇱 Netherlands 70'
+    type: 'hysteria2'
+    server: '5.129.235.85'
+    port: 443
+    password: 'gf1:gfhysteria2024'
+    sni: 'speedtest.tinkoff.ru'
+    skip-cert-verify: true
+    endpoint-id: '2d2054dfe5b971fe'
+  - name: '📲34@oneclickvpnkeys'
+    obfs: 'salamander'
+    obfs-password: 'HysteriaHowdy'
+    password: 'HowdyHysteria2023w0W'
+    port: 8443
+    server: 'hysteria.udpgw.com'
+    skip-cert-verify: true
+    sni: 'hysteria.udpgw.com'
+    tls: false
+    type: 'hysteria2'
+    endpoint-id: 'af4b1dae80d2cef1'
+  - name: 'ZZ · HYSTERIA2 · wzmwayne · 178FC6FC'
+    type: 'hysteria2'
+    server: '153.52.144.31'
+    port: 443
     skip-cert-verify: false
+    sni: 'netherlands.b240i4.apruxdomain.site'
+    password: '00e78e31-8898-4bb9-a772-98338e9721c5'
+    endpoint-id: '9624f41e6ab0214b'
+  - name: '🇫🇷 France 03'
+    type: 'hysteria2'
+    server: '62.210.7.139'
+    port: 60111
+    password: 'github.com/Alvin9999-newpac/fanqiang'
+    sni: 't.me'
+    skip-cert-verify: true
+    endpoint-id: '98c0b01bfc9d3331'
+  - alpn:
+      - 'http/1.1'
+    client-fingerprint: 'android'
+    name: '🇺🇸 美国 | USA #7-13c6a964a2'
+    network: 'xhttp'
+    port: 443
+    server: 'bbbbbb.1111-08.ccwu.cc'
+    servername: 'bbbbbb.1111-08.ccwu.cc'
+    tls: true
+    type: 'vless'
+    udp: true
+    uuid: 'ec613575-5972-41c9-a50f-9577bcd96ce3'
+    xhttp-opts:
+      host: 'bbbbbb.1111-08.ccwu.cc'
+      mode: 'auto'
+      path: '/NgInAz8EvgxBHueA9ne8tqLzLX'
+    endpoint-id: '13c6a964a2c5b168'
+  - name: '🇫🇷 France 13'
+    type: 'hysteria2'
+    server: '62.210.7.139'
+    port: 60111
+    password: 'github.com/Alvin9999-newpac/fanqiang'
+    skip-cert-verify: true
+    endpoint-id: '0879454d90c5aece'
+  - name: '🇭🇰 Hong Kong 07'
+    type: 'hysteria2'
+    server: '202.146.222.174'
+    port: 443
+    password: 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
+    sni: 'off'
+    skip-cert-verify: true
+    endpoint-id: 'c1c0ff1d6c56a12c'
+  - name: '🇭🇰 Hong Kong 06'
+    type: 'hysteria2'
+    server: '202.146.222.89'
+    port: 443
+    password: 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
+    skip-cert-verify: true
+    endpoint-id: 'e5a47a52386c29b6'
+  - name: '🇭🇰 Hong Kong 10'
+    type: 'hysteria2'
+    server: '202.146.222.174'
+    port: 443
+    password: 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
+    skip-cert-verify: true
+    endpoint-id: 'f4047505d285df8e'
+  - alpn:
+      - 'h2'
+    client-fingerprint: 'chrome'
+    grpc-opts:
+      grpc-mode: 'gun'
+      grpc-service-name: 'mobile.api.Event'
+    name: '🇩🇪 德国 | DEU 2-source-8bc660b9658aad43'
+    network: 'grpc'
+    port: 443
+    server: '77.90.161.15'
+    servername: 'help-b8i3.saffronheath.org'
+    tls: true
+    type: 'vless'
+    udp: true
+    uuid: '0bd8c571-79e9-413a-8d82-e59ee8654834'
+    endpoint-id: '8bc660b9658aad43'
+  - name: '📲13@oneclickvpnkeys'
+    password: '900c8c92-1979-4c7c-8f2f-63e87d53d8fe'
+    port: 13337
+    server: '128.254.186.38'
+    sni: 'mother-earth.fyi'
+    tls: false
+    type: 'hysteria2'
+    endpoint-id: '1b5aecf6c001abd0'
+  - name: 'ZZ · HYSTERIA2 · wzmwayne · 64FFDAF4'
+    type: 'hysteria2'
+    server: '128.254.186.213'
+    port: 13337
+    skip-cert-verify: true
     sni: 'mother-earth.fyi'
     password: '900c8c92-1979-4c7c-8f2f-63e87d53d8fe'
-    obfs: ''
-    obfs-password: ''
-    endpoint-id: 'e282f195d263d721'
-  - name: 'ProxyRift 470'
-    server: '128.254.186.57'
-    port: 13337
-    type: 'hysteria2'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'mother-earth.fyi'
+    endpoint-id: '1549ba950cc68eec'
+  - name: '📲61@oneclickvpnkeys'
     password: '900c8c92-1979-4c7c-8f2f-63e87d53d8fe'
-    endpoint-id: 'a04295a5680942db'
+    port: 13337
+    server: '128.254.186.222'
+    sni: 'mother-earth.fyi'
+    tls: false
+    type: 'hysteria2'
+    endpoint-id: '8ea1b780c00987bd'
+  - name: '🇪🇸 西班牙 | ESP-source-a0b9ee478daa1727'
+    server: '4ad17eg.es17.h1clayd.shop'
+    port: 443
+    type: 'vless'
+    uuid: '7937f0f7-a291-4947-82fc-8b2a8e279667'
+    tls: true
+    reality-opts:
+      public-key: 'ud8BcJMtSIoB7zwrLP_hF2eXyNI5i3rSqt8aX58nPxY'
+      short-id: '4861a62f39181e33'
+    servername: '4ad17eg.es17.h1clayd.shop'
+    client-fingerprint: 'firefox'
+    network: 'grpc'
+    grpc-opts:
+      grpc-mode: 'gun'
+      grpc-service-name: '7232d6f110bc'
+    udp: true
+    endpoint-id: 'a0b9ee478daa1727'
 proxy-groups:
   - name: 'PROXY'
     type: 'select'
     proxies:
       - 'DIRECT'
-      - '@SylphNet | 1405-09-07 #120'
-      - 'FR · VLESS · clashmeta · 243AB508'
-      - 'vpnbaz-880a57ca944aa7c2'
-      - 'vpnbaz'
-      - 'US · HTTP · clashmeta · 8CB87775'
-      - 'ProxyRift 266'
-      - 'ProxyRift 115'
-      - 'ProxyRift 010'
-      - 'ProxyRift 428'
-      - 'ProxyRift 043'
-      - 'JP · SS · clashnode · 561CF728'
-      - 'ProxyRift 429'
-      - 'ZZ · HYSTERIA2 · wzmwayne · BD9E7879'
-      - 'ZZ · HYSTERIA2 · wzmwayne · 2DC1A419'
-      - 'ZZ · HYSTERIA2 · wzmwayne · 4F599030'
-      - 'ZZ · HYSTERIA2 · wzmwayne · 275C8A96'
-      - 'ZZ · HYSTERIA2 · wzmwayne · 72018354'
-      - 'BE · SS · ts-sf-clash · 95959416'
-      - '@SylphNet | 1405-09-07 #188'
-      - 'US · VLESS · wzmwayne · 0450F840'
-      - '@SylphNet | 1405-09-07 #188-ddf7482b838e656e'
-      - 'ZZ · VLESS · yudou · DD72D3A0'
-      - '@SylphNet | 1405-09-07 #27'
-      - '@SylphNet | 1405-09-07 #31'
-      - '@SylphNet | 1405-09-07 #12'
-      - '@SylphNet | 1405-09-07 #84'
-      - '@SylphNet | 1405-09-07 #49'
-      - '@SylphNet | 1405-09-07 #30'
-      - '@SylphNet | 1405-09-07 #10'
-      - '@SylphNet | 1405-09-07 #25'
-      - '@SylphNet | 1405-09-07 #17'
-      - '@SylphNet | 1405-09-07 #24'
-      - '@SylphNet | 1405-09-07 #29'
-      - 'ZZ · VLESS · yudou · A79CCB0B'
-      - 'ZZ · VLESS · clashstair · 80848E9E'
-      - 'ZZ · VLESS · yudou · 00F41693'
-      - 'ZZ · VLESS · yudou · C5645F35'
-      - 'MX · SOCKS5 · clashmeta · E54CBC97'
-      - 'MX · SOCKS5 · clashmeta · A4FC8A9A'
-      - 'PL · VLESS · clashmeta · 24C96318'
-      - 'ZZ · VLESS · clashstair · 94968721'
-      - 'ZZ · VLESS · yudou · FF861AAA'
-      - 'ZZ · HYSTERIA2 · clashmeta · 9096D6F1'
-      - 'ProxyRift 398'
-      - '🇩🇪DE_6|3.2MB/s'
-      - 'ProxyRift 470'
+      - '🇳🇱NL_10|1.2MB/s-567b146be8a95e59'
+      - 'ZZ · HYSTERIA2 · wzmwayne · 151279E1'
+      - '🇳🇱NL_4|1.3MB/s-db83a97c8c066bd7'
+      - '🇳🇱NL_7|1.3MB/s-8f8f4c313d9358e9'
+      - '🇳🇱NL_7|1.3MB/s'
+      - '🇳🇱NL_6|1.1MB/s-6d47188deef8cfa5'
+      - 'US 🇺🇸 | @Raydikalx | 8C331C'
+      - '🇺🇸 美国 | USA #5-source-0eebe8f5665b411d'
+      - '🇳🇱NL_6|1.1MB/s'
+      - '🇳🇱NL_10|1.2MB/s'
+      - 'US 🇺🇸 | @Raydikalx | 452ED5'
+      - '🇺🇸 美国 | USA #5-88689db226174e32'
+      - '🇳🇱NL_4|1.3MB/s'
+      - 'ZZ · HYSTERIA2 · wzmwayne · 3370D942'
+      - '🇺🇸 United States 156'
+      - 'ZZ · HYSTERIA2 · wzmwayne · 0E4674B5'
+      - '🇺🇸 United States 012'
+      - '🇺🇸 United States 148'
+      - '🇺🇸 美国 | USA #4-source-88b5cece8b4451e4'
+      - '🇹🇼 Taiwan 16'
+      - '🇹🇼 Taiwan 14'
+      - '🇹🇼 Taiwan 02'
+      - '🇳🇱 Netherlands 54'
+      - '🇳🇱 Netherlands 47'
+      - '🐉11@oneclickvpnkeys'
+      - '🇳🇱 Netherlands 61'
+      - '🇳🇱 Netherlands 36'
+      - 'CA 🇨🇦 | @Raydikalx | 3876CE'
+      - 'CA 🇨🇦 | @Raydikalx | 91E816'
+      - '🇳🇱 Netherlands 70'
+      - '📲34@oneclickvpnkeys'
+      - 'ZZ · HYSTERIA2 · wzmwayne · 178FC6FC'
+      - '🇫🇷 France 03'
+      - '🇺🇸 美国 | USA #7-13c6a964a2'
+      - '🇫🇷 France 13'
+      - '🇭🇰 Hong Kong 07'
+      - '🇭🇰 Hong Kong 06'
+      - '🇭🇰 Hong Kong 10'
+      - '🇩🇪 德国 | DEU 2-source-8bc660b9658aad43'
+      - '📲13@oneclickvpnkeys'
+      - 'ZZ · HYSTERIA2 · wzmwayne · 64FFDAF4'
+      - '📲61@oneclickvpnkeys'
+      - '🇪🇸 西班牙 | ESP-source-a0b9ee478daa1727'
 rules:
   - 'MATCH,PROXY'
