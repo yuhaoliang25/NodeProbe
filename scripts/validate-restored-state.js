@@ -58,7 +58,7 @@ if (!fs.existsSync(cacheFile)) {
 }
 
 if (process.env.GITHUB_OUTPUT) {
-  fs.appendFileSync(process.env.GITHUB_OUTPUT, 'queue_repaired=' + String(repairedQueue) + '\\n');
+    fs.appendFileSync(process.env.GITHUB_OUTPUT, 'queue_repaired=' + String(repairedQueue) + '\n');
 }
 
 console.log('[state] persistent restore integrity check passed.');
