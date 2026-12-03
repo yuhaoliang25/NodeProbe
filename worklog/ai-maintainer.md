@@ -111,3 +111,17 @@ Run #2 (ID `47004845555`, head commit `6ce64c939f7fe9645ba33690f04f8717fe504882`
 - lint: success.
 
 The logs explicitly show the proxy-name, Mihomo error-classification and restored-state validation tests passing. This verifies the code-level changes. It does not yet verify a full scheduled `Update free nodes` execution against live B2 state and real Mihomo.
+
+
+## 2026-12-03 — Candidate workload log counted planned capacity, not actual allocation
+
+Run #366 and #367 both printed a detailed allocation of 600 maintenance + 900 exploration candidates, but the later `workload` summary incorrectly reported 1,500 maintenance + 0 exploration. The summary recomputed counts from total due inventory and candidate capacity instead of reporting the actual selected arrays. It also reported the maximum possible DEAD recheck count rather than the number actually appended after deduplication.
+
+The summary now records actual counts at each selection boundary:
+- maintenance selected;
+- exploration selected;
+- DEAD rechecks actually appended;
+- current-run candidates actually retained;
+- total selected.
+
+This is an observability correction: diagnostic summaries must describe what the program actually did, not what the configured capacity could have allowed.
