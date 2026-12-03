@@ -143,3 +143,25 @@ Reusable lessons were fed back to the upstream AI Collaboration Framework:
 NodeProbe CI run #5 (ID `47005113261`, commit `0b5d65b542b29d1c4a24ff19c400f8dd6003512a`) completed successfully after the candidate workload counters were corrected. Dependency installation, syntax/regression checks and lint all passed. The workflow-YAML validator parsed every workflow in `.github/workflows/`, including `update.yml`, `china.yml` and the new lightweight `ci.yml`.
 
 This remains code-level verification. A full scheduled/manual `Update free nodes` run is still required to validate the restored production B2 state and the live Mihomo execution path.
+
+
+## 2026-12-03 — Run #368: discovery queue serialization defect exposed by restore validation
+
+Run #368 (`47009596698`, head `ac51bbd7223fd3e4d485f8a11df09529a9bb5480`) stopped at `Validate restored persistent state`. B2 downloads themselves succeeded. All required state files through `node-pool.json` parsed; `data/node-discovery-queue.json` failed at line 99408, column 2 with an unexpected non-whitespace character after the JSON root.
+
+Root cause was confirmed in both queue write sites in `scripts/build-subscriptions.js`: the source used a double-escaped `\\\\n` string, which writes literal backslash+n after the JSON document instead of a real newline. The same code path also had an empty `catch {}` around queue parsing, silently replacing a corrupt authoritative backlog with an empty queue. A similar catch around Node Pool merge logged the failure and continued with an incomplete inventory.
+
+Corrections:
+- Both discovery-queue write sites now append a real newline.
+- Restore parsing has a narrowly scoped compatibility migration: only the known literal backslash+n suffix on `node-discovery-queue.json` may be removed, and only if the remaining document parses and passes the required schema. Arbitrary malformed JSON and all other files remain fail-closed.
+- The validator reports whether it repaired the queue. The workflow immediately uploads the repaired queue to B2 before discovery begins, so the migration is durable even if a later stage fails.
+- Candidate building no longer silently discards a malformed queue or continues after a Node Pool merge failure.
+- B2 version pruning now runs only after the complete job succeeds. Run #368 demonstrated that the previous `if: !cancelled()` allowed destructive pruning to run after an earlier validation failure; it pruned 31 older versions from several China objects even though the Global run never reached asset generation.
+
+A separate output writer in `generate-best-audit.js` had the same double-escaped newline issue for Markdown reports and was corrected in the same audit.
+
+Verification:
+- NodeProbe CI #13 passed after the migration/parser/workflow changes.
+- NodeProbe CI #14 passed after the audit-report newline fix.
+- NodeProbe CI #15 is running after the fail-closed queue/Node Pool changes; its syntax and regression test step has passed, lint is pending at the time of this note.
+- A full production Update free nodes run is still required to verify the live B2 migration and subsequent pipeline.
