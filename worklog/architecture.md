@@ -1385,3 +1385,8 @@ Uniqueness checks performed during source ingestion or pool merging are insuffic
 The Mihomo validator must also distinguish proxy-index errors from configuration-level errors such as duplicate names. It may remove a proxy only when Mihomo identifies the offending proxy unambiguously. A non-index error must preserve the complete diagnostic output and fail with an explicit configuration-error message, not a generic missing-index explanation.
 
 Regression coverage belongs in the fast preflight suite, including collisions between independently sourced candidates and collisions where a generated suffix itself matches a later original name.
+
+
+## CI preflight coverage
+
+The Global workflow's fast preflight must validate every JavaScript source file, including nested shared modules. Do not pass a shell-expanded list of files to a single `node --check` invocation and assume Node checks every path; invoke Node once per file in a shell loop. Keep lint targets aligned with the same source coverage. Regression tests for shared boundary helpers belong in this preflight so failures are caught before source discovery, B2 transfers and network probing.
