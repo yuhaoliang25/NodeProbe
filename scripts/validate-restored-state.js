@@ -5,6 +5,8 @@ const fs = require('fs');
 const path = require('path');
 const { parseRestoredJson, validateRequiredState, validateOptionalCache } = require('./lib/restored-state');
 
+let repairedQueue = false;
+
 const requiredFiles = [
   'sources.json',
   'discovery-state.json',
@@ -31,6 +33,7 @@ for (const name of requiredFiles) {
   }
   validateRequiredState(name, parsed.value);
   if (parsed.repaired) {
+    repairedQueue = name === 'node-discovery-queue.json' || repairedQueue;
     fs.writeFileSync(file, parsed.serialized);
     console.warn('[state] repaired known legacy serialization suffix:', name);
   }
@@ -52,6 +55,10 @@ if (!fs.existsSync(cacheFile)) {
     fs.unlinkSync(cacheFile);
     console.warn('[state] discarded invalid local cache; it can be rebuilt:', cacheName, error.message);
   }
+}
+
+if (process.env.GITHUB_OUTPUT) {
+  fs.appendFileSync(process.env.GITHUB_OUTPUT, 'queue_repaired=' + String(repairedQueue) + '\\n');
 }
 
 console.log('[state] persistent restore integrity check passed.');
