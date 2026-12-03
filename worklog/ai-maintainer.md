@@ -99,3 +99,15 @@ Correction:
 - `country-pool.json` is generated from current data and is not read by the workflow's business logic, so it is no longer restored. It remains a generated output and is still saved/pruned as before.
 
 This follows the state-storage design distinction between authoritative memory and rebuildable cache. It prevents a restore problem from silently turning into a state reset.
+
+
+## 2026-12-03 — CI verification
+
+Added a lightweight `NodeProbe CI` workflow for code/workflow/package changes. It installs from the lockfile with `npm ci --ignore-scripts`, runs the complete syntax/regression suite and lints both top-level scripts and shared libraries.
+
+Run #2 (ID `47004845555`, head commit `6ce64c939f7fe9645ba33690f04f8717fe504882`) completed successfully:
+- locked dependency installation: success;
+- syntax and regression checks: success;
+- lint: success.
+
+The logs explicitly show the proxy-name, Mihomo error-classification and restored-state validation tests passing. This verifies the code-level changes. It does not yet verify a full scheduled `Update free nodes` execution against live B2 state and real Mihomo.
