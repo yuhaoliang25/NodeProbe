@@ -62,3 +62,13 @@ Historical reliable relays are not permanently trusted. They must be deliberatel
 The observation agent should run locally on the user's China machine, preferably as a systemd service/timer. The preferred control flow is pull Best → probe locally → persist/submit observations. GitHub should not depend on inbound remote triggering of the China machine.
 
 The first probe should measure China → Node reachability rather than China → Node → Internet, so failures remain attributable to the new reachability dimension.
+
+## 2026-12-02 — Run #367: duplicate proxy display name
+
+- Run #367 (ID `46846305139`, commit `a114d180789b49a412853139249d462c0a0531d9`) failed at `Validate Mihomo config`.
+- The exact Mihomo error was `proxy 🇩🇪 德国 | DEU #7 is the duplicate name`; the validator then emitted a generic “without an identifiable proxy index” error because it only understood `proxy N:` failures.
+- Run #366 (ID `46630731042`) failed at the same step with the same duplicate-name class.
+- Both runs passed preflight JavaScript checks, B2 state restore, source discovery/fetch, candidate building and Mihomo installation. This rules out those earlier stages as the immediate failure boundary.
+- Run #367 assembled 1,550 candidates, including 50 DEAD rechecks. The DEAD-recheck path reconstructs proxies directly from persistent pool records and appends them after normal candidate selection. Before this fix, final candidate assembly had no shared name-uniqueness pass after all paths converged.
+- Structural correction: enforce deterministic unique display names at the final candidate boundary; retain a second guard immediately before isolated Mihomo config generation; test collision handling including generated-suffix collisions; and report non-index Mihomo configuration errors explicitly instead of treating them as unidentified proxy-index errors.
+- The duplicate-name error is confirmed. The precise pair of colliding candidate records was not preserved in the old artifact, so attributing the observed pair specifically to a DEAD recheck remains a code-supported root-cause explanation rather than a recovered record-level proof.
