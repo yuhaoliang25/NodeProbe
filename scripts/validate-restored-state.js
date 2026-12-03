@@ -3,7 +3,7 @@
 
 const fs = require('fs');
 const path = require('path');
-const { validateRequiredState, validateOptionalCache } = require('./lib/restored-state');
+const { parseRestoredJson, validateRequiredState, validateOptionalCache } = require('./lib/restored-state');
 
 const requiredFiles = [
   'sources.json',
@@ -23,13 +23,17 @@ for (const name of requiredFiles) {
   if (!fs.existsSync(file)) {
     throw new Error('Required B2 persistent state is missing: ' + file + '. Refusing to continue with empty defaults.');
   }
-  let value;
+  let parsed;
   try {
-    value = JSON.parse(fs.readFileSync(file, 'utf8'));
+    parsed = parseRestoredJson(name, fs.readFileSync(file, 'utf8'));
   } catch (error) {
     throw new Error('Required B2 persistent state is invalid JSON: ' + file + ': ' + error.message);
   }
-  validateRequiredState(name, value);
+  validateRequiredState(name, parsed.value);
+  if (parsed.repaired) {
+    fs.writeFileSync(file, parsed.serialized);
+    console.warn('[state] repaired known legacy serialization suffix:', name);
+  }
   console.log('[state] restored and validated:', name);
 }
 
