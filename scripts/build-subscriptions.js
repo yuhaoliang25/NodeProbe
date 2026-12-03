@@ -217,7 +217,7 @@ try{
  console.log('persistent node pool merged:',poolEntries.length,
    'non-dead entries; source feed candidates before lifecycle classification:',sourceProxies.length,
    'already-known dead:',sourceKnownDead);
-}catch(e){console.log('persistent node pool unavailable:',e.message)}
+}catch(e){throw new Error('Persistent Node Pool could not be loaded or merged; refusing to continue with an incomplete inventory: '+e.message)}
 // Enforce the display-name invariant after pool and source inventories converge.
 const inventoryNames=ensureUniqueProxyNames(proxies);
 proxies.splice(0,proxies.length,...inventoryNames.proxies);
@@ -254,12 +254,18 @@ fs.writeFileSync('data/current-node-sources.json',JSON.stringify(Object.fromEntr
 // longer a discovery item; its lifecycle is owned by the pool instead.
 const discoveryQueueFile='data/node-discovery-queue.json';
 let discoveryQueue={version:1,updatedAt:null,items:[]};
-try{
-  if(fs.existsSync(discoveryQueueFile)){
-    const q=JSON.parse(fs.readFileSync(discoveryQueueFile,'utf8'));
-    if(Array.isArray(q?.items)) discoveryQueue=q;
+if(fs.existsSync(discoveryQueueFile)){
+  let q;
+  try{
+    q=JSON.parse(fs.readFileSync(discoveryQueueFile,'utf8'));
+  }catch(e){
+    throw new Error('Persistent discovery queue is invalid JSON; refusing to reset the backlog: '+e.message);
   }
-}catch{}
+  if(!q||!Array.isArray(q.items)){
+    throw new Error('Persistent discovery queue has an incompatible schema; refusing to reset the backlog.');
+  }
+  discoveryQueue=q;
+}
 const queueById=new Map((discoveryQueue.items||[]).filter(x=>x?.endpointId).map(x=>[x.endpointId,x]));
 for(const [id,sources] of currentSourceMembership){
   const p=proxies.find(x=>(x['endpoint-id']||x._id)===id);
