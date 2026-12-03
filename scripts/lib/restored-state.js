@@ -17,6 +17,25 @@ const REQUIRED_VALIDATORS = {
   'stability-history.json': value => Array.isArray(value),
 };
 
+function parseRestoredJson(name, raw) {
+  try {
+    return { value: JSON.parse(raw), repaired: false, serialized: raw };
+  } catch (error) {
+    // Older queue writers appended the two literal characters backslash+n
+    // instead of a JSON whitespace newline. Repair only this known suffix;
+    // never strip arbitrary trailing bytes from authoritative state.
+    if (name !== 'node-discovery-queue.json' || !/(?:\\n)+$/.test(raw)) {
+      throw error;
+    }
+    const repairedRaw = raw.replace(/(?:\\n)+$/, '');
+    return {
+      value: JSON.parse(repairedRaw),
+      repaired: true,
+      serialized: repairedRaw + '\n',
+    };
+  }
+}
+
 function validateRequiredState(name, value) {
   const validate = REQUIRED_VALIDATORS[name];
   if (!validate) throw new Error('No persistent-state schema registered for ' + name);
@@ -34,4 +53,4 @@ function validateOptionalCache(name, value) {
   return true;
 }
 
-module.exports = { validateRequiredState, validateOptionalCache };
+module.exports = { parseRestoredJson, validateRequiredState, validateOptionalCache };
