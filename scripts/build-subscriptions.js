@@ -284,7 +284,7 @@ const knownPoolIds=new Set((poolState.nodes||[]).map(entry=>entry.fingerprint||e
 for(const id of [...queueById.keys()]) if(knownPoolIds.has(id)) queueById.delete(id);
 discoveryQueue={version:1,updatedAt:new Date().toISOString(),items:[...queueById.values()]};
 fs.mkdirSync(path.dirname(discoveryQueueFile),{recursive:true});
-fs.writeFileSync(discoveryQueueFile,JSON.stringify(discoveryQueue,null,2)+'\\n');
+fs.writeFileSync(discoveryQueueFile,JSON.stringify(discoveryQueue,null,2)+'\n');
 console.log('discovery queue:',queueById.size,'pending genuinely unpooled endpoints; selected later by candidate allocation');
 
 // Complete inventory is kept for all.yaml; only selected work is written to candidates.json.
@@ -374,7 +374,7 @@ for(const p of exploration.slice(0,explorationCapacity)){
 // removes it when Node Pool state is rebuilt.
 discoveryQueue.updatedAt=new Date().toISOString();
 discoveryQueue.items=[...queueById.values()];
-fs.writeFileSync(discoveryQueueFile,JSON.stringify(discoveryQueue,null,2)+'\\n');
+fs.writeFileSync(discoveryQueueFile,JSON.stringify(discoveryQueue,null,2)+'\n');
 console.log('candidate allocation: maintenance',maintenanceSelected.length,
   'exploration',selected.length-maintenanceSelected.length,
   'maintenanceDue',maintenance.length,'explorationAvailable',exploration.length,
