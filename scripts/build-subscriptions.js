@@ -144,6 +144,7 @@ console.log('source proxy validation:',proxies.length,'accepted;',invalidProxyCo
 const currentSourceMembership=new Map([...sourcesById].map(([id,list])=>[id,[...new Set(list||[])]]));
 const poolFile='data/node-pool.json';
 let poolState={version:1,nodes:[],updatedAt:null,updatedRunId:null};
+let normalizedPoolEntries=null;
 try{
  const pool=JSON.parse(fs.readFileSync(poolFile,'utf8'));
  poolState=pool;
@@ -155,6 +156,7 @@ try{
  const rejectedPoolIds=new Set();
  let normalizedPoolChanged=false;
  const normalizedPoolNodes=[];
+ normalizedPoolEntries=normalizedPoolNodes;
  for(const entry of pool.nodes||[]){
    const id=entry.fingerprint||entry.proxy?.['endpoint-id'];
    const p=entry.proxy?{...entry.proxy}:{...entry};
@@ -222,6 +224,27 @@ proxies.splice(0,proxies.length,...inventoryNames.proxies);
 if(inventoryNames.collisions.length){
  console.warn('inventory proxy-name collisions normalized:',inventoryNames.collisions.length,
    JSON.stringify(inventoryNames.collisions.slice(0,20)));
+}
+// Keep persisted pool labels aligned with the normalized inventory names so
+// later Stable/Best selection views do not reintroduce ambiguous labels.
+if(normalizedPoolEntries){
+ const poolNamesById=new Map(proxies.filter(p=>p._poolOnly).map(p=>[p['endpoint-id']||p._id,p.name]));
+ let poolNamesChanged=false;
+ for(const entry of normalizedPoolEntries){
+  const id=entry.fingerprint||entry.proxy?.['endpoint-id'];
+  const normalizedName=poolNamesById.get(id);
+  const storedProxy=entry.proxy||entry;
+  if(normalizedName&&storedProxy.name!==normalizedName){
+   if(entry.proxy)entry.proxy={...entry.proxy,name:normalizedName};
+   else entry.name=normalizedName;
+   poolNamesChanged=true;
+  }
+ }
+ if(poolNamesChanged){
+  poolState.nodes=normalizedPoolEntries;
+  fs.writeFileSync(poolFile,JSON.stringify(poolState,null,2)+'\\n');
+  console.log('persistent node pool display names normalized:',poolNamesById.size);
+ }
 }
 fs.writeFileSync('data/current-node-sources.json',JSON.stringify(Object.fromEntries(currentSourceMembership),null,2));
 
