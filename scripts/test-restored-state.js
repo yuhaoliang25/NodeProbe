@@ -1,7 +1,7 @@
 'use strict';
 
 const assert = require('node:assert/strict');
-const { validateRequiredState, validateOptionalCache } = require('./lib/restored-state');
+const { parseRestoredJson, validateRequiredState, validateOptionalCache } = require('./lib/restored-state');
 
 const valid = {
   'sources.json': { sources: [] },
@@ -36,6 +36,24 @@ assert.equal(validateOptionalCache('ip-geolocation.json', {}), true);
 assert.throws(
   () => validateOptionalCache('ip-geolocation.json', []),
   /must be a JSON object/
+);
+
+const queueJson = JSON.stringify({ version: 1, items: [{ endpointId: 'node-1' }] });
+const validQueue = parseRestoredJson('node-discovery-queue.json', queueJson);
+assert.equal(validQueue.repaired, false);
+assert.deepEqual(validQueue.value.items, [{ endpointId: 'node-1' }]);
+
+const legacyQueue = parseRestoredJson('node-discovery-queue.json', queueJson + String.raw`\\n`);
+assert.equal(legacyQueue.repaired, true);
+assert.deepEqual(legacyQueue.value.items, [{ endpointId: 'node-1' }]);
+assert.equal(JSON.parse(legacyQueue.serialized).items[0].endpointId, 'node-1');
+assert.throws(
+  () => parseRestoredJson('node-pool.json', JSON.stringify({ nodes: [] }) + String.raw`\\n`),
+  /Unexpected non-whitespace character/
+);
+assert.throws(
+  () => parseRestoredJson('node-discovery-queue.json', queueJson + 'corrupt'),
+  /Unexpected non-whitespace character/
 );
 
 console.log('Restored state validation tests passed.');
