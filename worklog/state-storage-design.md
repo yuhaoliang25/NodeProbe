@@ -737,3 +737,19 @@ Do not apply this retention rule to:
 - `release.json`.
 
 Those are current state/product artifacts rather than disposable audit history.
+
+
+---
+
+## 18. Current B2 restore policy (operational clarification)
+
+The restore behavior described in Section 7 is the future target for an explicitly bootstrapped private State Repository. It must **not** be interpreted as permission for the current production B2 workflow to silently replace missing authoritative state with empty defaults.
+
+The current Global workflow already has established B2 memory. Therefore:
+- Required persistent state downloads fail fast.
+- Restored JSON is parsed and checked against its expected top-level shape before any discovery or asset-maintenance script runs.
+- A missing/corrupt required file stops the run; it is not initialized implicitly.
+- The IP geolocation map is a rebuildable cache and may be skipped or regenerated.
+- The country-pool report is derived from the current run and is generated anew; it does not need to be restored.
+
+A deliberate future bootstrap or schema migration must be an explicit, documented operation. It must never be inferred from an ordinary download failure.
