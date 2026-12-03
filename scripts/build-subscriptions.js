@@ -5,6 +5,7 @@ const fs=require('fs'),yaml=require('js-yaml'),crypto=require('crypto');
 const {timeDecayWeight,timeDecayedEvidence}=require('./time-decay');
 const {normalizeProxyFlow}=require('./lib/proxy-flow');
 const {isValidWireGuardPrivateKey}=require('./lib/wireguard-key');
+const {ensureUniqueProxyNames}=require('./lib/proxy-names');
 const raw=JSON.parse(fs.readFileSync('data/raw-sources.json','utf8'));
 const proxies=[],seen=new Set(),usedNames=new Set(),sourcesById=new Map();
 let invalidProxyCount=0,invalidSS2022KeyCount=0,invalidSSCipherCount=0,invalidFlowCount=0,ignoredNonVlessFlowCount=0,invalidWireGuardKeyCount=0;
@@ -215,6 +216,13 @@ try{
    'non-dead entries; source feed candidates before lifecycle classification:',sourceProxies.length,
    'already-known dead:',sourceKnownDead);
 }catch(e){console.log('persistent node pool unavailable:',e.message)}
+// Enforce the display-name invariant after pool and source inventories converge.
+const inventoryNames=ensureUniqueProxyNames(proxies);
+proxies.splice(0,proxies.length,...inventoryNames.proxies);
+if(inventoryNames.collisions.length){
+ console.warn('inventory proxy-name collisions normalized:',inventoryNames.collisions.length,
+   JSON.stringify(inventoryNames.collisions.slice(0,20)));
+}
 fs.writeFileSync('data/current-node-sources.json',JSON.stringify(Object.fromEntries(currentSourceMembership),null,2));
 
 // Discovery backlog is persistent runtime memory. Current source snapshots add
@@ -362,6 +370,15 @@ for(const id of currentRunObserved){
  const p=inventoryById.get(id);
  if(!p)continue;
  selected.push(p); selectedIds.add(id);
+}
+// Dead rechecks are reconstructed directly from persistent state and bypass
+// the inventory merge above. Normalize names once more at the final workload
+// boundary, after every candidate path has converged.
+const candidateNames=ensureUniqueProxyNames(selected);
+selected.splice(0,selected.length,...candidateNames.proxies);
+if(candidateNames.collisions.length){
+ console.warn('final candidate proxy-name collisions normalized:',candidateNames.collisions.length,
+   JSON.stringify(candidateNames.collisions.slice(0,50)));
 }
 const clean=selected.map(({_source,_sources,_id,...p})=>{delete p['endpoint-id'];return p;});
 const fullClean=proxies.map(({_source,_sources,_id,...p})=>{delete p['endpoint-id'];return p;});
