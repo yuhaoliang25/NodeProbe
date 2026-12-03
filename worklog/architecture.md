@@ -1406,3 +1406,8 @@ Required restored state currently includes:
 The IP geolocation map is a rebuildable cache and may be absent; a malformed local copy is discarded for regeneration. The country-pool report is derived during subscription generation and is not restored; it remains an output that can be uploaded after a successful build.
 
 If the state schema changes, update the restore validator and its regression tests in the same change as the schema migration.
+
+
+## Candidate workload observability
+
+Candidate allocation has two distinct outputs: the allocation decision (maintenance vs exploration) and the final workload after supplemental DEAD rechecks and current-run retention. Logs must report actual selected counts from those arrays/counters. Do not reconstruct selected counts from total due inventory or configured capacity; planned capacity and actual selection are not interchangeable.
