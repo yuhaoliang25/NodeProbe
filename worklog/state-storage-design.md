@@ -753,3 +753,16 @@ The current Global workflow already has established B2 memory. Therefore:
 - The country-pool report is derived from the current run and is generated anew; it does not need to be restored.
 
 A deliberate future bootstrap or schema migration must be an explicit, documented operation. It must never be inferred from an ordinary download failure.
+
+
+## 19. Serialization is part of the persistence contract
+
+A state file is not safely persisted merely because the writer completed without throwing. Every writer must emit a valid document that the corresponding reader can parse on the next run. In particular, distinguish a real newline character from the two literal characters backslash+n. Add round-trip tests for persistent JSON serialization and do not swallow parse errors for authoritative state.
+
+For the discovery backlog, the historical writer emitted a literal backslash+n suffix. The current restore validator contains a one-time, narrowly scoped migration for that exact legacy suffix: it strips only that suffix, then requires the remaining JSON and schema to validate before rewriting the local file. The workflow uploads the repaired document to B2 immediately. No generic truncation or salvage of arbitrary malformed state is permitted.
+
+A malformed authoritative queue or Node Pool must stop candidate construction. It must never be silently replaced with an empty backlog or an incomplete inventory.
+
+## 20. Destructive retention only after successful production completion
+
+B2 version pruning is a destructive retention operation, not generic cleanup. It must run only after the complete production job succeeds. A failed run may have stopped before producing replacement outputs; pruning during that failure can destroy rollback versions without a valid replacement. Use `if: success()`, not `if: !cancelled()` or `if: always()`, for production version pruning.
