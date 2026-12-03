@@ -1365,3 +1365,23 @@ This is an implementation change, not yet evidence of a successful production cy
 5. Observation failure does not corrupt or partially replace the last valid client release.
 6. Publication failure does not discard a successfully applied observation batch.
 7. Re-running publication against the same state snapshot and policy yields the same membership decision, except for explicitly documented time-dependent decay / expiry semantics.
+
+
+## 2026-12-03 Candidate assembly invariant — unique proxy display names
+
+Candidate workload assembly has multiple independent paths: due maintenance from the persistent Node Pool, pending source discovery, bounded DEAD rechecks reconstructed from persistent asset records, and current-run retention. These paths converge only after their individual scheduling decisions.
+
+Proxy identity and display name are different concepts:
+- Endpoint identity determines whether two records represent the same network asset.
+- Display name is a human-facing identifier consumed by Mihomo and must be unique within a single `proxies` array.
+
+Uniqueness checks performed during source ingestion or pool merging are insufficient because later workload paths can append records that bypass those checks. Therefore:
+1. Normalize inventory names after source and pool inventories converge.
+2. Normalize candidate names again after maintenance, exploration, DEAD rechecks and current-run retention have all converged.
+3. Keep a final defensive normalization/preflight at isolated Mihomo probe-config generation.
+4. Make name allocation deterministic using endpoint identity, with a collision-safe suffix loop.
+5. Log collision counts and a bounded sample of the rename decisions; never silently discard a candidate merely because its display name collides.
+
+The Mihomo validator must also distinguish proxy-index errors from configuration-level errors such as duplicate names. It may remove a proxy only when Mihomo identifies the offending proxy unambiguously. A non-index error must preserve the complete diagnostic output and fail with an explicit configuration-error message, not a generic missing-index explanation.
+
+Regression coverage belongs in the fast preflight suite, including collisions between independently sourced candidates and collisions where a generated suffix itself matches a later original name.
