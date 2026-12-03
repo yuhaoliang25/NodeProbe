@@ -35,7 +35,7 @@ The current architecture and detailed data-flow decisions live in [worklog/archi
 2. **Endpoint identity is not display name.** Endpoint fingerprints identify assets; proxy names are human-facing labels and must be unique within every generated Mihomo `proxies` collection.
 3. **All candidate paths must converge before final invariants are enforced.** Maintenance, discovery, DEAD rechecks and retained current-run candidates must receive the same final validation.
 4. **Observation is not publication.** Current-run measurements must not leak into a client release whose declared snapshot predates those measurements.
-5. **Persistent state must be recoverable and replay-safe.** Observation batches, asset updates and releases must avoid duplicate application and partial replacement of the last valid release.
+5. **Persistent state must be recoverable and replay-safe.** Required B2 state restore and schema validation fail closed; only explicitly rebuildable caches may degrade. Observation batches, asset updates and releases must avoid duplicate application and partial replacement of the last valid release.
 6. **Selection layers do not own asset identity.** Stable, Best, ChatGPT, Sticky and experimental Pair membership are derived views with their own criteria; they must not silently redefine the underlying asset lifecycle.
 7. **Diagnostics are part of the system.** Important stages must expose counts, categories, failure boundaries and useful artifacts. A generic final error must not hide the first actionable error.
 8. **Fail safely.** A malformed candidate should be isolated when it can be identified unambiguously. Do not silently delete arbitrary candidates or publish a partial/invalid client configuration.
