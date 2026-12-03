@@ -125,3 +125,14 @@ The summary now records actual counts at each selection boundary:
 - total selected.
 
 This is an observability correction: diagnostic summaries must describe what the program actually did, not what the configured capacity could have allowed.
+
+
+## 2026-12-03 — Cross-run comparison and upstream feedback
+
+A second inspection of Run #366 confirmed that it was not merely the same broad error class: it reported the same exact duplicate display name (`🇩🇪 德国 | DEU #7`) and the same workload composition as Run #367 (1,500 candidates plus 50 selected DEAD rechecks; 4,583 DEAD rechecks due). The old diagnostic artifacts do not preserve the two colliding candidate records, so the exact pair and its source remain unproven. The final-boundary normalization is intentionally source-agnostic and protects against collisions from any candidate path.
+
+Reusable lessons were fed back to the upstream AI Collaboration Framework:
+- enforce global invariants after independent data paths converge;
+- separate authoritative persistent state from rebuildable caches and fail closed on required-state restore errors;
+- verify the real coverage semantics of CI commands and include nested modules / workflow YAML;
+- log actual selected/completed counts rather than infer them from capacity or due totals.
