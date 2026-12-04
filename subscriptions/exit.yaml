@@ -514,16 +514,6 @@ proxies:
     username: 'null'
     udp: true
     _poolOnly: true
-  - name: '🇳🇱NL_228|1004KB/s|R002-260618 [8befcd8cfe66]'
-    port: 443
-    server: '185.246.153.42'
-    skip-cert-verify: true
-    sni: '482c8436a1f7c908b48a1757abb5dd79-3791fb4df2db250b.apache-iv.com'
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
   - name: '🇺🇸US_155|146KB/s|R002-260618 [535e13772931]'
     password: 'null'
     port: 443
@@ -554,13 +544,6 @@ proxies:
     type: 'http'
     username: 'null'
     udp: true
-    _poolOnly: true
-  - name: 'IT - zhuhai.uk'
-    type: 'ss'
-    server: '202.50.253.18'
-    port: 19999
-    cipher: 'aes-256-gcm'
-    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
     _poolOnly: true
   - name: '🇮🇹IT-05 · 309K/s'
     server: '202.50.253.27'
@@ -784,14 +767,6 @@ proxies:
     tls: true
     skip-cert-verify: true
     _poolOnly: true
-  - name: '[ermaozi-subscribe] IE_speednode_0010'
-    port: 443
-    server: '18.200.158.139'
-    skip-cert-verify: true
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
   - name: '[ermaozi-subscribe] IE_speednode_0013'
     port: 443
     server: '34.249.214.108'
@@ -953,15 +928,6 @@ proxies:
     tls: true
     skip-cert-verify: true
     _poolOnly: true
-  - name: '🇺🇸US_493|646KB/s|R002-260618 01'
-    port: 8090
-    server: '50.184.176.222'
-    skip-cert-verify: true
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
   - name: '🇺🇸US_494|762KB/s|R002-260618 01'
     password: 'e1dee7c0-cff7-11eb-a8bf-f23c91cfbbc9'
     port: 443
@@ -983,15 +949,6 @@ proxies:
   - name: '🇺🇸US_294|239KB/s|R002-260618 [bbd4ccc22867]'
     port: 443
     server: '38.28.185.205'
-    skip-cert-verify: true
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
-  - name: '🇺🇸US_211|174KB/s|R002-260618 [9862f21df803]'
-    port: 443
-    server: '38.28.185.163'
     skip-cert-verify: true
     sub_tag: 'R002-260618'
     tls: true
@@ -1055,15 +1012,6 @@ proxies:
     cipher: 'aes-256-gcm'
     password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
     _poolOnly: true
-  - name: '🇺🇸US_336|223KB/s|R002-260618 [0d53f0c1aef8]'
-    port: 443
-    server: '38.28.185.143'
-    skip-cert-verify: true
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
   - type: 'ss'
     name: '🇺🇸 US美国(mibei77.com 米贝节点分享)-fb67db6792170059'
     server: '202.50.253.54'
@@ -1077,17 +1025,6 @@ proxies:
     port: 443
     tls: true
     skip-cert-verify: true
-    _poolOnly: true
-  - name: '🇮🇪IE_6|3.5MB/s|K001-260618 [ebe2b193bdbc]'
-    password: 'None'
-    port: 443
-    server: '18.200.158.139'
-    skip-cert-verify: true
-    sub_tag: 'K001-260618'
-    tls: true
-    type: 'http'
-    username: ''
-    udp: true
     _poolOnly: true
   - name: '🇺🇸US_213|200KB/s|R002-260618 [886f746fa672]'
     port: 443
@@ -1221,15 +1158,6 @@ proxies:
     port: 443
     tls: true
     skip-cert-verify: true
-    _poolOnly: true
-  - name: '🇺🇸US_417|185KB/s|R002-260618 01'
-    port: 443
-    server: '38.28.185.222'
-    skip-cert-verify: true
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
     _poolOnly: true
   - name: '🇳🇱NL_175|5.6MB/s|R002-260618 [ecbc8201cfbb]'
     password: 'null'
@@ -1422,16 +1350,6 @@ proxies:
     tls: true
     skip-cert-verify: true
     _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_67|224KB/s|P002-260618'
-    password: 'None'
-    port: 343
-    server: '133.18.200.207'
-    skip-cert-verify: true
-    sub_tag: 'P002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
   - name: '[zhuhaiuk-free-nodes] PL - zhuhai.uk'
     type: 'http'
     server: '151.115.54.133'
@@ -1527,15 +1445,6 @@ proxies:
     sni: '43.160.239.37'
     skip-cert-verify: true
     _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] JP - zhuhai.uk 04'
-    type: 'http'
-    server: 'jpgmo102-cdn-route.couldflare-cdn.com'
-    port: 443
-    username: 'mrwdfNTD8M79LCukCieldrqZWqs='
-    password: 'exaxgqkKkd0TAMrCxeonWg=='
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
   - name: '[ermaozi-subscribe] 🇮🇪IE_2|2.4MB/s'
     password: 'None'
     port: 443
@@ -1543,16 +1452,6 @@ proxies:
     skip-cert-verify: true
     tls: true
     type: 'http'
-    _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_116|222KB/s|P002-260618'
-    password: 'None'
-    port: 443
-    server: '87.106.223.158'
-    skip-cert-verify: true
-    sub_tag: 'P002-260618'
-    tls: true
-    type: 'http'
-    udp: true
     _poolOnly: true
   - name: '[cbusifabcap-clashmeta] 🇧🇷BR_5|569KB/s|K001-260618'
     password: 'null'
@@ -1609,13 +1508,6 @@ proxies:
     port: 443
     username: 'null'
     password: 'null'
-    tls: true
-    skip-cert-verify: true
-    _poolOnly: true
-  - name: '[zhuhaiuk-free-nodes] SG - zhuhai.uk 03'
-    type: 'http'
-    server: '213.35.107.110'
-    port: 443
     tls: true
     skip-cert-verify: true
     _poolOnly: true
@@ -1826,27 +1718,6 @@ proxies:
     username: ''
     udp: true
     _poolOnly: true
-  - name: 'NZ · SS · ts-sf-clash · 80A5B442'
-    type: 'ss'
-    server: '202.50.253.18'
-    port: 19999
-    cipher: 'aes-256-gcm'
-    alterId: 0
-    tls: true
-    skip-cert-verify: true
-    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-    _poolOnly: true
-  - name: '🇮🇪IE_1|319KB/s|R002-260618 [42e1acae4056]'
-    password: 'null'
-    port: 443
-    server: '34.249.214.108'
-    skip-cert-verify: true
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    username: 'null'
-    udp: true
-    _poolOnly: true
   - name: '❓Other_99|210KB/s [fe68ba92b4d7]'
     password: 'null'
     port: 443
@@ -1856,21 +1727,6 @@ proxies:
     type: 'http'
     username: 'null'
     udp: true
-    _poolOnly: true
-  - type: 'vless'
-    name: 'US美国(mibei77.com 米贝节点分享) (36)'
-    server: '196.196.148.85'
-    port: 443
-    uuid: 'cda0862a-0f87-4be9-8ed8-1d0c9e382839'
-    udp: true
-    tls: true
-    servername: '5d0319t.nl7.h1clayd.click'
-    sni: '5d0319t.nl7.h1clayd.click'
-    skip-cert-verify: false
-    client-fingerprint: 'firefox'
-    reality-opts:
-      public-key: 'l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs'
-      short-id: '361d0dd59c70516f'
     _poolOnly: true
   - name: '🇺🇸US_40|732KB/s|K001-260618 [569c66c77b5f]'
     password: 'None'
@@ -2093,14 +1949,4 @@ proxies:
     xudp: true
     packet-encoding: 'xudp'
     servername: 'frames.larchstatic.com'
-    _poolOnly: true
-  - name: 'FR · HTTP · shaoyouvip · F699D302'
-    type: 'http'
-    server: '83.206.1.225'
-    port: 8090
-    skip-cert-verify: true
-    tls: true
-    udp: true
-    username: 'null'
-    password: 'null'
     _poolOnly: true
