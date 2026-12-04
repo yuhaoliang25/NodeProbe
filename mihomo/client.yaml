@@ -62,6 +62,17 @@ proxies:
     type: 'http'
     username: 'null'
     _poolOnly: true
+  - name: '[ermaozi-subscribe] 🇩🇪DE_2|1.3MB/s|P002-260618'
+    password: 'None'
+    port: 443
+    server: '172.64.68.89'
+    skip-cert-verify: true
+    sub_tag: 'P002-260618'
+    tls: true
+    type: 'http'
+    udp: true
+    x-toolall-mihomo: true
+    _poolOnly: true
 proxy-groups:
   - name: 'PROXY'
     type: 'select'
@@ -73,9 +84,9 @@ proxy-groups:
   - name: 'CHATGPT'
     type: 'select'
     proxies:
-      - '[cbusifabcap-clashmeta] ❓Other_23|318KB/s|R002-260618'
-      - '[ermaozi-subscribe] 🇩🇪DE_5|1.0MB/s'
       - '[ermaozi-subscribe] 🇩🇪DE_2|2.9MB/s'
+      - '[ermaozi-subscribe] 🇩🇪DE_5|1.0MB/s'
+      - '[ermaozi-subscribe] 🇩🇪DE_2|1.3MB/s|P002-260618'
   - name: 'STICKY'
     type: 'select'
     proxies:
