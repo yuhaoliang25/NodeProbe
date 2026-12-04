@@ -1,70 +1,252 @@
 proxies:
-  - type: 'vmess'
-    name: 'US 🇺🇸 | @Raydikalx | 18E825'
-    server: 'avgobeat.org'
+  - ip: '172.16.0.2/32'
+    ipv6: '2606:4700:110:8e4e:939b:b987:39aa:c46c/128'
+    mtu: 1280
+    name: '🇨🇳CN_1|1.9MB/s'
+    password: 'OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo='
+    port: 8742
+    private-key: 'OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo='
+    public-key: 'bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo='
+    reserved:
+      - 0
+      - 0
+      - 0
+    server: '8.6.112.207'
+    skip-cert-verify: false
+    tls: false
+    type: 'wireguard'
+    endpoint-id: 'bf02e6dafe3db032'
+  - ip: '172.16.0.2/32'
+    keepalive: '5'
+    mtu: 1280
+    name: '❓Other_2|1.2MB/s'
+    persistent-keepalive: '5'
+    port: 4500
+    private-key: 'QB+xyMCK7DvH59ditStC1knU3bhSVJfbzpgvbSj/plI='
+    public-key: 'bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo='
+    reserved:
+      - 111
+      - 85
+      - 82
+    server: '162.159.192.5'
+    type: 'wireguard'
+    udp: true
+    wnoise: 'quic'
+    wnoisecount: '5'
+    wnoisedelay: '5'
+    wpayloadsize: '40-90'
+    endpoint-id: '64585be15293304f'
+  - ip: '172.16.0.2/32'
+    keepalive: '5'
+    mtu: 1280
+    name: '🇨🇳CN_2|2.1MB/s'
+    persistent-keepalive: '5'
+    port: 500
+    private-key: 'KAVFtrqtH6RDA0JBlZ4rISv5rDMaywO1btSJIxi+vn8='
+    public-key: 'bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo='
+    reserved:
+      - 61
+      - 7
+      - 252
+    server: '162.159.192.7'
+    type: 'wireguard'
+    udp: true
+    wnoise: 'quic'
+    wnoisecount: '5'
+    wnoisedelay: '5'
+    wpayloadsize: '40-90'
+    endpoint-id: 'a94cc01cc92b9e6f'
+  - ip: '172.16.0.2/32'
+    keepalive: '5'
+    mtu: 1280
+    name: '❓Other_1|2.8MB/s'
+    persistent-keepalive: '5'
+    port: 4500
+    private-key: '2DpN1E4RZmiBm7x2vlr6vFcIkjixfcTYZtGMlKYPZEM='
+    public-key: 'bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo='
+    reserved:
+      - 125
+      - 168
+      - 120
+    server: '162.159.192.7'
+    type: 'wireguard'
+    udp: true
+    wnoise: 'quic'
+    wnoisecount: '5'
+    wnoisedelay: '5'
+    wpayloadsize: '40-90'
+    endpoint-id: 'f6dd12c6dc8872fc'
+  - name: '🐉99@oneclickvpnkeys'
+    password: '8JyKbwVKjhMSF8b1WjuIpImoXKUCfn6'
     port: 443
-    uuid: 'ee716238-0808-4db5-a6be-145dab475114'
-    alterId: 0
+    server: '23.94.78.254'
+    skip-cert-verify: true
+    sni: 'dl2.yuanshicheng.com'
+    tls: false
+    type: 'hysteria2'
+    endpoint-id: '3b0b3dcb8f811714'
+  - type: 'vmess'
+    name: '🇺🇸_US_美国_IPV4-source-b5bf75bf88916412'
+    server: '172.245.106.236'
+    port: 52080
+    uuid: '069b590d-895b-4707-bf71-7c204c3f6e77'
     cipher: 'auto'
-    tls: true
-    sni: 'avgobeat.org'
-    network: 'ws'
-    ws-opts:
-      path: '/linkvws'
+    alterId: 0
+    tls: false
+    servername: 'down-cdn.dingtalk.com'
+    sni: 'down-cdn.dingtalk.com'
+    network: 'http'
+    http-opts:
+      path:
+        - '/x'
       headers:
-        Host: 'avgobeat.org'
-    endpoint-id: '2383256060b634bc'
-  - type: 'vmess'
-    name: 'US 🇺🇸 | @Raydikalx | 271751'
-    server: 'avgobeat.org'
+        Host:
+          - 'down-cdn.dingtalk.com'
+    endpoint-id: 'b5bf75bf88916412'
+  - name: '🇲🇽MX_5|2.1MB/s'
+    password: 'lcFa8dTH'
+    port: 62000
+    server: '94.194.165.32'
+    skip-cert-verify: true
+    type: 'socks5'
+    username: 'QyVdo5ks'
+    endpoint-id: 'e0a9e67c22979b96'
+  - type: 'vless'
+    name: '🆔madshopx 🔒 VL-WS-N/A ❔ XX 9ms'
+    server: '188.114.98.0'
     port: 443
-    uuid: 'ee716238-0808-4db5-a6be-145dab475114'
-    alterId: 0
-    cipher: 'auto'
     tls: true
-    sni: 'avgobeat.org'
+    uuid: '5f4e9bd0-4c9a-416b-92c3-ca43174728de'
     network: 'ws'
+    sni: 'farsnewsir.pages.dev'
     ws-opts:
-      path: '/linkvws'
-    endpoint-id: '8e61c7736dbe0582'
-  - type: 'vmess'
-    name: '@vpnclashfa - 320'
-    server: 'avgobeat.org'
-    port: 443
-    uuid: 'ee716238-0808-4db5-a6be-145dab475114'
-    alterId: 0
-    cipher: 'auto'
-    tls: true
-    network: 'ws'
-    ws-opts:
-      path: '/linkvws'
+      path: '/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET'
       headers:
-        Host: 'avgobeat.org'
-    endpoint-id: '45a165ed38d9544b'
-  - type: 'vmess'
-    name: 'US 🇺🇸 | @Raydikalx | 77FF60'
-    server: 'avgobeat.org'
-    port: 443
-    uuid: 'ee716238-0808-4db5-a6be-145dab475114'
-    alterId: 0
-    cipher: 'auto'
+        Host: 'farsnewsir.pages.dev'
+    endpoint-id: 'db43ec117d51534c'
+  - type: 'vless'
+    name: '🆔configx2ray 🔒 VL-WS-N/A ❔ XX down'
+    server: 'hw7.jirjirakirani.com'
+    port: 993
     tls: true
+    uuid: '52406fc7-b008-4985-8de1-4bc43b2b873a'
     network: 'ws'
+    sni: 'hw7.jirjirakirani.com.'
     ws-opts:
-      path: '/linkvws'
-    endpoint-id: '669142f9e1d23816'
+      path: '/'
+      headers:
+        Host: 'hw7.jirjirakirani.com.'
+    endpoint-id: 'e8f428e46470a421'
+  - cipher: '2022-blake3-chacha20-poly1305'
+    name: 'shadowsocks-2079187318'
+    password: '8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y='
+    port: 443
+    server: '47.254.149.216'
+    type: 'ss'
+    udp: true
+    endpoint-id: 'a3923ee54de038bb'
+  - name: '🇫🇷 FR-法国'
+    type: 'vless'
+    server: 'iranran.alwaysdata.net'
+    port: 443
+    uuid: '956b3ca7-f175-48d6-9d8e-435ef8fb59d0'
+    network: 'ws'
+    tls: true
+    udp: false
+    servername: 'iranran.alwaysdata.net'
+    client-fingerprint: 'chrome'
+    ws-opts:
+      path: '/assets/js/app.c9cedb7821dc52100c9e444810284501.js'
+      headers:
+        Host: 'iranran.alwaysdata.net'
+    endpoint-id: '3b1127d421768dc9'
+  - name: '🇺🇸 US-美国'
+    type: 'vless'
+    server: 'devbox.icyrene.xyz'
+    port: 443
+    uuid: 'c8d1a0ae-e65d-45b1-a109-510191298f44'
+    network: 'ws'
+    tls: true
+    udp: false
+    servername: 'devbox.icyrene.xyz'
+    client-fingerprint: 'chrome'
+    ws-opts:
+      path: '/assets/vendor.chunk.ecfb4d61da54cdd1'
+      headers:
+        Host: 'devbox.icyrene.xyz'
+    endpoint-id: 'eb8c8dc4783d2ade'
   - type: 'vmess'
-    name: 'US 🇺🇸 | @Raydikalx | 3C14F6'
+    name: '🇸🇬 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL]-0dddef5a192ee09d'
     server: 'news.zoom.us'
     port: 8443
     uuid: 'bd67fcd2-ec34-40a6-aac6-67731f2d7011'
     alterId: 0
     cipher: 'auto'
     tls: true
-    sni: 'matrix.phonicsindia.mobi'
     network: 'ws'
     ws-opts:
       path: '/'
       headers:
         Host: 'matrix.phonicsindia.mobi'
-    endpoint-id: '1bc4639cd4a22c25'
+    endpoint-id: '0dddef5a192ee09d'
+  - name: '🇳🇱 荷兰 | NLD 10-source-d7a363c077de2ff3'
+    server: '13.141.36.136'
+    port: 443
+    type: 'vless'
+    uuid: 'cda0862a-0f87-4be9-8ed8-1d0c9e382839'
+    tls: true
+    reality-opts:
+      public-key: 'dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw'
+      short-id: '7b2b1a14a6e0630d'
+    servername: 'fc82dfx.nl8.h1clayd.click'
+    client-fingerprint: 'chrome'
+    network: 'xhttp'
+    xhttp-opts:
+      path: '/0616f2d729aa'
+      host: 'fc82dfx.nl8.h1clayd.click'
+      mode: 'auto'
+    udp: true
+    endpoint-id: 'd7a363c077de2ff3'
+  - type: 'vmess'
+    name: 'US 🇺🇸 | @Raydikalx | AA057C'
+    server: 'sg-vm.5577472.xyz'
+    port: 443
+    uuid: '367d1b1c-65b0-4b6c-a969-6eabc66e5824'
+    alterId: 0
+    cipher: 'auto'
+    tls: true
+    sni: 'sg-vm.5577472.xyz'
+    network: 'ws'
+    ws-opts:
+      path: '/vmess-argo?ed=2560'
+      headers:
+        Host: 'sg-vm.5577472.xyz'
+    endpoint-id: '1136e3fd1ac83b6b'
+  - type: 'vmess'
+    name: 'US 🇺🇸 | @Raydikalx | 61C1BB'
+    server: 'sg-vm.5577472.xyz'
+    port: 443
+    uuid: '367d1b1c-65b0-4b6c-a969-6eabc66e5824'
+    alterId: 0
+    cipher: 'auto'
+    tls: true
+    sni: 'sg-vm.5577472.xyz'
+    network: 'ws'
+    ws-opts:
+      path: '/vmess-argo'
+    endpoint-id: '40a223add90c5280'
+  - type: 'vmess'
+    name: 'US 🇺🇸 | @Raydikalx | 8DFCB3'
+    server: 'sg-vm.5577472.xyz'
+    port: 443
+    uuid: '367d1b1c-65b0-4b6c-a969-6eabc66e5824'
+    alterId: 0
+    cipher: 'auto'
+    tls: true
+    sni: 'sg-vm.5577472.xyz'
+    network: 'ws'
+    ws-opts:
+      path: '/vmess-argo'
+      headers:
+        Host: 'sg-vm.5577472.xyz'
+    endpoint-id: '243d1f93c4a752d8'

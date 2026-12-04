@@ -1,198 +1,906 @@
 proxies:
-  - name: '美国 017'
-    type: 'vmess'
-    network: 'http'
-    server: '107.174.133.115'
-    port: 52080
-    uuid: 'e7fb8bc6-5e0a-4e64-86cc-eb0ddd7ef4dd'
+  - ip: '172.16.0.2/32'
+    ipv6: '2606:4700:110:8e4e:939b:b987:39aa:c46c/128'
+    mtu: 1280
+    name: '🇨🇳CN_1|1.9MB/s'
+    password: 'OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo='
+    port: 8742
+    private-key: 'OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo='
+    public-key: 'bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo='
+    reserved:
+      - 0
+      - 0
+      - 0
+    server: '8.6.112.207'
+    skip-cert-verify: false
+    tls: false
+    type: 'wireguard'
+    _poolOnly: true
+  - ip: '172.16.0.2/32'
+    keepalive: '5'
+    mtu: 1280
+    name: '❓Other_2|1.2MB/s'
+    persistent-keepalive: '5'
+    port: 4500
+    private-key: 'QB+xyMCK7DvH59ditStC1knU3bhSVJfbzpgvbSj/plI='
+    public-key: 'bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo='
+    reserved:
+      - 111
+      - 85
+      - 82
+    server: '162.159.192.5'
+    type: 'wireguard'
+    udp: true
+    wnoise: 'quic'
+    wnoisecount: '5'
+    wnoisedelay: '5'
+    wpayloadsize: '40-90'
+    _poolOnly: true
+  - ip: '172.16.0.2/32'
+    keepalive: '5'
+    mtu: 1280
+    name: '🇨🇳CN_2|2.1MB/s'
+    persistent-keepalive: '5'
+    port: 500
+    private-key: 'KAVFtrqtH6RDA0JBlZ4rISv5rDMaywO1btSJIxi+vn8='
+    public-key: 'bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo='
+    reserved:
+      - 61
+      - 7
+      - 252
+    server: '162.159.192.7'
+    type: 'wireguard'
+    udp: true
+    wnoise: 'quic'
+    wnoisecount: '5'
+    wnoisedelay: '5'
+    wpayloadsize: '40-90'
+    _poolOnly: true
+  - ip: '172.16.0.2/32'
+    keepalive: '5'
+    mtu: 1280
+    name: '❓Other_1|2.8MB/s'
+    persistent-keepalive: '5'
+    port: 4500
+    private-key: '2DpN1E4RZmiBm7x2vlr6vFcIkjixfcTYZtGMlKYPZEM='
+    public-key: 'bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo='
+    reserved:
+      - 125
+      - 168
+      - 120
+    server: '162.159.192.7'
+    type: 'wireguard'
+    udp: true
+    wnoise: 'quic'
+    wnoisecount: '5'
+    wnoisedelay: '5'
+    wpayloadsize: '40-90'
+    _poolOnly: true
+  - name: '🐉99@oneclickvpnkeys'
+    password: '8JyKbwVKjhMSF8b1WjuIpImoXKUCfn6'
+    port: 443
+    server: '23.94.78.254'
     skip-cert-verify: true
+    sni: 'dl2.yuanshicheng.com'
+    tls: false
+    type: 'hysteria2'
+    _poolOnly: true
+  - client-fingerprint: 'chrome'
+    flow: 'xtls-rprx-vision'
+    name: 'vless-1827153358'
+    network: 'tcp'
+    port: 443
+    reality-opts:
+      public-key: 'SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs'
+      short-id: '896f52ba2cfca903'
+    server: '47.251.108.158'
+    servername: 'www.cloudflare.com'
+    tls: true
+    type: 'vless'
+    udp: true
+    uuid: '975fc322-6e38-434b-a53c-d39fed49b9a9'
+    _poolOnly: true
+  - client-fingerprint: 'chrome'
+    flow: 'xtls-rprx-vision'
+    name: 'vless-1827152603'
+    network: 'raw'
+    port: 443
+    reality-opts:
+      public-key: 'zpXR6Y36C8qUCIVk2p_j8C9KGeBk5xisLw66j3WFOls'
+      short-id: '9f1fc5a631ef3126'
+    server: '2.24.124.64'
+    servername: 'www.cloudflare.com'
+    tls: true
+    type: 'vless'
+    udp: true
+    uuid: '719b9354-45e2-4718-8709-d965b64554db'
+    _poolOnly: true
+  - type: 'vmess'
+    name: '🇺🇸_US_美国_IPV4-source-b5bf75bf88916412'
+    server: '172.245.106.236'
+    port: 52080
+    uuid: '069b590d-895b-4707-bf71-7c204c3f6e77'
+    cipher: 'auto'
+    alterId: 0
+    tls: false
+    servername: 'down-cdn.dingtalk.com'
+    sni: 'down-cdn.dingtalk.com'
+    network: 'http'
+    http-opts:
+      path:
+        - '/x'
+      headers:
+        Host:
+          - 'down-cdn.dingtalk.com'
+    _poolOnly: true
+  - cipher: 'aes-256-gcm'
+    name: 'shadowsocks-1853341677'
+    password: 'pKEW8JPByTVTLtM'
+    port: 443
+    server: '15.204.247.244'
+    type: 'ss'
+    udp: true
+    _poolOnly: true
+  - cipher: 'chacha20-ietf-poly1305'
+    name: 'shadowsocks-1827145955'
+    password: 'k1dBOmOB4oqi7Ump37a1bQ'
+    port: 8080
+    server: '82.38.31.216'
+    type: 'ss'
+    udp: true
+    _poolOnly: true
+  - name: 'US - zhuhai.uk 06'
+    type: 'http'
+    server: '184.188.139.2'
+    port: 8090
+    tls: true
+    skip-cert-verify: true
+    _poolOnly: true
+  - name: '法国 008'
+    type: 'vmess'
+    network: 'tcp'
+    server: '46.105.222.157'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    skip-cert-verify: true
+    tls: true
+    alterId: 0
+    cipher: 'auto'
+    _poolOnly: true
+  - name: '法国 006'
+    type: 'vless'
+    network: 'ws'
+    server: 'sc-thenetherlands1.09vpn.com'
+    port: 80
+    uuid: '40cc9b52-25b8-4cd5-8b45-715ae26e6baf'
+    skip-cert-verify: false
     tls: false
     udp: true
-    alterId: 0
-    cipher: 'auto'
-    http-opts:
-      method: 'GET'
-      path:
-        - '/QQqun-737805443'
-    _poolOnly: true
-  - type: 'vmess'
-    name: 'US 🇺🇸 | @Raydikalx | 18E825'
-    server: 'avgobeat.org'
-    port: 443
-    uuid: 'ee716238-0808-4db5-a6be-145dab475114'
-    alterId: 0
-    cipher: 'auto'
-    tls: true
-    sni: 'avgobeat.org'
-    network: 'ws'
+    encryption: 'none'
+    packet-encoding: 'xudp'
     ws-opts:
-      path: '/linkvws'
       headers:
-        Host: 'avgobeat.org'
+        Host: 'sc-thenetherlands1.09vpn.com'
+      path: '/vless/'
     _poolOnly: true
-  - type: 'vmess'
-    name: 'US 🇺🇸 | @Raydikalx | 271751'
-    server: 'avgobeat.org'
-    port: 443
-    uuid: 'ee716238-0808-4db5-a6be-145dab475114'
-    alterId: 0
-    cipher: 'auto'
-    tls: true
-    sni: 'avgobeat.org'
-    network: 'ws'
-    ws-opts:
-      path: '/linkvws'
-    _poolOnly: true
-  - type: 'vmess'
-    name: '@vpnclashfa - 320'
-    server: 'avgobeat.org'
-    port: 443
-    uuid: 'ee716238-0808-4db5-a6be-145dab475114'
-    alterId: 0
-    cipher: 'auto'
-    tls: true
-    network: 'ws'
-    ws-opts:
-      path: '/linkvws'
-      headers:
-        Host: 'avgobeat.org'
-    _poolOnly: true
-  - type: 'vmess'
-    name: 'US 🇺🇸 | @Raydikalx | 77FF60'
-    server: 'avgobeat.org'
-    port: 443
-    uuid: 'ee716238-0808-4db5-a6be-145dab475114'
-    alterId: 0
-    cipher: 'auto'
-    tls: true
-    network: 'ws'
-    ws-opts:
-      path: '/linkvws'
-    _poolOnly: true
-  - name: '巴西 003'
+  - name: '法国 007'
     type: 'vless'
-    network: 'grpc'
-    server: '201.51.12.98'
+    network: 'ws'
+    server: 'SC-TheNetherlands1.09vpn.com'
+    port: 80
+    uuid: '40cc9b52-25b8-4cd5-8b45-715ae26e6baf'
+    skip-cert-verify: false
+    tls: false
+    encryption: 'none'
+    ws-opts:
+      headers:
+        Host: 'SC-TheNetherlands1.09vpn.com'
+      path: '/vless/'
+    _poolOnly: true
+  - client-fingerprint: 'firefox'
+    flow: 'xtls-rprx-vision'
+    name: 'vless-1827154131'
+    network: 'tcp'
     port: 443
-    uuid: '38308ff1-5aa9-494f-a25a-0f2870d56b3e'
-    servername: 'vps3.nemnogogo.com'
+    reality-opts:
+      public-key: 'Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE'
+      short-id: '670ed9f350bd8ee0'
+    server: '82.118.19.153'
+    servername: 'www.cloudflare.com'
     tls: true
+    type: 'vless'
     udp: true
+    uuid: 'adcaa148-7c66-4282-a81a-99ec8afa029d'
+    _poolOnly: true
+  - name: '🇲🇽MX_5|2.1MB/s'
+    password: 'lcFa8dTH'
+    port: 62000
+    server: '94.194.165.32'
+    skip-cert-verify: true
+    type: 'socks5'
+    username: 'QyVdo5ks'
+    _poolOnly: true
+  - name: '🇩🇪 德国 | DEU 11-source-7d168308ef17f8b0'
+    server: '179.254.166.6'
+    port: 443
+    type: 'vless'
+    uuid: 'adbd32cd-5086-413b-bb93-66b01ac33f7c'
+    tls: true
+    servername: 'voucherportal.cleanfoodshop.org'
     client-fingerprint: 'firefox'
+    network: 'grpc'
     grpc-opts:
       grpc-mode: 'gun'
-      grpc-service-name: 'mobile.api.Event'
-    _poolOnly: true
-  - name: '巴西 002'
-    type: 'vless'
-    network: 'grpc'
-    server: '201.24.116.192'
-    port: 443
-    uuid: '38308ff1-5aa9-494f-a25a-0f2870d56b3e'
-    servername: 'vps3.nemnogogo.com'
-    tls: true
+      grpc-service-name: '/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/'
     udp: true
-    client-fingerprint: 'firefox'
-    grpc-opts:
-      grpc-mode: 'gun'
-      grpc-service-name: 'mobile.api.Event'
     _poolOnly: true
-  - name: '巴西 001'
-    type: 'vless'
-    network: 'xhttp'
-    server: '201.34.142.108'
+  - type: 'vless'
+    name: '🆔madshopx 🔒 VL-WS-N/A ❔ XX 9ms'
+    server: '188.114.98.0'
     port: 443
-    uuid: '4777d90d-265b-4927-a0d1-63f36ed1421c'
     tls: true
+    uuid: '5f4e9bd0-4c9a-416b-92c3-ca43174728de'
+    network: 'ws'
+    sni: 'farsnewsir.pages.dev'
+    ws-opts:
+      path: '/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET'
+      headers:
+        Host: 'farsnewsir.pages.dev'
+    _poolOnly: true
+  - type: 'vless'
+    name: '🆔v2ray1_ng 🔒 VL-WS-N/A ❔ XX 164ms'
+    server: 'fr-free.fastestrelay.com'
+    port: 443
+    tls: true
+    uuid: '364D2D52-E61E-4E52-80EC-2BC6BDF15349'
+    network: 'ws'
+    sni: 'fr-free.fastestrelay.com'
+    ws-opts:
+      path: '/700gvl'
+      headers:
+        Host: 'fr-free.fastestrelay.com'
+    _poolOnly: true
+  - type: 'vless'
+    name: '🆔configx2ray 🔒 VL-WS-N/A ❔ XX down'
+    server: 'hw7.jirjirakirani.com'
+    port: 993
+    tls: true
+    uuid: '52406fc7-b008-4985-8de1-4bc43b2b873a'
+    network: 'ws'
+    sni: 'hw7.jirjirakirani.com.'
+    ws-opts:
+      path: '/'
+      headers:
+        Host: 'hw7.jirjirakirani.com.'
+    _poolOnly: true
+  - cipher: 'chacha20-ietf-poly1305'
+    name: 'shadowsocks-1827146535'
+    password: 'k1dBOmOB4oqi7Ump37a1bQ'
+    port: 8080
+    server: '82.38.31.215'
+    type: 'ss'
     udp: true
+    _poolOnly: true
+  - cipher: '2022-blake3-chacha20-poly1305'
+    name: 'shadowsocks-2079187318'
+    password: '8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y='
+    port: 443
+    server: '47.254.149.216'
+    type: 'ss'
+    udp: true
+    _poolOnly: true
+  - name: '🇫🇷 FR-法国'
+    type: 'vless'
+    server: 'iranran.alwaysdata.net'
+    port: 443
+    uuid: '956b3ca7-f175-48d6-9d8e-435ef8fb59d0'
+    network: 'ws'
+    tls: true
+    udp: false
+    servername: 'iranran.alwaysdata.net'
     client-fingerprint: 'chrome'
-    xhttp-opts:
-      mode: 'auto'
-      path: '/assets/nlrelay01/'
+    ws-opts:
+      path: '/assets/js/app.c9cedb7821dc52100c9e444810284501.js'
+      headers:
+        Host: 'iranran.alwaysdata.net'
+    _poolOnly: true
+  - client-fingerprint: 'chrome'
+    flow: 'xtls-rprx-vision'
+    name: 'vless-1827154846'
+    network: 'tcp'
+    port: 443
+    reality-opts:
+      public-key: '33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0'
+      short-id: 'e6'
+    server: '161.97.160.224'
+    servername: 'passport.yandex.ru'
+    tls: true
+    type: 'vless'
+    udp: true
+    uuid: 'b81b4d1b-7f20-48f1-82dc-d24bef898cab'
+    _poolOnly: true
+  - name: '🇺🇸 US-美国'
+    type: 'vless'
+    server: 'devbox.icyrene.xyz'
+    port: 443
+    uuid: 'c8d1a0ae-e65d-45b1-a109-510191298f44'
+    network: 'ws'
+    tls: true
+    udp: false
+    servername: 'devbox.icyrene.xyz'
+    client-fingerprint: 'chrome'
+    ws-opts:
+      path: '/assets/vendor.chunk.ecfb4d61da54cdd1'
+      headers:
+        Host: 'devbox.icyrene.xyz'
+    _poolOnly: true
+  - cipher: 'chacha20-ietf-poly1305'
+    name: 'shadowsocks-1827146467'
+    password: 'k1dBOmOB4oqi7Ump37a1bQ'
+    port: 8080
+    server: '82.38.31.217'
+    type: 'ss'
+    udp: true
+    _poolOnly: true
+  - name: 'JP - zhuhai.uk 02'
+    type: 'socks5'
+    server: '101.36.104.239'
+    port: 10808
     _poolOnly: true
   - type: 'vmess'
-    name: 'US 🇺🇸 | @Raydikalx | 3C14F6'
+    name: '🇸🇬 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL]-0dddef5a192ee09d'
     server: 'news.zoom.us'
     port: 8443
     uuid: 'bd67fcd2-ec34-40a6-aac6-67731f2d7011'
     alterId: 0
     cipher: 'auto'
     tls: true
-    sni: 'matrix.phonicsindia.mobi'
     network: 'ws'
     ws-opts:
       path: '/'
       headers:
         Host: 'matrix.phonicsindia.mobi'
     _poolOnly: true
+  - name: '🇳🇱 荷兰 | NLD 10-source-d7a363c077de2ff3'
+    server: '13.141.36.136'
+    port: 443
+    type: 'vless'
+    uuid: 'cda0862a-0f87-4be9-8ed8-1d0c9e382839'
+    tls: true
+    reality-opts:
+      public-key: 'dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw'
+      short-id: '7b2b1a14a6e0630d'
+    servername: 'fc82dfx.nl8.h1clayd.click'
+    client-fingerprint: 'chrome'
+    network: 'xhttp'
+    xhttp-opts:
+      path: '/0616f2d729aa'
+      host: 'fc82dfx.nl8.h1clayd.click'
+      mode: 'auto'
+    udp: true
+    _poolOnly: true
+  - client-fingerprint: 'firefox'
+    flow: 'xtls-rprx-vision'
+    name: 'vless-1827151310'
+    network: 'tcp'
+    port: 443
+    reality-opts:
+      public-key: 'P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY'
+      short-id: '19253fae84102271'
+    server: '45.90.59.15'
+    servername: 'www.cloudflare.com'
+    tls: true
+    type: 'vless'
+    udp: true
+    uuid: '3950b45e-740d-4dca-ac95-505ec8534592'
+    _poolOnly: true
   - type: 'vmess'
-    name: 'HK 🇭🇰 | @Raydikalx | 155506'
-    server: 'dog-hk.kunlun01dns.com'
-    port: 21022
-    uuid: '9464ca40-dd75-3742-a628-d931a9f413b2'
+    name: 'US 🇺🇸 | @Raydikalx | AA057C'
+    server: 'sg-vm.5577472.xyz'
+    port: 443
+    uuid: '367d1b1c-65b0-4b6c-a969-6eabc66e5824'
+    alterId: 0
+    cipher: 'auto'
+    tls: true
+    sni: 'sg-vm.5577472.xyz'
+    network: 'ws'
+    ws-opts:
+      path: '/vmess-argo?ed=2560'
+      headers:
+        Host: 'sg-vm.5577472.xyz'
+    _poolOnly: true
+  - type: 'vmess'
+    name: 'US 🇺🇸 | @Raydikalx | 61C1BB'
+    server: 'sg-vm.5577472.xyz'
+    port: 443
+    uuid: '367d1b1c-65b0-4b6c-a969-6eabc66e5824'
+    alterId: 0
+    cipher: 'auto'
+    tls: true
+    sni: 'sg-vm.5577472.xyz'
+    network: 'ws'
+    ws-opts:
+      path: '/vmess-argo'
+    _poolOnly: true
+  - type: 'vless'
+    name: '🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 239ms'
+    server: 'ifi1.modemjibi.com'
+    port: 993
+    tls: true
+    uuid: '17ead557-8407-42ae-b9a1-f11a869f99c6'
+    network: 'ws'
+    sni: 'ifi1.modemjibi.com'
+    ws-opts:
+      path: '/'
+    _poolOnly: true
+  - type: 'vmess'
+    name: 'US 🇺🇸 | @Raydikalx | 8DFCB3'
+    server: 'sg-vm.5577472.xyz'
+    port: 443
+    uuid: '367d1b1c-65b0-4b6c-a969-6eabc66e5824'
+    alterId: 0
+    cipher: 'auto'
+    tls: true
+    sni: 'sg-vm.5577472.xyz'
+    network: 'ws'
+    ws-opts:
+      path: '/vmess-argo'
+      headers:
+        Host: 'sg-vm.5577472.xyz'
+    _poolOnly: true
+  - cipher: 'chacha20-ietf-poly1305'
+    name: 'shadowsocks-1827145919'
+    password: 'k1dBOmOB4oqi7Ump37a1bQ'
+    port: 8080
+    server: '82.38.31.176'
+    type: 'ss'
+    udp: true
+    _poolOnly: true
+  - cipher: 'chacha20-ietf-poly1305'
+    name: 'shadowsocks-1827146128'
+    password: 'QCXDxuDlTTMD7jtgHUjIoj'
+    port: 8080
+    server: '193.29.139.212'
+    type: 'ss'
+    udp: true
+    _poolOnly: true
+  - type: 'vless'
+    name: '🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 9ms-37861086b8de5e53'
+    server: '64.178.113.127'
+    port: 443
+    tls: true
+    uuid: '4e4f1f70-5e56-4a76-bb9d-db087f4690c4'
+    network: 'ws'
+    sni: 'jp3.yohototo.top'
+    ws-opts:
+      path: '/tyxyws'
+      headers:
+        Host: 'jp3.yohototo.top'
+    _poolOnly: true
+  - name: '欧洲 002'
+    type: 'vmess'
+    network: 'tcp'
+    server: '154.47.19.225'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    skip-cert-verify: true
+    tls: true
+    alterId: 0
+    cipher: 'auto'
+    _poolOnly: true
+  - alterId: 0
+    cipher: 'auto'
+    name: 'vmess-1827158296'
+    network: 'raw'
+    port: 18000
+    server: '23.162.200.198'
+    type: 'vmess'
+    udp: true
+    uuid: 'f8c8dc3d-0d37-46b0-8b34-a7232882fcfe'
+    _poolOnly: true
+  - name: '🇺🇸 美国 | USA 4-source-3d71f77a3c28370d'
+    server: 'd.666866666.xyz'
+    port: 443
+    type: 'vless'
+    uuid: '33275620-4a54-4c21-b7e2-4297f07ee92d'
+    tls: true
+    servername: 'd.666866666.xyz'
+    client-fingerprint: 'chrome'
+    network: 'xhttp'
+    xhttp-opts:
+      path: '/nD2OP0o6gTVDnxlb'
+      host: 'd.666866666.xyz'
+      mode: 'auto'
+    udp: true
+    _poolOnly: true
+  - name: '🇺🇸 美国 | USA 2'
+    server: '172.67.221.9'
+    port: 443
+    type: 'vless'
+    uuid: '33275620-4a54-4c21-b7e2-4297f07ee92d'
+    tls: true
+    servername: 'ddddddd.666866666.xyz'
+    client-fingerprint: 'firefox'
+    network: 'xhttp'
+    xhttp-opts:
+      path: '/nD2OP0o6gTVDnxlb'
+      host: 'ddddddd.666866666.xyz'
+    udp: true
+    _poolOnly: true
+  - name: '🇩🇪 德国 (Germany) 21 - tammader'
+    type: 'vless'
+    server: '57.129.41.216'
+    port: 80
+    uuid: '7d74eae4-8a06-4306-a923-ad686f30bf26'
+    udp: true
+    tls: false
+    skip-cert-verify: true
+    network: 'ws'
+    ws-opts:
+      path: '/vless/'
+      headers:
+        Host: 'OV-Germany1.09vpn.com'
+    _poolOnly: true
+  - name: '比利时 005'
+    type: 'vless'
+    network: 'ws'
+    server: 'OV-Germany1.09vpn.com'
+    port: 80
+    uuid: '7d74eae4-8a06-4306-a923-ad686f30bf26'
+    skip-cert-verify: false
+    udp: true
+    encryption: 'none'
+    xudp: true
+    packet-encoding: 'xudp'
+    ws-opts:
+      headers:
+        Host: 'OV-Germany1.09vpn.com'
+      path: '/vless/'
+    _poolOnly: true
+  - type: 'vless'
+    name: '🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 11ms'
+    server: '188.114.98.0'
+    port: 443
+    tls: true
+    uuid: '55b3fd10-3658-40a2-8951-ec90932d1d30'
+    network: 'ws'
+    sni: 'sinavm2.soft10.ir'
+    ws-opts:
+      path: '/SiNAVM-SiNAVM-SiNAVM-SiNAVM'
+      headers:
+        Host: 'sinavm2.soft10.ir'
+    _poolOnly: true
+  - name: '🌐 其他地区 (Other) 223 - tammader'
+    type: 'vless'
+    server: '104.21.34.106'
+    port: 443
+    uuid: '4e4f1f70-5e56-4a76-bb9d-db087f4690c4'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'jp3.yohototo.top'
+    network: 'ws'
+    ws-opts:
+      path: '/tyxyws'
+      headers:
+        Host: 'jp3.yohototo.top'
+    _poolOnly: true
+  - alterId: 0
+    cipher: 'auto'
+    name: 'vmess-1837386484'
+    network: 'raw'
+    port: 18000
+    server: '134.195.196.211'
+    type: 'vmess'
+    udp: true
+    uuid: 'f8c8dc3d-0d37-46b0-8b34-a7232882fcfe'
+    _poolOnly: true
+  - name: '🌐 其他地区 (Other) 306 - tammader'
+    type: 'vless'
+    server: '104.16.10.84'
+    port: 443
+    uuid: '4e4f1f70-5e56-4a76-bb9d-db087f4690c4'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'jp3.yohototo.top'
+    network: 'ws'
+    ws-opts:
+      path: '/tyxyws'
+      headers:
+        Host: 'jp3.yohototo.top'
+    _poolOnly: true
+  - client-fingerprint: 'chrome'
+    flow: 'xtls-rprx-vision'
+    name: 'vless-1827188309'
+    network: 'tcp'
+    port: 2053
+    reality-opts:
+      public-key: 'DfFU5OG93GxB1x25Dl2BTkxKsBTFF4Su4PXYPbYvmms'
+      short-id: '3c4041d3'
+    server: '47.80.19.173'
+    servername: 'gateway.icloud.com'
+    tls: true
+    type: 'vless'
+    udp: true
+    uuid: '319d5ffb-57e8-4bbd-ac0c-5d55d0c253de'
+    _poolOnly: true
+  - name: '美国 357'
+    type: 'vless'
+    network: 'ws'
+    server: 'OV-France1.09vpn.com'
+    port: 80
+    uuid: '25f86cb1-2140-4085-abcb-c3a0ea7a4be0'
+    skip-cert-verify: false
+    tls: false
+    udp: true
+    encryption: 'none'
+    packet-encoding: 'xudp'
+    ws-opts:
+      headers:
+        Host: 'OV-France1.09vpn.com'
+      path: '/vless/'
+    _poolOnly: true
+  - name: '美国 356'
+    type: 'vless'
+    network: 'ws'
+    server: '152.228.162.19'
+    port: 80
+    uuid: '5ce84688-f535-46ad-a512-37b17becf6ea'
+    skip-cert-verify: false
+    tls: false
+    encryption: 'none'
+    ws-opts:
+      headers:
+        Host: 'akamaized.net'
+      path: '/vless/'
+    _poolOnly: true
+  - name: '🇯🇵 日本 (Japan) 91 - tammader'
+    type: 'vless'
+    server: '104.21.33.59'
+    port: 443
+    uuid: '4e4f1f70-5e56-4a76-bb9d-db087f4690c4'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'jp3.yohototo.top'
+    network: 'ws'
+    ws-opts:
+      path: '/tyxyws'
+      headers:
+        Host: 'jp3.yohototo.top'
+    _poolOnly: true
+  - type: 'vless'
+    name: '🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 118ms-9e41d8820cb11878'
+    server: '62.106.75.2'
+    port: 443
+    tls: true
+    uuid: '4e4f1f70-5e56-4a76-bb9d-db087f4690c4'
+    network: 'ws'
+    sni: 'jp3.yohototo.top'
+    ws-opts:
+      path: '/tyxyws'
+      headers:
+        Host: 'jp3.yohototo.top'
+    _poolOnly: true
+  - name: '🇬🇧 英国 (United Kingdom) 221 - tammader'
+    type: 'vless'
+    server: '51.38.71.147'
+    port: 443
+    uuid: 'fda89998-7e9a-4494-857a-cd0d00661b58'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'uk1.connectsuite.org'
+    network: 'ws'
+    ws-opts:
+      path: '/cdn-cgi/ws'
+      headers:
+        Host: '51.38.71.147'
+    _poolOnly: true
+  - type: 'vmess'
+    name: '🇺🇸 美国 CloudFlare节点'
+    server: '104.21.91.53'
+    port: 8443
+    uuid: '60441548-b68e-43b2-8191-e3b884be4b3c'
+    alterId: 0
+    cipher: 'auto'
+    tls: true
+    network: 'ws'
+    ws-opts:
+      path: '/lMnsZUN4/'
+      headers:
+        Host: 'v2ray1.dozapp.xyz'
+    _poolOnly: true
+  - name: '美国 373'
+    type: 'vmess'
+    network: 'ws'
+    server: '104.27.0.1'
+    port: 443
+    uuid: '0cf6d970-3f1d-4aae-a989-92a8f76ae3db'
+    skip-cert-verify: true
+    tls: true
+    alterId: 0
+    cipher: 'auto'
+    ws-opts:
+      headers:
+        Host: 'vmess.lbw666.dpdns.org'
+      path: '/ws'
+    _poolOnly: true
+  - type: 'vmess'
+    name: 'HK 🇭🇰 | @Raydikalx | 3E1260'
+    server: 'select-sg.ddnskunlun.com'
+    port: 9039
+    uuid: '4fa65799-694e-316b-b2d3-30c793777cbf'
     alterId: 0
     cipher: 'auto'
     tls: false
-    sni: 'dog-hk.kunlun01dns.com'
     network: 'tcp'
     _poolOnly: true
-  - type: 'vmess'
-    name: 'US 🇺🇸 | @Raydikalx | 96482D'
-    server: 'cf.0sm.com'
+  - name: 'BG - zhuhai.uk'
+    type: 'http'
+    server: '185.94.192.210'
     port: 443
-    uuid: '0cf6d970-3f1d-4aae-a989-92a8f76ae3db'
-    alterId: 0
-    cipher: 'auto'
     tls: true
-    sni: 'vmess.lbw666.dpdns.org'
-    network: 'ws'
-    ws-opts:
-      path: '/ws'
-      headers:
-        Host: 'vmess.lbw666.dpdns.org'
+    skip-cert-verify: true
     _poolOnly: true
-  - type: 'vmess'
-    name: 'US 🇺🇸 | @Raydikalx | 549321'
-    server: 'cf.877771.xyz'
+  - name: '🇯🇵 日本 (Japan) 38 - tammader'
+    type: 'vless'
+    server: '104.16.111.102'
     port: 443
-    uuid: '0cf6d970-3f1d-4aae-a989-92a8f76ae3db'
-    alterId: 0
-    cipher: 'auto'
+    uuid: '4e4f1f70-5e56-4a76-bb9d-db087f4690c4'
+    udp: true
     tls: true
-    sni: 'vmess.lbw666.dpdns.org'
+    skip-cert-verify: true
+    servername: 'jp3.yohototo.top'
     network: 'ws'
     ws-opts:
-      path: '/ws'
+      path: '/tyxyws'
       headers:
-        Host: 'vmess.lbw666.dpdns.org'
+        Host: 'jp3.yohototo.top'
     _poolOnly: true
-  - type: 'vmess'
-    name: 'US 🇺🇸 | @Raydikalx | 5D8148'
-    server: 'cf.090227.xyz'
+  - type: 'vless'
+    name: '🆔conectvpn10 🔒 VL-WS-N/A ❔ XX 17ms'
+    server: '104.21.219.160'
     port: 443
-    uuid: '0cf6d970-3f1d-4aae-a989-92a8f76ae3db'
-    alterId: 0
-    cipher: 'auto'
     tls: true
-    sni: 'vmess.lbw666.dpdns.org'
+    uuid: '4e4f1f70-5e56-4a76-bb9d-db087f4690c4'
     network: 'ws'
+    sni: 'jp3.yohototo.top'
     ws-opts:
-      path: '/ws?ed=2048'
+      path: '/tyxyws'
       headers:
-        Host: 'vmess.lbw666.dpdns.org'
+        Host: 'jp3.yohototo.top'
     _poolOnly: true
-  - type: 'vmess'
-    name: 'US 🇺🇸 | @Raydikalx | CBFA26'
-    server: 'cf.090227.xyz'
+  - name: '🌐 其他地区 (Other) 108 - tammader'
+    type: 'vless'
+    server: '188.114.97.6'
     port: 443
-    uuid: '0cf6d970-3f1d-4aae-a989-92a8f76ae3db'
-    alterId: 0
-    cipher: 'auto'
+    uuid: '4e4f1f70-5e56-4a76-bb9d-db087f4690c4'
+    udp: true
     tls: true
-    sni: 'vmess.lbw666.dpdns.org'
+    skip-cert-verify: true
+    servername: 'jp3.yohototo.top'
     network: 'ws'
     ws-opts:
-      path: '/ws'
+      path: '/tyxyws'
       headers:
-        Host: 'vmess.lbw666.dpdns.org'
+        Host: 'jp3.yohototo.top'
+    _poolOnly: true
+  - alterId: 0
+    cipher: 'auto'
+    name: 'vmess-1827156290'
+    network: 'ws'
+    port: 35043
+    server: '156.245.232.239'
+    type: 'vmess'
+    udp: true
+    uuid: 'b15e481d-17e4-41a8-84c2-23d4f0514d9a'
+    _poolOnly: true
+  - name: '🌐 其他地区 (Other) 351 - tammader'
+    type: 'vless'
+    server: '188.114.98.0'
+    port: 443
+    uuid: '4e4f1f70-5e56-4a76-bb9d-db087f4690c4'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'jp3.yohototo.top'
+    network: 'ws'
+    ws-opts:
+      path: '/tyxyws'
+      headers:
+        Host: 'jp3.yohototo.top'
+    _poolOnly: true
+  - name: '🇺🇸 美国 | USA 7-source-fb92cad50fb8868a'
+    server: 'c.88-02.kdns.fr'
+    port: 443
+    type: 'vless'
+    uuid: '33275620-4a54-4c21-b7e2-4297f07ee92d'
+    tls: true
+    alpn:
+      - 'http/1.1'
+    servername: 'c.88-02.kdns.fr'
+    client-fingerprint: 'android'
+    network: 'xhttp'
+    xhttp-opts:
+      path: '/1GW9HhXbMLBqRcqr4PeJdwP0bZt'
+      host: 'c.88-02.kdns.fr'
+      mode: 'auto'
+    udp: true
+    _poolOnly: true
+  - client-fingerprint: 'chrome'
+    flow: 'xtls-rprx-vision'
+    name: 'vless-1827149029'
+    network: 'tcp'
+    port: 443
+    reality-opts:
+      public-key: 'xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E'
+      short-id: 'fa3ea655619a3e78'
+    server: '82.118.22.161'
+    servername: 'www.cloudflare.com'
+    tls: true
+    type: 'vless'
+    udp: true
+    uuid: '05488656-d4bf-4634-8b2e-e4ff5a56c7e2'
+    _poolOnly: true
+  - name: '巴西 010'
+    type: 'vmess'
+    network: 'ws'
+    server: '188.114.99.137'
+    port: 8443
+    uuid: '60441548-b68e-43b2-8191-e3b884be4b3c'
+    skip-cert-verify: true
+    tls: true
+    alterId: 0
+    cipher: 'auto'
+    ws-opts:
+      headers:
+        Host: 'v2ray1.dozapp.xyz'
+      path: '/lMnsZUN4/'
+    _poolOnly: true
+  - client-fingerprint: 'chrome'
+    flow: 'xtls-rprx-vision'
+    name: 'vless-2081644500'
+    network: 'tcp'
+    port: 443
+    reality-opts:
+      public-key: 'MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw'
+      short-id: '6976d670818644cc'
+    server: '196.196.149.18'
+    servername: '4935e4t.de25.h1clayd.click'
+    tls: true
+    type: 'vless'
+    udp: true
+    uuid: '4201786b-d99b-4147-a5f0-20d47acddb81'
+    _poolOnly: true
+  - name: '美国 368'
+    type: 'vmess'
+    network: 'ws'
+    server: '104.24.0.1'
+    port: 8443
+    uuid: '60441548-b68e-43b2-8191-e3b884be4b3c'
+    skip-cert-verify: true
+    tls: true
+    alterId: 0
+    cipher: 'auto'
+    ws-opts:
+      headers:
+        Host: 'v2ray1.dozapp.xyz'
+      path: '/lMnsZUN4/'
+    _poolOnly: true
+  - name: '美国 369'
+    type: 'vmess'
+    network: 'ws'
+    server: '172.67.161.144'
+    port: 8443
+    uuid: '60441548-b68e-43b2-8191-e3b884be4b3c'
+    skip-cert-verify: true
+    tls: true
+    alterId: 0
+    cipher: 'auto'
+    ws-opts:
+      headers:
+        Host: 'v2ray1.dozapp.xyz'
+      path: '/lMnsZUN4/'
     _poolOnly: true
