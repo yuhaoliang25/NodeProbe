@@ -4,116 +4,64 @@ mode: 'rule'
 log-level: 'warning'
 ipv6: false
 proxies:
-  - name: '[cbusifabcap-clashmeta] ❓Other_20|273KB/s|K001-260618'
-    password: ''
-    port: 443
-    server: 'berniesbodybla.fun'
+  - name: '美国 017'
+    type: 'vmess'
+    network: 'http'
+    server: '107.174.133.115'
+    port: 52080
+    uuid: 'e7fb8bc6-5e0a-4e64-86cc-eb0ddd7ef4dd'
     skip-cert-verify: true
-    sub_tag: 'K001-260618'
-    tls: true
-    type: 'http'
-    username: ''
+    tls: false
     udp: true
-    sni: 'berniesbodybla.fun'
-    _poolOnly: true
-  - cipher: 'aes-256-gcm'
-    name: 'shadowsocks-1827147377'
-    password: 'pKEW8JPByTVTLtM'
-    port: 4444
-    server: '15.204.247.244'
-    type: 'ss'
-    udp: true
-    _poolOnly: true
-  - client-fingerprint: 'chrome'
-    flow: 'xtls-rprx-vision'
-    name: 'vless-1827155009'
-    network: 'tcp'
-    port: 443
-    reality-opts:
-      public-key: 'StPbcmBuzpuYUfa4oZ5SI3Bq1OSF_-oU1vp2AcyvQVE'
-      short-id: '19296c9f1bf9c7b1'
-    server: '195.123.240.65'
-    servername: 'www.cloudflare.com'
-    tls: true
-    type: 'vless'
-    udp: true
-    uuid: 'ce18d0eb-5c71-41f9-96e5-1632e22456e4'
-    _poolOnly: true
-  - type: 'vmess'
-    name: 'JP 🇯🇵 | @Raydikalx | 23C275'
-    server: '172.111.146.64'
-    port: 80
-    uuid: '05b8c783-7f59-47f9-9923-06a465679f6a'
     alterId: 0
     cipher: 'auto'
-    tls: false
+    http-opts:
+      method: 'GET'
+      path:
+        - '/QQqun-737805443'
+    _poolOnly: true
+  - type: 'vmess'
+    name: '@vpnclashfa - 320'
+    server: 'avgobeat.org'
+    port: 443
+    uuid: 'ee716238-0808-4db5-a6be-145dab475114'
+    alterId: 0
+    cipher: 'auto'
+    tls: true
     network: 'ws'
     ws-opts:
-      path: '/vmess/'
+      path: '/linkvws'
       headers:
-        Host: '172.111.146.64'
+        Host: 'avgobeat.org'
     _poolOnly: true
-  - name: 'hysteria2-1827145474'
-    password: 'dongtaiwang.com'
-    port: 22000
-    server: '62.210.124.146'
-    skip-cert-verify: true
-    sni: 'www.microsoft.com'
-    type: 'hysteria2'
-    _poolOnly: true
-  - cipher: 'chacha20-ietf-poly1305'
-    name: 'shadowsocks-1827146557'
-    password: 'k1dBOmOB4oqi7Ump37a1bQ'
-    port: 8080
-    server: '82.38.31.185'
-    type: 'ss'
-    udp: true
-    _poolOnly: true
-  - cipher: 'chacha20-ietf-poly1305'
-    name: 'shadowsocks-1827146533'
-    password: 'k1dBOmOB4oqi7Ump37a1bQ'
-    port: 8080
-    server: '82.38.31.210'
-    type: 'ss'
-    udp: true
-    _poolOnly: true
-  - cipher: 'chacha20-ietf-poly1305'
-    name: 'shadowsocks-1827146711'
-    password: 'k1dBOmOB4oqi7Ump37a1bQ'
-    port: 8080
-    server: '82.38.31.211'
-    type: 'ss'
-    udp: true
-    _poolOnly: true
-  - cipher: 'aes-256-gcm'
-    name: 'shadowsocks-1827147869'
-    password: 'cdBIDV42DCwnfIN'
-    port: 8119
-    server: '51.79.64.198'
-    type: 'ss'
-    udp: true
-    _poolOnly: true
-  - name: 'hysteria2-1832766149'
-    password: 'b0917015b656b3dd2286b5633af0c5c1'
-    port: 50160
-    server: '31.57.248.176'
-    skip-cert-verify: true
-    sni: 'www.bing.com%23%e9%a6%83%e5%9a%9f%e9%a6%83%e5%9a%a2%7chk%7c%40wxgqlfx%7c147'
-    type: 'hysteria2'
+  - type: 'vmess'
+    name: 'US 🇺🇸 | @Raydikalx | 18E825'
+    server: 'avgobeat.org'
+    port: 443
+    uuid: 'ee716238-0808-4db5-a6be-145dab475114'
+    alterId: 0
+    cipher: 'auto'
+    tls: true
+    sni: 'avgobeat.org'
+    network: 'ws'
+    ws-opts:
+      path: '/linkvws'
+      headers:
+        Host: 'avgobeat.org'
     _poolOnly: true
 proxy-groups:
   - name: 'COUNTRY'
     type: 'select'
     proxies:
       - 'DIRECT'
-      - 'JP · Japan'
-  - name: 'JP · Japan'
+      - 'US · United States'
+  - name: 'US · United States'
     type: 'url-test'
     url: 'https://www.google.com/generate_204'
     interval: 300
     tolerance: 100
     lazy: false
     proxies:
-      - 'JP 🇯🇵 | @Raydikalx | 23C275'
+      - 'US 🇺🇸 | @Raydikalx | 18E825'
 rules:
   - 'MATCH,COUNTRY'

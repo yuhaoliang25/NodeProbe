@@ -1,100 +1,70 @@
 proxies:
   - type: 'vmess'
-    name: 'US 🇺🇸 | @Raydikalx | 964397'
-    server: '84.17.41.2'
-    port: 18000
-    uuid: 'f8c8dc3d-0d37-46b0-8b34-a7232882fcfe'
+    name: 'US 🇺🇸 | @Raydikalx | 18E825'
+    server: 'avgobeat.org'
+    port: 443
+    uuid: 'ee716238-0808-4db5-a6be-145dab475114'
     alterId: 0
     cipher: 'auto'
-    tls: false
-    sni: 'community.fastly.steamstatic.com'
-    network: 'tcp'
-    endpoint-id: '48154eca97fd0135'
+    tls: true
+    sni: 'avgobeat.org'
+    network: 'ws'
+    ws-opts:
+      path: '/linkvws'
+      headers:
+        Host: 'avgobeat.org'
+    endpoint-id: '2383256060b634bc'
   - type: 'vmess'
-    name: 'US 🇺🇸 | @Raydikalx | 01E15F'
-    server: '84.17.41.2'
-    port: 18000
-    uuid: 'f8c8dc3d-0d37-46b0-8b34-a7232882fcfe'
+    name: 'US 🇺🇸 | @Raydikalx | 271751'
+    server: 'avgobeat.org'
+    port: 443
+    uuid: 'ee716238-0808-4db5-a6be-145dab475114'
     alterId: 0
     cipher: 'auto'
-    tls: false
-    sni: 'vmess.lbw666.dpdns.org'
-    network: 'tcp'
-    endpoint-id: '905298b3b3b17c53'
+    tls: true
+    sni: 'avgobeat.org'
+    network: 'ws'
+    ws-opts:
+      path: '/linkvws'
+    endpoint-id: '8e61c7736dbe0582'
   - type: 'vmess'
-    name: 'US 🇺🇸 | @Raydikalx | 8EA2A1'
-    server: '84.17.41.2'
-    port: 18000
-    uuid: 'f8c8dc3d-0d37-46b0-8b34-a7232882fcfe'
+    name: '@vpnclashfa - 320'
+    server: 'avgobeat.org'
+    port: 443
+    uuid: 'ee716238-0808-4db5-a6be-145dab475114'
     alterId: 0
     cipher: 'auto'
-    tls: false
-    sni: 'blog.findconnectwithemployersandbuildprofessionalnetwork.com'
-    network: 'tcp'
-    endpoint-id: '6b0d0c903f964a4a'
+    tls: true
+    network: 'ws'
+    ws-opts:
+      path: '/linkvws'
+      headers:
+        Host: 'avgobeat.org'
+    endpoint-id: '45a165ed38d9544b'
   - type: 'vmess'
-    name: 'US 🇺🇸 | @Raydikalx | 3A1E2F'
-    server: '84.17.41.2'
-    port: 18000
-    uuid: 'f8c8dc3d-0d37-46b0-8b34-a7232882fcfe'
+    name: 'US 🇺🇸 | @Raydikalx | 77FF60'
+    server: 'avgobeat.org'
+    port: 443
+    uuid: 'ee716238-0808-4db5-a6be-145dab475114'
     alterId: 0
     cipher: 'auto'
-    tls: false
-    sni: 'server22.9966338.xyz'
-    network: 'tcp'
-    endpoint-id: '7d07ae9105f0f199'
+    tls: true
+    network: 'ws'
+    ws-opts:
+      path: '/linkvws'
+    endpoint-id: '669142f9e1d23816'
   - type: 'vmess'
-    name: 'US 🇺🇸 | @Raydikalx | 0F101D'
-    server: '84.17.41.2'
-    port: 18000
-    uuid: 'f8c8dc3d-0d37-46b0-8b34-a7232882fcfe'
+    name: 'US 🇺🇸 | @Raydikalx | 3C14F6'
+    server: 'news.zoom.us'
+    port: 8443
+    uuid: 'bd67fcd2-ec34-40a6-aac6-67731f2d7011'
     alterId: 0
     cipher: 'auto'
-    tls: false
-    sni: 'jp01.a0a.xyz'
-    network: 'tcp'
-    endpoint-id: '607176e29a3d9a6f'
-  - type: 'vmess'
-    name: 'US 🇺🇸 | @Raydikalx | 63B49A'
-    server: '84.17.41.2'
-    port: 18000
-    uuid: 'f8c8dc3d-0d37-46b0-8b34-a7232882fcfe'
-    alterId: 0
-    cipher: 'auto'
-    tls: false
-    sni: 'none'
-    network: 'tcp'
-    endpoint-id: '4361f5b018e851f6'
-  - type: 'vmess'
-    name: 'US 🇺🇸 | @Raydikalx | B1AD0A'
-    server: '84.17.41.2'
-    port: 18000
-    uuid: 'f8c8dc3d-0d37-46b0-8b34-a7232882fcfe'
-    alterId: 0
-    cipher: 'auto'
-    tls: false
-    sni: 'us032021.ssgreen.org'
-    network: 'tcp'
-    endpoint-id: '28abba8b03053c54'
-  - type: 'vmess'
-    name: 'US 🇺🇸 | @Raydikalx | A8E44A'
-    server: '84.17.41.2'
-    port: 18000
-    uuid: 'f8c8dc3d-0d37-46b0-8b34-a7232882fcfe'
-    alterId: 0
-    cipher: 'auto'
-    tls: false
-    sni: 'www.91334565.xyz'
-    network: 'tcp'
-    endpoint-id: '6b93655ac1583557'
-  - type: 'vmess'
-    name: 'US 🇺🇸 | @Raydikalx | 26F84C'
-    server: '38.110.1.246'
-    port: 18000
-    uuid: 'f8c8dc3d-0d37-46b0-8b34-a7232882fcfe'
-    alterId: 0
-    cipher: 'auto'
-    tls: false
-    sni: 'community.fastly.steamstatic.com'
-    network: 'tcp'
-    endpoint-id: '12fd07d5fc39cbd2'
+    tls: true
+    sni: 'matrix.phonicsindia.mobi'
+    network: 'ws'
+    ws-opts:
+      path: '/'
+      headers:
+        Host: 'matrix.phonicsindia.mobi'
+    endpoint-id: '1bc4639cd4a22c25'
