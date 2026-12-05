@@ -8,15 +8,6 @@ proxies:
     type: 'http'
     username: 'null'
     _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] ❓Other_23|318KB/s|R002-260618'
-    port: 443
-    server: '172.64.68.89'
-    skip-cert-verify: true
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
   - name: '[ermaozi-subscribe] 🇩🇪DE_2|2.9MB/s'
     password: 'null'
     port: 443
@@ -25,4 +16,13 @@ proxies:
     tls: true
     type: 'http'
     username: 'null'
+    _poolOnly: true
+  - name: '[cbusifabcap-clashmeta] ❓Other_23|318KB/s|R002-260618'
+    port: 443
+    server: '172.64.68.89'
+    skip-cert-verify: true
+    sub_tag: 'R002-260618'
+    tls: true
+    type: 'http'
+    udp: true
     _poolOnly: true
