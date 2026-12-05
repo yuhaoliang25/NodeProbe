@@ -281,17 +281,6 @@ proxies:
     username: 'null'
     udp: true
     _poolOnly: true
-  - name: '🇳🇱NL_121|432KB/s|P002-260618 [e012a4e53a46]'
-    password: 'null'
-    port: 443
-    server: '185.140.209.235'
-    skip-cert-verify: true
-    sub_tag: 'P002-260618'
-    tls: true
-    type: 'http'
-    username: 'null'
-    udp: true
-    _poolOnly: true
   - name: '[cbusifabcap-clashmeta] ❓Other_47|224KB/s|R002-260618'
     port: 443
     server: '38.28.193.1'
@@ -748,19 +737,18 @@ proxies:
     type: 'http'
     udp: true
     _poolOnly: true
-  - name: '[ermaozi-subscribe] 🇩🇪DE_8|2.6MB/s|R002-260618'
+  - name: '[cbusifabcap-clashmeta] 🇩🇪DE_17|968KB/s|R002-260618'
     port: 443
-    server: '87.106.223.158'
+    server: '176.94.74.21'
     skip-cert-verify: true
     sub_tag: 'R002-260618'
     tls: true
     type: 'http'
     udp: true
-    x-toolall-mihomo: true
     _poolOnly: true
-  - name: '[cbusifabcap-clashmeta] 🇩🇪DE_17|968KB/s|R002-260618'
+  - name: '🇺🇸US_503|433KB/s|R002-260618 01'
     port: 443
-    server: '176.94.74.21'
+    server: '207.5.30.9'
     skip-cert-verify: true
     sub_tag: 'R002-260618'
     tls: true
@@ -851,15 +839,6 @@ proxies:
     type: 'http'
     udp: true
     _poolOnly: true
-  - name: '🇫🇷FR_2082|911KB/s|R002-260618 01'
-    port: 8090
-    server: '83.206.1.225'
-    skip-cert-verify: true
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
-    _poolOnly: true
   - name: '🇫🇷FR_2239|1.0MB/s|R002-260618 01'
     port: 8090
     server: '217.181.201.254'
@@ -901,15 +880,6 @@ proxies:
     port: 443
     tls: true
     skip-cert-verify: true
-    _poolOnly: true
-  - name: '🇺🇸US_201|181KB/s|R002-260618 [ea1befc94c60]'
-    port: 443
-    server: '137.175.22.84'
-    skip-cert-verify: true
-    sub_tag: 'R002-260618'
-    tls: true
-    type: 'http'
-    udp: true
     _poolOnly: true
   - name: '🇺🇸US_207|243KB/s|R002-260618 [b92c1a4a1fb1]'
     port: 443
@@ -1241,6 +1211,13 @@ proxies:
     tls: true
     type: 'http'
     udp: true
+    _poolOnly: true
+  - type: 'ss'
+    name: '🇳🇿 新西兰 V2CROSS.COM'
+    server: '202.50.253.63'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
     _poolOnly: true
   - name: '[0.01MB/s][726ms] [freeSub#393] D🔴🇭🇰[🎬📺🎭🎪]_dokng.com_d85a9'
     password: null
@@ -1957,20 +1934,6 @@ proxies:
     udp: true
     username: 'null'
     password: 'null'
-    _poolOnly: true
-  - name: 'ZZ · VLESS · clashstair · 17F7E17C'
-    type: 'vless'
-    server: '217.60.57.76'
-    port: 8443
-    reality-opts:
-      public-key: '17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM'
-      short-id: 'c41e35299956dfb4'
-    uuid: 'd6f86ea2-e932-4ee8-aa54-e5203d42c173'
-    udp: true
-    tls: true
-    servername: 'glyphs.larchstatic.com'
-    client-fingerprint: 'chrome'
-    flow: 'xtls-rprx-vision'
     _poolOnly: true
   - name: '🇺🇸 US-美国'
     type: 'vless'
