@@ -630,6 +630,15 @@ proxies:
     type: 'http'
     udp: true
     _poolOnly: true
+  - name: '🇺🇸US_183|315KB/s|R002-260618 [f3757137fc03]'
+    port: 443
+    server: '129.153.93.183'
+    skip-cert-verify: true
+    sub_tag: 'R002-260618'
+    tls: true
+    type: 'http'
+    udp: true
+    _poolOnly: true
   - name: '[ermaozi-subscribe] US_speednode_0040'
     port: 443
     server: '38.247.141.135'
@@ -1042,6 +1051,15 @@ proxies:
     tls: true
     skip-cert-verify: true
     _poolOnly: true
+  - name: '🇺🇸US_439|751KB/s|R002-260618 01'
+    port: 443
+    server: '64.98.50.100'
+    skip-cert-verify: true
+    sub_tag: 'R002-260618'
+    tls: true
+    type: 'http'
+    udp: true
+    _poolOnly: true
   - name: '🇺🇸US_213|200KB/s|R002-260618 [886f746fa672]'
     port: 443
     server: '137.175.22.96'
@@ -1058,6 +1076,17 @@ proxies:
     sub_tag: 'R002-260618'
     tls: true
     type: 'http'
+    udp: true
+    _poolOnly: true
+  - name: '🇺🇸US_531|776KB/s|K001-260618 [264821797083]'
+    password: 'None'
+    port: 443
+    server: '64.98.50.100'
+    skip-cert-verify: true
+    sub_tag: 'K001-260618'
+    tls: true
+    type: 'http'
+    username: ''
     udp: true
     _poolOnly: true
   - name: '🇮🇩ID_3|367KB/s|R002-260618 [ec91e15d058c]'

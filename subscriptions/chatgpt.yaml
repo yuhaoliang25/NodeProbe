@@ -10,19 +10,19 @@ proxies:
     udp: true
     x-toolall-mihomo: true
     _poolOnly: true
-  - name: '[ermaozi-subscribe] 🇩🇪DE_2|2.9MB/s'
+  - name: '[ermaozi-subscribe] 🇩🇪DE_5|1.0MB/s'
     password: 'null'
     port: 443
-    server: '172.64.68.89'
+    server: '172.64.69.89'
     skip-cert-verify: true
     tls: true
     type: 'http'
     username: 'null'
     _poolOnly: true
-  - name: '[ermaozi-subscribe] 🇩🇪DE_5|1.0MB/s'
+  - name: '[ermaozi-subscribe] 🇩🇪DE_2|2.9MB/s'
     password: 'null'
     port: 443
-    server: '172.64.69.89'
+    server: '172.64.68.89'
     skip-cert-verify: true
     tls: true
     type: 'http'
