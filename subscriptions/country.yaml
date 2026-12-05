@@ -1,232 +1,56 @@
 proxies:
-  - name: '🇯🇵 日本 (Japan) 50 - tammader'
-    type: 'vless'
-    server: '104.16.10.48'
+  - name: '[VLESS] @FREE2CONFIG - 56'
+    server: 'fr-free.fastestrelay.com'
     port: 443
-    uuid: '4e4f1f70-5e56-4a76-bb9d-db087f4690c4'
-    udp: true
+    type: 'vless'
     tls: true
-    skip-cert-verify: true
-    servername: 'jp3.yohototo.top'
+    uuid: '364D2D52-E61E-4E52-80EC-2BC6BDF15349'
+    servername: 'fr-free.fastestrelay.com'
     network: 'ws'
     ws-opts:
-      path: '/tyxyws'
+      path: '/700gvl'
       headers:
-        Host: 'jp3.yohototo.top'
-    _poolOnly: true
-  - name: 'hysteria2-1832764916'
-    password: 'https://xship.top'
-    port: 443
-    server: 'starlink-ft.251313.xyz'
+        Host: 'fr-free.fastestrelay.com'
     skip-cert-verify: true
-    sni: 'xship.top'
-    type: 'hysteria2'
-    _poolOnly: true
-  - name: '🇺🇸US_10|240KB/s|A004-260618 [865c2dc64a83]'
-    cipher: 'aes-256-gcm'
-    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-    port: 19999
-    server: '38.107.226.140'
-    sub_tag: 'A004-260618'
-    type: 'ss'
-    udp: true
-    _poolOnly: true
-  - name: '🇸🇬 新加坡 (Singapore) 147 - tammader'
-    type: 'vless'
-    server: '43.170.8.95'
-    port: 443
-    uuid: '4e4f1f70-5e56-4a76-bb9d-db087f4690c4'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'jp3.yohototo.top'
-    network: 'ws'
-    ws-opts:
-      path: '/tyxyws'
-      headers:
-        Host: 'jp3.yohototo.top'
+    tfo: false
     _poolOnly: true
   - type: 'ss'
-    name: '🇯🇵 日本_120320032 L0'
-    server: '8.216.15.30'
+    name: '🇯🇵 日本_120320024 L0'
+    server: '47.74.27.11'
     port: 5555
     cipher: 'aes-256-gcm'
     password: '123456'
     _poolOnly: true
-  - name: 'hysteria2-2092228560'
-    password: 'd283bbfe-d5cd-4576-bc1a-630a7a5ad829'
-    port: 443
-    server: '209.33.171.73'
-    skip-cert-verify: false
-    sni: 'counterorder.newbuzideas.org'
-    type: 'hysteria2'
-    _poolOnly: true
-  - client-fingerprint: 'safari'
-    flow: 'xtls-rprx-vision'
-    name: 'vless-1828139011'
-    network: 'tcp'
-    port: 10444
-    reality-opts:
-      public-key: '0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo'
-      short-id: '8debcf36f1cc69ff'
-    server: '147.93.173.45'
-    servername: 'video.yandex.ru'
-    tls: true
-    type: 'vless'
-    udp: true
-    uuid: '75c5f51b-d548-4eab-a26e-aa10fc3dbc7b'
-    _poolOnly: true
-  - client-fingerprint: 'chrome'
-    flow: 'xtls-rprx-vision'
-    name: 'vless-2091603336'
-    network: 'raw'
-    port: 443
-    reality-opts:
-      public-key: 'UOLfRKeEoVxkp-APTF2OlvFkKSoiR2mWzUuhSWxcVmQ'
-      short-id: '133a3f10a1581047'
-    server: '206.206.78.36'
-    servername: 'www.cloudflare.com'
-    tls: true
-    type: 'vless'
-    udp: true
-    uuid: 'e3f0c894-0f76-4683-a751-6a93da8fd14d'
-    _poolOnly: true
   - type: 'ss'
-    name: '🇺🇸 美国_1203204241 M63'
-    server: '66.163.117.245'
-    port: 443
+    name: '🇺🇸 美国_1203204244'
+    server: 'jp.sth-outline.giize.com'
+    port: 1081
     cipher: 'chacha20-ietf-poly1305'
-    password: 'n87cM0Lv7Y3T'
+    password: 'l687GgWVkR2hOKCmp799zA'
     _poolOnly: true
-  - client-fingerprint: 'firefox'
-    flow: 'xtls-rprx-vision'
-    name: 'vless-1827735107'
-    network: 'tcp'
-    port: 443
-    reality-opts:
-      public-key: 'RKDT6fVgcZS8Qfzhv5rbeHRIflA3UTKD_HNLJyOoUwk'
-      short-id: '25349b36802f'
-    server: '195.72.166.251'
-    servername: 'www.lloydsbankinggroup.com'
+  - name: '[VLESS] qol_022'
+    server: '153.76.190.31'
+    port: 2083
+    type: 'vless'
     tls: true
-    type: 'vless'
-    udp: true
-    uuid: '64c05afc-ce81-4ba0-b697-afa04da1427e'
-    _poolOnly: true
-  - cipher: 'aes-128-gcm'
-    name: 'shadowsocks-2092028618'
-    password: 'yqWPkuDaKytvuT0OgJ7LxJemuc3KaEdS'
-    port: 15343
-    server: '91.208.92.90'
-    type: 'ss'
-    udp: true
-    _poolOnly: true
-  - type: 'ss'
-    name: '🇩🇪 Rose | 🇩🇪 DE | SS | 30'
-    server: '8.211.8.225'
-    port: 443
-    cipher: '2022-blake3-chacha20-poly1305'
-    password: '8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y='
-    _poolOnly: true
-  - client-fingerprint: 'chrome'
-    flow: 'xtls-rprx-vision'
-    name: 'vless-1832880279'
-    network: 'raw'
-    port: 443
-    reality-opts:
-      public-key: 'SVgtyuD9khylgHuB0treGekxVSHPOS-wPZTNHUf6zj8'
-      short-id: '85c86a9863'
-    server: '144.31.125.60'
-    servername: 'www.intel.com'
-    tls: true
-    type: 'vless'
-    udp: true
-    uuid: '9015f0bc-2053-4ca1-9b9b-a018b97b32d2'
-    _poolOnly: true
-  - alterId: 0
-    cipher: 'auto'
-    name: 'vmess-2092111739'
-    network: 'raw'
-    port: 4443
-    server: '178.105.180.142'
-    type: 'vmess'
-    udp: true
-    uuid: 'b99e21ea-def6-4645-ae5b-a304f906f32b'
-    _poolOnly: true
-  - name: '🇫🇷 法国 (France) 286 - tammader'
-    type: 'vless'
-    server: 'ov-france1.09vpn.com'
-    port: 80
-    uuid: 'f5c47e9c-914a-4a91-a81e-a5a77bc10fc1'
-    udp: true
-    tls: false
-    skip-cert-verify: true
+    uuid: 'd6eb8a46-e6a4-4891-b22e-dfaa609c6afd'
+    servername: 'speedtestmark.com'
     network: 'ws'
     ws-opts:
-      path: '/vless/'
+      path: '/vless-ws'
       headers:
-        Host: 'ov-france1.09vpn.com'
-    _poolOnly: true
-  - name: '🇫🇷 法国 (France) 16 - tammader'
-    type: 'vless'
-    server: '138.124.70.41'
-    port: 14430
-    uuid: '6cc745e3-4eb9-46c8-a4a1-85dee7b87edc'
-    udp: true
-    tls: false
+        Host: 'speedtestmark.com'
     skip-cert-verify: true
-    network: 'ws'
-    ws-opts:
-      path: '/vless'
-      headers:
-        Host: '138.124.70.41'
-    _poolOnly: true
-  - name: '🇳🇱NL_4|152KB/s|M003-260806 [687470369bf6]'
-    cipher: 'chacha20-ietf-poly1305'
-    password: 'CJmTCCx7Ltud'
-    port: 443
-    server: '108.181.122.170'
-    sub_tag: 'M003-260806'
-    type: 'ss'
     udp: true
-    _poolOnly: true
-  - client-fingerprint: 'chrome'
-    name: 'vless-2091603307'
-    network: 'raw'
-    port: 443
-    reality-opts:
-      public-key: '3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q'
-      short-id: '6bdc8320'
-    server: 'in.smrtai.top'
-    servername: 'www.cloudflare.com'
-    tls: true
-    type: 'vless'
-    udp: true
-    uuid: '6bdc8320-7eae-46fc-be08-f5f54e65dfc8'
-    _poolOnly: true
-  - name: 'hysteria2-2091065254'
-    password: '3f514ea2-4662-11ed-a8bf-f23c91cfbbc9'
-    port: 443
-    server: '07f4cef4-tpsyo0-tsvp7t-1kcpe.nw4.hyhuawei.com'
-    skip-cert-verify: true
-    sni: '07f4cef4-tpsyo0-tsvp7t-1kcpe.nw4.hyhuawei.com'
-    type: 'hysteria2'
-    _poolOnly: true
-  - name: '🇭🇰 香港'
-    server: '43.255.156.18'
-    port: 8443
-    type: 'vless'
-    uuid: 'b789f9f2-4c24-49f5-8c8d-d023b8777f3f'
-    tls: true
     tfo: false
+    _poolOnly: true
+  - name: '[Hysteria2] @one_shop_official'
+    server: '103.115.109.49'
+    port: 443
+    type: 'hysteria2'
+    ports: 443
+    password: 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
+    sni: 'https%3A%2F%2Ft.me%2Foneclickvpnkeys'
     skip-cert-verify: true
-    servername: 'senflarelink-node-8f0f7s.pages.dev'
-    client-fingerprint: 'chrome'
-    network: 'ws'
-    ws-opts:
-      path: '/'
-      headers:
-        Host: 'senflarelink-node-8f0f7s.pages.dev'
-      v2ray-http-upgrade: false
-    udp: true
+    tfo: false
     _poolOnly: true

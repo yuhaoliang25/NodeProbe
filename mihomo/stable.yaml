@@ -4,785 +4,154 @@ mode: 'rule'
 log-level: 'warning'
 ipv6: false
 proxies:
-  - name: '🇺🇸US_10|240KB/s|A004-260618 [865c2dc64a83]'
-    cipher: 'aes-256-gcm'
-    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-    port: 19999
-    server: '38.107.226.140'
-    sub_tag: 'A004-260618'
-    type: 'ss'
-    udp: true
-    _poolOnly: true
   - type: 'ss'
-    name: '🇺🇸 美国_1203204255 L4'
-    server: '198.46.171.187'
-    port: 23331
-    cipher: 'chacha20-ietf-poly1305'
-    password: 'A6034C4106C14A54EBB79A3F9B843297'
-    _poolOnly: true
-  - type: 'ss'
-    name: '🇺🇸 美国_1203204238 M52'
-    server: '108.181.9.202'
-    port: 443
-    cipher: 'chacha20-ietf-poly1305'
-    password: 'G5p6ww4o67HB'
-    _poolOnly: true
-  - name: '🇺🇸 美国 19 🟡 🏠'
-    type: 'vless'
-    server: '38.121.43.102'
-    port: 52014
-    uuid: '652c1a22-1b2a-42f0-8b01-16de5ca99da3'
-    network: 'tcp'
-    flow: 'xtls-rprx-vision'
-    tls: true
-    servername: 'cloudflare.com'
-    reality-opts:
-      public-key: 'JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s'
-      short-id: 'd4b7e8c1a9f2b3e5'
-    client-fingerprint: 'random'
-    _poolOnly: true
-  - client-fingerprint: 'firefox'
-    flow: 'xtls-rprx-vision'
-    name: 'vless-2091602325'
-    network: 'raw'
-    port: 443
-    reality-opts:
-      public-key: 'Tp015Ga5LodBwKs4z7Wz4hTvqeh8-4q1EQPZqvZfWR0'
-      short-id: 'ad09494d431b2b92'
-    server: '67.209.184.133'
-    servername: 'www.bing.com'
-    tls: true
-    type: 'vless'
-    udp: true
-    uuid: '96ebc166-565c-474f-9712-7990b55c368a'
-    _poolOnly: true
-  - cipher: 'aes-128-gcm'
-    name: 'shadowsocks-2092028618'
-    password: 'yqWPkuDaKytvuT0OgJ7LxJemuc3KaEdS'
-    port: 15343
-    server: '91.208.92.90'
-    type: 'ss'
-    udp: true
-    _poolOnly: true
-  - type: 'ss'
-    name: '🇺🇸 美国_1203204241 M63'
-    server: '66.163.117.245'
-    port: 443
-    cipher: 'chacha20-ietf-poly1305'
-    password: 'n87cM0Lv7Y3T'
-    _poolOnly: true
-  - name: '🇳🇱NL_4|152KB/s|M003-260806 [687470369bf6]'
-    cipher: 'chacha20-ietf-poly1305'
-    password: 'CJmTCCx7Ltud'
-    port: 443
-    server: '108.181.122.170'
-    sub_tag: 'M003-260806'
-    type: 'ss'
-    udp: true
-    _poolOnly: true
-  - type: 'ss'
-    name: '🇨🇭 瑞士_120320061 M40'
-    server: '79.127.184.75'
-    port: 19999
-    cipher: 'aes-256-gcm'
-    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-    _poolOnly: true
-  - name: '❓Other_13|161KB/s|M003-260806 [dfc704c6bd97]'
-    cipher: 'chacha20-ietf-poly1305'
-    password: '6daLqV3AjUb3'
-    port: 443
-    server: '108.181.124.226'
-    sub_tag: 'M003-260806'
-    type: 'ss'
-    udp: true
-    _poolOnly: true
-  - type: 'ss'
-    name: 'Rose | 🇨🇴 CO | SS | 455'
-    server: '149.104.107.41'
-    port: 8090
-    cipher: 'aes-256-gcm'
-    password: 'PCnnH6SQSnfoS27'
-    _poolOnly: true
-  - type: 'ss'
-    name: '未知_1203202530 M56'
-    server: '208.69.78.133'
-    port: 443
-    cipher: 'chacha20-ietf-poly1305'
-    password: 'ncIkubmoDGslAA'
-    _poolOnly: true
-  - name: '🇪🇸ES_1|250KB/s|M003-260806 [dac0acfea04c]'
-    cipher: 'chacha20-ietf-poly1305'
-    password: 'WSyL4XTwNsdv'
-    port: 443
-    server: '108.181.121.178'
-    sub_tag: 'M003-260806'
-    type: 'ss'
-    udp: true
-    _poolOnly: true
-  - flow: 'xtls-rprx-vision'
-    name: 'vless-2090961970'
-    network: 'none'
-    port: 443
-    server: '45.194.66.177'
-    servername: '31tawwo0.virtual-network.lol'
-    skip-cert-verify: false
-    tls: true
-    type: 'vless'
-    udp: true
-    uuid: '352a250d-080b-47b5-b7db-f9f8fa31c551'
-    _poolOnly: true
-  - name: 'hysteria2-2092228560'
-    password: 'd283bbfe-d5cd-4576-bc1a-630a7a5ad829'
-    port: 443
-    server: '209.33.171.73'
-    skip-cert-verify: false
-    sni: 'counterorder.newbuzideas.org'
-    type: 'hysteria2'
-    _poolOnly: true
-  - type: 'ss'
-    name: '🇯🇵 日本_120320032 L0'
-    server: '8.216.15.30'
-    port: 5555
-    cipher: 'aes-256-gcm'
-    password: '123456'
-    _poolOnly: true
-  - type: 'ss'
-    name: '🇯🇵 日本_120320039 L0'
-    server: '8.216.8.84'
-    port: 5555
-    cipher: 'aes-256-gcm'
-    password: '123456'
-    _poolOnly: true
-  - type: 'ss'
-    name: '🇯🇵 日本_120320043 L0'
-    server: '8.209.221.183'
-    port: 5555
-    cipher: 'aes-256-gcm'
-    password: '123456'
-    _poolOnly: true
-  - type: 'ss'
-    name: '🇯🇵 日本_120320209 L0'
-    server: '8.216.6.19'
-    port: 5555
-    cipher: 'aes-256-gcm'
-    password: '123456'
-    _poolOnly: true
-  - type: 'ss'
-    name: '🇯🇵 Rose | 🇯🇵 JP | SS | 396'
+    name: '🇺🇸 美国_1203204244'
     server: 'jp.sth-outline.giize.com'
     port: 1081
     cipher: 'chacha20-ietf-poly1305'
-    password: 'JGDTowVz1zQjcA3II5u6mA'
+    password: 'l687GgWVkR2hOKCmp799zA'
     _poolOnly: true
-  - name: '🇯🇵 日本 04 🟡 🐢'
-    type: 'ss'
-    server: '8.216.9.217'
-    port: 5555
-    cipher: 'aes-256-gcm'
-    password: '123456'
-    _poolOnly: true
-  - name: 'hysteria2-2091065254'
-    password: '3f514ea2-4662-11ed-a8bf-f23c91cfbbc9'
+  - name: '[VLESS] @FREE2CONFIG - 56'
+    server: 'fr-free.fastestrelay.com'
     port: 443
-    server: '07f4cef4-tpsyo0-tsvp7t-1kcpe.nw4.hyhuawei.com'
-    skip-cert-verify: true
-    sni: '07f4cef4-tpsyo0-tsvp7t-1kcpe.nw4.hyhuawei.com'
-    type: 'hysteria2'
-    _poolOnly: true
-  - type: 'vmess'
-    name: '🇯🇵 🇯🇵 Japan, Minoh (Saitoaokita) | [BL]-b886b5d77d8c9e51'
-    server: '161.33.20.255'
-    port: 8880
-    uuid: 'e0856508-d693-450a-a099-455091dc4f25'
-    alterId: 0
-    cipher: 'auto'
-    tls: false
+    type: 'vless'
+    tls: true
+    uuid: '364D2D52-E61E-4E52-80EC-2BC6BDF15349'
+    servername: 'fr-free.fastestrelay.com'
     network: 'ws'
     ws-opts:
-      path: 'e0856508-d693-450a-a099-455091dc4f25-vm'
+      path: '/700gvl'
       headers:
-        Host: '161.33.20.255'
-    _poolOnly: true
-  - type: 'ss'
-    name: '🇯🇵 日本_120320053 L0'
-    server: '8.211.132.94'
-    port: 5555
-    cipher: 'aes-256-gcm'
-    password: '123456'
-    _poolOnly: true
-  - type: 'ss'
-    name: '🏳️ ShatakVPN 674763'
-    server: '47.74.18.249'
-    port: 5555
-    cipher: 'aes-256-gcm'
-    password: '123456'
-    _poolOnly: true
-  - type: 'ss'
-    name: '🇯🇵 日本_120320058 L0'
-    server: '8.216.17.52'
-    port: 5555
-    cipher: 'aes-256-gcm'
-    password: '123456'
-    _poolOnly: true
-  - type: 'ss'
-    name: '🇯🇵 日本_120320198 L0'
-    server: '8.209.198.176'
-    port: 5555
-    cipher: 'aes-256-gcm'
-    password: '123456'
-    _poolOnly: true
-  - client-fingerprint: 'chrome'
-    name: 'vless-2091603307'
-    network: 'raw'
-    port: 443
-    reality-opts:
-      public-key: '3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q'
-      short-id: '6bdc8320'
-    server: 'in.smrtai.top'
-    servername: 'www.cloudflare.com'
-    tls: true
-    type: 'vless'
-    udp: true
-    uuid: '6bdc8320-7eae-46fc-be08-f5f54e65dfc8'
-    _poolOnly: true
-  - type: 'ss'
-    name: '🇩🇪 Rose | 🇩🇪 DE | SS | 30'
-    server: '8.211.8.225'
-    port: 443
-    cipher: '2022-blake3-chacha20-poly1305'
-    password: '8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y='
-    _poolOnly: true
-  - type: 'ss'
-    name: 'Server B66 🇯🇵'
-    server: '8.216.7.48'
-    port: 5555
-    cipher: 'aes-256-gcm'
-    password: '123456'
-    _poolOnly: true
-  - type: 'ss'
-    name: '🇵🇭 Rose | 🇵🇭 PH | SS | 4472'
-    server: '149.104.109.252'
-    port: 8882
-    cipher: 'aes-256-gcm'
-    password: 'kDWvXYZoTBcGkC4'
-    _poolOnly: true
-  - alterId: 0
-    cipher: 'auto'
-    name: '🇺🇸 美国 | USA #2-source-962a6a871e431f02'
-    network: 'ws'
-    port: 443
-    server: '204.12.225.226'
+        Host: 'fr-free.fastestrelay.com'
     skip-cert-verify: true
-    tls: true
-    type: 'vmess'
-    uuid: 'ee716238-0808-4db5-a6be-145dab475114'
-    ws-opts:
-      headers:
-        Host: 'avgobeat.org'
-      path: '/linkvws'
-    _poolOnly: true
-  - type: 'ss'
-    name: '8.216.17.86'
-    server: '8.216.17.86'
-    port: 6666
-    cipher: 'aes-256-gcm'
-    password: '123456'
-    _poolOnly: true
-  - client-fingerprint: 'chrome'
-    flow: 'xtls-rprx-vision'
-    name: 'vless-2092105279'
-    network: 'raw'
-    port: 52014
-    reality-opts:
-      public-key: 'JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s'
-      short-id: 'd4b7e8c1a9f2b3e5'
-    server: '134.195.199.16'
-    servername: 'cloudflare.com'
-    tls: true
-    type: 'vless'
-    udp: true
-    uuid: '652c1a22-1b2a-42f0-8b01-16de5ca99da3'
-    _poolOnly: true
-  - name: '🇭🇰 香港'
-    server: '43.255.156.18'
-    port: 8443
-    type: 'vless'
-    uuid: 'b789f9f2-4c24-49f5-8c8d-d023b8777f3f'
-    tls: true
     tfo: false
-    skip-cert-verify: true
-    servername: 'senflarelink-node-8f0f7s.pages.dev'
-    client-fingerprint: 'chrome'
-    network: 'ws'
-    ws-opts:
-      path: '/'
-      headers:
-        Host: 'senflarelink-node-8f0f7s.pages.dev'
-      v2ray-http-upgrade: false
-    udp: true
     _poolOnly: true
-  - type: 'ss'
-    name: '🇩🇪 Rose | 🇩🇪 DE | SS | 4458'
-    server: '8.220.83.202'
+  - name: '[Hysteria2] @one_shop_official'
+    server: '103.115.109.49'
     port: 443
-    cipher: '2022-blake3-chacha20-poly1305'
-    password: '8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y='
-    _poolOnly: true
-  - client-fingerprint: 'chrome'
-    flow: 'xtls-rprx-vision'
-    name: 'vless-2091603336'
-    network: 'raw'
-    port: 443
-    reality-opts:
-      public-key: 'UOLfRKeEoVxkp-APTF2OlvFkKSoiR2mWzUuhSWxcVmQ'
-      short-id: '133a3f10a1581047'
-    server: '206.206.78.36'
-    servername: 'www.cloudflare.com'
-    tls: true
-    type: 'vless'
-    udp: true
-    uuid: 'e3f0c894-0f76-4683-a751-6a93da8fd14d'
-    _poolOnly: true
-  - type: 'ss'
-    name: '🇯🇵 日本_120320048 L0'
-    server: '8.216.14.94'
-    port: 5555
-    cipher: 'aes-256-gcm'
-    password: '123456'
-    _poolOnly: true
-  - type: 'ss'
-    name: '🇯🇵 日本_120320055 L0'
-    server: '8.216.3.83'
-    port: 5555
-    cipher: 'aes-256-gcm'
-    password: '123456'
-    _poolOnly: true
-  - type: 'ss'
-    name: '🇯🇵 日本_120320213 L0'
-    server: '47.91.15.111'
-    port: 5555
-    cipher: 'aes-256-gcm'
-    password: '123456'
-    _poolOnly: true
-  - type: 'ss'
-    name: '🇯🇵 🇯🇵 | @WhiteDNS | JP311|2.0MB/s|DNSOK|GPT⁺-JP'
-    server: '8.216.18.139'
-    port: 5555
-    cipher: 'aes-256-gcm'
-    password: '123456'
-    _poolOnly: true
-  - client-fingerprint: 'chrome'
-    name: 'vless-2091079866'
-    network: 'tcp'
-    port: 443
-    reality-opts:
-      public-key: 'UoS8qZ74hP_ECcncCz55lzvlcVss3R7VA0WYZE0YQCY'
-      short-id: 'ba2a3dce62b99092'
-    server: '162.35.101.177'
-    servername: '04535dt.us8.h1clayd.click'
-    tls: true
-    type: 'vless'
-    udp: true
-    uuid: 'cda0862a-0f87-4be9-8ed8-1d0c9e382839'
-    _poolOnly: true
-  - type: 'ss'
-    name: '🇯🇵 日本_120320216 L0'
-    server: '8.216.7.248'
-    port: 5555
-    cipher: 'aes-256-gcm'
-    password: '123456'
-    _poolOnly: true
-  - name: '🇩🇪 德国 05 🟡'
-    type: 'ss'
-    server: '136.176.66.193'
-    port: 443
-    cipher: 'chacha20-ietf-poly1305'
-    password: 'SWBJ2eOCrLJkAAA'
-    _poolOnly: true
-  - type: 'ss'
-    name: '🇩🇪 Rose | 🇩🇪 DE | SS | 22'
-    server: '8.209.80.17'
-    port: 443
-    cipher: '2022-blake3-chacha20-poly1305'
-    password: '8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y='
-    _poolOnly: true
-  - type: 'ss'
-    name: '🇯🇵 日本_120320052 L0'
-    server: '8.209.221.90'
-    port: 5555
-    cipher: 'aes-256-gcm'
-    password: '123456'
-    _poolOnly: true
-  - type: 'ss'
-    name: '🇯🇵 Rose | 🇯🇵 JP | SS | 138'
-    server: '8.216.19.169'
-    port: 5555
-    cipher: 'aes-256-gcm'
-    password: '123456'
-    _poolOnly: true
-  - client-fingerprint: 'chrome'
-    flow: 'xtls-rprx-vision'
-    name: 'vless-2092227958'
-    network: 'raw'
-    port: 443
-    reality-opts:
-      public-key: '18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk'
-      short-id: '96c3071ad2ae0e73'
-    server: '192.255.149.219'
-    servername: 'www.cloudflare.com'
-    tls: true
-    type: 'vless'
-    udp: true
-    uuid: '9346a2f7-193d-4a9f-a64a-2386f530068e'
-    _poolOnly: true
-  - type: 'ss'
-    name: '🇯🇵 Rose | 🇯🇵 JP | SS | 129'
-    server: '8.209.249.190'
-    port: 5555
-    cipher: 'aes-256-gcm'
-    password: '123456'
-    _poolOnly: true
-  - alterId: 0
-    cipher: 'auto'
-    name: 'vmess-2092111739'
-    network: 'raw'
-    port: 4443
-    server: '178.105.180.142'
-    type: 'vmess'
-    udp: true
-    uuid: 'b99e21ea-def6-4645-ae5b-a304f906f32b'
-    _poolOnly: true
-  - type: 'vless'
-    server: '192.255.149.219'
-    port: 443
-    udp: true
-    uuid: '9346a2f7-193d-4a9f-a64a-2386f530068e'
-    tls: true
-    servername: 'www.cloudflare.com'
-    client-fingerprint: 'chrome'
-    reality-opts:
-      public-key: '18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk'
-      short-id: '96c3071ad2ae0e73'
-    flow: 'xtls-rprx-vision'
-    name: '美国_9BCA1A'
-    _poolOnly: true
-  - name: '🇯🇵 日本 (Japan) 426 - tammader'
-    type: 'vless'
-    server: '104.19.33.237'
-    port: 443
-    uuid: '4e4f1f70-5e56-4a76-bb9d-db087f4690c4'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'jp3.yohototo.top'
-    network: 'ws'
-    ws-opts:
-      path: '/tyxyws'
-      headers:
-        Host: 'jp3.yohototo.top'
-    _poolOnly: true
-  - type: 'vless'
-    name: 'vless-1832764134'
-    server: '104.16.10.135'
-    port: 443
-    tls: true
-    uuid: '4e4f1f70-5e56-4a76-bb9d-db087f4690c4'
-    network: 'ws'
-    sni: 'jp3.yohototo.top'
-    ws-opts:
-      path: '/tyxyws'
-      headers:
-        Host: 'jp3.yohototo.top'
-    _poolOnly: true
-  - type: 'vmess'
-    name: '🇺🇸 🇺🇸 United States, St Louis (Downtown) | [BL]-51e316edaf22c6ce'
-    server: '104.25.0.1'
-    port: 8443
-    uuid: '60441548-b68e-43b2-8191-e3b884be4b3c'
-    alterId: 0
-    cipher: 'auto'
-    tls: true
-    network: 'ws'
-    ws-opts:
-      path: '/lMnsZUN4/'
-      headers:
-        Host: 'v2ray1.dozapp.xyz'
-    _poolOnly: true
-  - name: '🇯🇵 日本 (Japan) 50 - tammader'
-    type: 'vless'
-    server: '104.16.10.48'
-    port: 443
-    uuid: '4e4f1f70-5e56-4a76-bb9d-db087f4690c4'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'jp3.yohototo.top'
-    network: 'ws'
-    ws-opts:
-      path: '/tyxyws'
-      headers:
-        Host: 'jp3.yohototo.top'
-    _poolOnly: true
-  - type: 'ss'
-    name: '🇩🇪 DE🇩🇪 | 8.211.38.164-443 | 125.8ms'
-    server: '8.211.38.164'
-    port: 443
-    cipher: '2022-blake3-chacha20-poly1305'
-    password: '8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y='
-    _poolOnly: true
-  - type: 'ss'
-    name: 'Rose | 🇷🇴 RO | SS | 982'
-    server: '82.152.132.211'
-    port: 8044
-    cipher: 'chacha20-ietf-poly1305'
-    password: 'iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f'
-    _poolOnly: true
-  - type: 'ss'
-    name: '🇯🇵 日本_120320215 L0'
-    server: '47.245.32.129'
-    port: 5555
-    cipher: 'aes-256-gcm'
-    password: '123456'
-    _poolOnly: true
-  - name: 'hysteria2-2091065252'
-    password: '3f514ea2-4662-11ed-a8bf-f23c91cfbbc9'
-    port: 443
-    server: '384a47d5-tpsyo0-tsvp7t-1kcpe.sg7.hyhuawei.com'
-    skip-cert-verify: true
-    sni: '384a47d5-tpsyo0-tsvp7t-1kcpe.sg7.hyhuawei.com'
     type: 'hysteria2'
+    ports: 443
+    password: 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
+    sni: 'https%3A%2F%2Ft.me%2Foneclickvpnkeys'
+    skip-cert-verify: true
+    tfo: false
+    _poolOnly: true
+  - name: '[VLESS] @FREE2CONFIG - 52'
+    server: '13.141.37.245'
+    port: 443
+    type: 'vless'
+    tls: true
+    uuid: 'cda0862a-0f87-4be9-8ed8-1d0c9e382839'
+    servername: '717252g.nl8.h1clayd.click'
+    network: 'grpc'
+    grpc-opts:
+      grpc-mode: 'gun'
+      grpc-service-name: '204adda7e3da'
+    reality-opts:
+      public-key: 'PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU'
+      short-id: 'd3bd772514c87d28'
+    client-fingerprint: 'firefox'
+    skip-cert-verify: true
+    tfo: false
+    _poolOnly: true
+  - name: '[VLESS] qol_148'
+    server: '85.117.240.159'
+    port: 443
+    type: 'vless'
+    tls: true
+    uuid: '2d0e52a0-2600-46a2-9b98-14ac868ce341'
+    servername: '6d0d3ct.se5.h1clayd.shop'
+    reality-opts:
+      public-key: 'N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k'
+      short-id: '5d790b096b251cd7'
+    client-fingerprint: 'firefox'
+    skip-cert-verify: true
+    udp: true
+    tfo: false
+    _poolOnly: true
+  - name: '[VLESS] qol_143'
+    server: '6d0d3ct.se5.h1clayd.shop'
+    port: 443
+    type: 'vless'
+    tls: true
+    uuid: '2d0e52a0-2600-46a2-9b98-14ac868ce341'
+    servername: '6d0d3ct.se5.h1clayd.shop'
+    reality-opts:
+      public-key: 'N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k'
+      short-id: '5d790b096b251cd7'
+    client-fingerprint: 'firefox'
+    skip-cert-verify: true
+    udp: true
+    tfo: false
+    _poolOnly: true
+  - name: '[VLESS] qol_022'
+    server: '153.76.190.31'
+    port: 2083
+    type: 'vless'
+    tls: true
+    uuid: 'd6eb8a46-e6a4-4891-b22e-dfaa609c6afd'
+    servername: 'speedtestmark.com'
+    network: 'ws'
+    ws-opts:
+      path: '/vless-ws'
+      headers:
+        Host: 'speedtestmark.com'
+    skip-cert-verify: true
+    udp: true
+    tfo: false
     _poolOnly: true
   - type: 'ss'
-    name: '🇺🇸 🇺🇸US(AzadNet.t.me)-7966faf8102e6505'
-    server: '130.49.189.158'
-    port: 43558
-    cipher: 'chacha20-ietf-poly1305'
-    password: 'dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck='
-    _poolOnly: true
-  - type: 'ss'
-    name: '🇺🇸 美国_1203204265 L23'
-    server: '130.49.189.158'
-    port: 43558
-    cipher: 'chacha20-ietf-poly1305'
-    password: 'PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs='
-    _poolOnly: true
-  - type: 'ss'
-    name: '🏳️ ShatakVPN 290364'
-    server: '8.209.236.2'
+    name: '🇯🇵 日本_120320024 L0'
+    server: '47.74.27.11'
     port: 5555
     cipher: 'aes-256-gcm'
     password: '123456'
     _poolOnly: true
-  - type: 'ss'
-    name: '🇩🇪 DE🇩🇪 | 8.211.56.24-443 | 133.85ms'
-    server: '8.211.56.24'
-    port: 443
-    cipher: '2022-blake3-chacha20-poly1305'
-    password: '8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y='
-    _poolOnly: true
-  - type: 'vmess'
-    name: '🇺🇸 🇺🇸 United States, St Louis (Downtown) | [BL]-e63ba66700324c40'
-    server: '104.19.250.20'
-    port: 8443
-    uuid: '60441548-b68e-43b2-8191-e3b884be4b3c'
-    alterId: 0
-    cipher: 'auto'
-    tls: true
-    network: 'ws'
-    ws-opts:
-      path: '/lMnsZUN4/'
-      headers:
-        Host: 'v2ray1.dozapp.xyz'
-    _poolOnly: true
-  - client-fingerprint: 'chrome'
-    flow: 'xtls-rprx-vision'
-    name: 'vless-2092105278'
-    network: 'raw'
-    port: 443
-    reality-opts:
-      public-key: 'yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38'
-      short-id: '8f3c6e2a1b5d4f09'
-    server: 'cloud-de01.dynv6.net'
-    servername: 'tradingview.com'
-    tls: true
+  - name: '🇪🇪 爱沙尼亚 01 🟡 🐢'
     type: 'vless'
-    udp: true
-    uuid: '1d1eda2e-0bd7-4478-877b-1c5425c6c4dd'
-    _poolOnly: true
-  - type: 'vmess'
-    name: '🇺🇸 🇺🇸 United States, St Louis (Downtown) | [BL]-857f67fec315d396'
-    server: '104.18.37.116'
-    port: 8443
-    uuid: '60441548-b68e-43b2-8191-e3b884be4b3c'
-    alterId: 0
-    cipher: 'auto'
+    server: 'ea3933t.fi1.h1clayd.click'
+    port: 443
+    uuid: '891f0db1-7a8c-40b5-9c47-39f540e12c64'
+    network: 'tcp'
     tls: true
-    network: 'ws'
-    ws-opts:
-      path: '/lMnsZUN4/'
-      headers:
-        Host: 'v2ray1.dozapp.xyz'
+    servername: 'ea3933t.fi1.h1clayd.click'
+    reality-opts:
+      public-key: 'WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY'
+      short-id: '8bb8b79f1b956c75'
+    client-fingerprint: 'firefox'
     _poolOnly: true
-  - type: 'vmess'
-    name: '🇺🇸 🇺🇸 United States, St Louis (Downtown) | [BL]-726b5d3ecf7b64d1'
-    server: '104.18.0.181'
-    port: 8443
-    uuid: '60441548-b68e-43b2-8191-e3b884be4b3c'
-    alterId: 0
-    cipher: 'auto'
+  - name: '[VLESS] @FREE2CONFIG - 29'
+    server: '196.245.52.178'
+    port: 443
+    type: 'vless'
     tls: true
-    network: 'ws'
-    ws-opts:
-      path: '/lMnsZUN4/'
-      headers:
-        Host: 'v2ray1.dozapp.xyz'
-    _poolOnly: true
-  - type: 'vmess'
-    name: '🇺🇸 🇺🇸 United States, St Louis (Downtown) | [BL]-d350f118a5a59b21'
-    server: '162.159.140.245'
-    port: 8443
-    uuid: '60441548-b68e-43b2-8191-e3b884be4b3c'
-    alterId: 0
-    cipher: 'auto'
-    tls: true
-    network: 'ws'
-    ws-opts:
-      path: '/lMnsZUN4/'
-      headers:
-        Host: 'v2ray1.dozapp.xyz'
-    _poolOnly: true
-  - type: 'vmess'
-    name: '🇺🇸 🇺🇸 United States, St Louis (Downtown) | [BL]-5b530f777a648515'
-    server: '172.67.84.174'
-    port: 8443
-    uuid: '60441548-b68e-43b2-8191-e3b884be4b3c'
-    alterId: 0
-    cipher: 'auto'
-    tls: true
-    network: 'ws'
-    ws-opts:
-      path: '/lMnsZUN4/'
-      headers:
-        Host: 'v2ray1.dozapp.xyz'
-    _poolOnly: true
-  - type: 'vmess'
-    name: '🇺🇸 🇺🇸 United States, St Louis (Downtown) | [BL]-1c4090a63c44018d'
-    server: '104.26.0.1'
-    port: 8443
-    uuid: '60441548-b68e-43b2-8191-e3b884be4b3c'
-    alterId: 0
-    cipher: 'auto'
-    tls: true
-    network: 'ws'
-    ws-opts:
-      path: '/lMnsZUN4/'
-      headers:
-        Host: 'v2ray1.dozapp.xyz'
-    _poolOnly: true
-  - type: 'vmess'
-    name: '🇺🇸 🇺🇸 United States, St Louis (Downtown) | [BL]-48373f88eecc8c29'
-    server: '104.18.19.2'
-    port: 8443
-    uuid: '60441548-b68e-43b2-8191-e3b884be4b3c'
-    alterId: 0
-    cipher: 'auto'
-    tls: true
-    network: 'ws'
-    ws-opts:
-      path: '/lMnsZUN4/'
-      headers:
-        Host: 'v2ray1.dozapp.xyz'
-    _poolOnly: true
-  - type: 'vmess'
-    name: '🇺🇸 🇺🇸 United States, St Louis (Downtown) | [BL]-e55c0fae58c7ee3a'
-    server: '104.27.0.1'
-    port: 8443
-    uuid: '60441548-b68e-43b2-8191-e3b884be4b3c'
-    alterId: 0
-    cipher: 'auto'
-    tls: true
-    network: 'ws'
-    ws-opts:
-      path: '/lMnsZUN4/'
-      headers:
-        Host: 'v2ray1.dozapp.xyz'
+    uuid: 'cda0862a-0f87-4be9-8ed8-1d0c9e382839'
+    servername: '15b171g.nl7.h1clayd.click'
+    network: 'grpc'
+    grpc-opts:
+      grpc-mode: 'gun'
+      grpc-service-name: '5b79e8a94241'
+    reality-opts:
+      public-key: 'zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE'
+      short-id: '50a749f0eccb628c'
+    client-fingerprint: 'firefox'
+    skip-cert-verify: true
+    tfo: false
     _poolOnly: true
 proxy-groups:
   - name: 'PROXY'
     type: 'select'
     proxies:
       - 'DIRECT'
-      - '🇺🇸US_10|240KB/s|A004-260618 [865c2dc64a83]'
-      - '🇺🇸 美国_1203204255 L4'
-      - '🇺🇸 美国_1203204238 M52'
-      - '🇺🇸 美国 19 🟡 🏠'
-      - 'vless-2091602325'
-      - 'shadowsocks-2092028618'
-      - '🇺🇸 美国_1203204241 M63'
-      - '🇳🇱NL_4|152KB/s|M003-260806 [687470369bf6]'
-      - '🇨🇭 瑞士_120320061 M40'
-      - '❓Other_13|161KB/s|M003-260806 [dfc704c6bd97]'
-      - 'Rose | 🇨🇴 CO | SS | 455'
-      - '未知_1203202530 M56'
-      - '🇪🇸ES_1|250KB/s|M003-260806 [dac0acfea04c]'
-      - 'vless-2090961970'
-      - 'hysteria2-2092228560'
-      - '🇯🇵 日本_120320032 L0'
-      - '🇯🇵 日本_120320039 L0'
-      - '🇯🇵 日本_120320043 L0'
-      - '🇯🇵 日本_120320209 L0'
-      - '🇯🇵 Rose | 🇯🇵 JP | SS | 396'
-      - '🇯🇵 日本 04 🟡 🐢'
-      - 'hysteria2-2091065254'
-      - '🇯🇵 🇯🇵 Japan, Minoh (Saitoaokita) | [BL]-b886b5d77d8c9e51'
-      - '🇯🇵 日本_120320053 L0'
-      - '🏳️ ShatakVPN 674763'
-      - '🇯🇵 日本_120320058 L0'
-      - '🇯🇵 日本_120320198 L0'
-      - 'vless-2091603307'
-      - '🇩🇪 Rose | 🇩🇪 DE | SS | 30'
-      - 'Server B66 🇯🇵'
-      - '🇵🇭 Rose | 🇵🇭 PH | SS | 4472'
-      - '🇺🇸 美国 | USA #2-source-962a6a871e431f02'
-      - '8.216.17.86'
-      - 'vless-2092105279'
-      - '🇭🇰 香港'
-      - '🇩🇪 Rose | 🇩🇪 DE | SS | 4458'
-      - 'vless-2091603336'
-      - '🇯🇵 日本_120320048 L0'
-      - '🇯🇵 日本_120320055 L0'
-      - '🇯🇵 日本_120320213 L0'
-      - '🇯🇵 🇯🇵 | @WhiteDNS | JP311|2.0MB/s|DNSOK|GPT⁺-JP'
-      - 'vless-2091079866'
-      - '🇯🇵 日本_120320216 L0'
-      - '🇩🇪 德国 05 🟡'
-      - '🇩🇪 Rose | 🇩🇪 DE | SS | 22'
-      - '🇯🇵 日本_120320052 L0'
-      - '🇯🇵 Rose | 🇯🇵 JP | SS | 138'
-      - 'vless-2092227958'
-      - '🇯🇵 Rose | 🇯🇵 JP | SS | 129'
-      - 'vmess-2092111739'
-      - '美国_9BCA1A'
-      - '🇯🇵 日本 (Japan) 426 - tammader'
-      - 'vless-1832764134'
-      - '🇺🇸 🇺🇸 United States, St Louis (Downtown) | [BL]-51e316edaf22c6ce'
-      - '🇯🇵 日本 (Japan) 50 - tammader'
-      - '🇩🇪 DE🇩🇪 | 8.211.38.164-443 | 125.8ms'
-      - 'Rose | 🇷🇴 RO | SS | 982'
-      - '🇯🇵 日本_120320215 L0'
-      - 'hysteria2-2091065252'
-      - '🇺🇸 🇺🇸US(AzadNet.t.me)-7966faf8102e6505'
-      - '🇺🇸 美国_1203204265 L23'
-      - '🏳️ ShatakVPN 290364'
-      - '🇩🇪 DE🇩🇪 | 8.211.56.24-443 | 133.85ms'
-      - '🇺🇸 🇺🇸 United States, St Louis (Downtown) | [BL]-e63ba66700324c40'
-      - 'vless-2092105278'
-      - '🇺🇸 🇺🇸 United States, St Louis (Downtown) | [BL]-857f67fec315d396'
-      - '🇺🇸 🇺🇸 United States, St Louis (Downtown) | [BL]-726b5d3ecf7b64d1'
-      - '🇺🇸 🇺🇸 United States, St Louis (Downtown) | [BL]-d350f118a5a59b21'
-      - '🇺🇸 🇺🇸 United States, St Louis (Downtown) | [BL]-5b530f777a648515'
-      - '🇺🇸 🇺🇸 United States, St Louis (Downtown) | [BL]-1c4090a63c44018d'
-      - '🇺🇸 🇺🇸 United States, St Louis (Downtown) | [BL]-48373f88eecc8c29'
-      - '🇺🇸 🇺🇸 United States, St Louis (Downtown) | [BL]-e55c0fae58c7ee3a'
+      - '🇺🇸 美国_1203204244'
+      - '[VLESS] @FREE2CONFIG - 56'
+      - '[Hysteria2] @one_shop_official'
+      - '[VLESS] @FREE2CONFIG - 52'
+      - '[VLESS] qol_148'
+      - '[VLESS] qol_143'
+      - '[VLESS] qol_022'
+      - '🇯🇵 日本_120320024 L0'
+      - '🇪🇪 爱沙尼亚 01 🟡 🐢'
+      - '[VLESS] @FREE2CONFIG - 29'
 rules:
   - 'MATCH,PROXY'
