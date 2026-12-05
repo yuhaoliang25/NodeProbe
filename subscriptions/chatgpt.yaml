@@ -8,6 +8,15 @@ proxies:
     type: 'http'
     username: 'null'
     _poolOnly: true
+  - name: '[ermaozi-subscribe] 🇩🇪DE_5|1.0MB/s'
+    password: 'null'
+    port: 443
+    server: '172.64.69.89'
+    skip-cert-verify: true
+    tls: true
+    type: 'http'
+    username: 'null'
+    _poolOnly: true
   - name: '[ermaozi-subscribe] 🇩🇪DE_2|1.3MB/s|P002-260618'
     password: 'None'
     port: 443
@@ -18,13 +27,4 @@ proxies:
     type: 'http'
     udp: true
     x-toolall-mihomo: true
-    _poolOnly: true
-  - name: '[ermaozi-subscribe] 🇩🇪DE_5|1.0MB/s'
-    password: 'null'
-    port: 443
-    server: '172.64.69.89'
-    skip-cert-verify: true
-    tls: true
-    type: 'http'
-    username: 'null'
     _poolOnly: true
