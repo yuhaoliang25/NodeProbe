@@ -1,103 +1,30 @@
 proxies:
-  - client-fingerprint: 'chrome'
-    flow: 'xtls-rprx-vision'
-    name: 'vless-2081189512'
-    network: 'tcp'
+  - name: '🇺🇸US_10|240KB/s|A004-260618 [865c2dc64a83]'
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    port: 19999
+    server: '38.107.226.140'
+    sub_tag: 'A004-260618'
+    type: 'ss'
+    udp: true
+    endpoint-id: 'c0cf9130e071d23c'
+  - type: 'ss'
+    name: '🇺🇸 美国_1203204255 L4'
+    server: '198.46.171.187'
+    port: 23331
+    cipher: 'chacha20-ietf-poly1305'
+    password: 'A6034C4106C14A54EBB79A3F9B843297'
+    endpoint-id: '0f3407d2731a2c6f'
+  - type: 'ss'
+    name: '🇺🇸 美国_1203204238 M52'
+    server: '108.181.9.202'
     port: 443
-    reality-opts:
-      public-key: 'vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY'
-      short-id: '446efed1ff571486'
-    server: '38.145.220.193'
-    servername: 'www.cloudflare.com'
-    tls: true
+    cipher: 'chacha20-ietf-poly1305'
+    password: 'G5p6ww4o67HB'
+    endpoint-id: '802ec4de678e0b79'
+  - name: '🇺🇸 美国 19 🟡 🏠'
     type: 'vless'
-    udp: true
-    uuid: '07a4351f-f5c8-4739-b70a-f76c08c9c9a0'
-    endpoint-id: '277cdbaafce73805'
-  - client-fingerprint: 'firefox'
-    flow: 'xtls-rprx-vision'
-    name: 'vless-2084632137'
-    network: 'raw'
-    port: 443
-    reality-opts:
-      public-key: 'vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY'
-      short-id: '446efed1ff571486'
-    server: '38.145.220.193'
-    servername: 'www.cloudflare.com'
-    tls: true
-    type: 'vless'
-    udp: true
-    uuid: '07a4351f-f5c8-4739-b70a-f76c08c9c9a0'
-    endpoint-id: '2529932fa6e0fa20'
-  - client-fingerprint: 'random'
-    flow: 'xtls-rprx-vision'
-    name: 'vless-2080028289'
-    network: 'tcp'
-    port: 443
-    reality-opts:
-      public-key: 'Tp015Ga5LodBwKs4z7Wz4hTvqeh8-4q1EQPZqvZfWR0'
-      short-id: 'ad09494d431b2b92'
-    server: '67.209.184.133'
-    servername: 'www.bing.com'
-    tls: true
-    type: 'vless'
-    udp: true
-    uuid: '96ebc166-565c-474f-9712-7990b55c368a'
-    endpoint-id: '0ec009a02e1451af'
-  - client-fingerprint: 'chrome'
-    flow: 'xtls-rprx-vision'
-    name: 'vless-2082302819'
-    network: 'tcp'
-    port: 443
-    reality-opts:
-      public-key: 'fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o'
-      short-id: '99d2b87fbd'
-    server: '18.144.176.31'
-    servername: 'www.amd.com'
-    tls: true
-    type: 'vless'
-    udp: true
-    uuid: '8251213a-d8d8-4386-990e-eb278943292d'
-    endpoint-id: '3a731f520940856a'
-  - alterId: 0
-    cipher: 'auto'
-    name: 'vmess-2081189546'
-    network: 'tcp'
-    port: 1270
-    server: '38.91.106.159'
-    servername: 'xmfhlpy.com'
-    skip-cert-verify: false
-    tls: true
-    type: 'vmess'
-    udp: true
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    endpoint-id: '9d6dffb33e1c04c9'
-  - name: 'hysteria2-2080037077'
-    password: 'dongtaiwang.com'
-    port: 23456
-    server: '198.247.124.187'
-    skip-cert-verify: true
-    sni: '198.247.124.187'
-    type: 'hysteria2'
-    endpoint-id: '41fa94bf12f7db43'
-  - client-fingerprint: 'chrome'
-    flow: 'xtls-rprx-vision'
-    name: 'vless-2088288567'
-    network: 'tcp'
-    port: 52014
-    reality-opts:
-      public-key: 'JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s'
-      short-id: 'd4b7e8c1a9f2b3e5'
-    server: '38.121.43.108'
-    servername: 'cloudflare.com'
-    tls: true
-    type: 'vless'
-    udp: true
-    uuid: '652c1a22-1b2a-42f0-8b01-16de5ca99da3'
-    endpoint-id: '898fe1718b1490cd'
-  - name: '🇺🇸 美国 22 🟡 🏠'
-    type: 'vless'
-    server: '38.83.114.83'
+    server: '38.121.43.102'
     port: 52014
     uuid: '652c1a22-1b2a-42f0-8b01-16de5ca99da3'
     network: 'tcp'
@@ -108,288 +35,222 @@ proxies:
       public-key: 'JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s'
       short-id: 'd4b7e8c1a9f2b3e5'
     client-fingerprint: 'random'
-    endpoint-id: '5f809e64da8edf6e'
-  - client-fingerprint: 'random'
+    endpoint-id: 'd5812b3553d3eecc'
+  - client-fingerprint: 'firefox'
     flow: 'xtls-rprx-vision'
-    name: 'vless-2084328738'
-    network: 'tcp'
-    port: 52014
+    name: 'vless-2091602325'
+    network: 'raw'
+    port: 443
     reality-opts:
-      public-key: 'JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s'
-      short-id: 'd4b7e8c1a9f2b3e5'
-    server: '149.40.57.135'
-    servername: 'cloudflare.com'
+      public-key: 'Tp015Ga5LodBwKs4z7Wz4hTvqeh8-4q1EQPZqvZfWR0'
+      short-id: 'ad09494d431b2b92'
+    server: '67.209.184.133'
+    servername: 'www.bing.com'
     tls: true
     type: 'vless'
     udp: true
-    uuid: '652c1a22-1b2a-42f0-8b01-16de5ca99da3'
-    endpoint-id: 'cda2bdbb651441fa'
+    uuid: '96ebc166-565c-474f-9712-7990b55c368a'
+    endpoint-id: 'a4f233816f63723d'
   - type: 'ss'
-    name: '🇫🇷 法国_120320187 L34'
-    server: '62.210.101.87'
-    port: 19327
-    cipher: 'aes-128-gcm'
-    password: 'RA8GRAWvNldIys+CmDluhEdSZKSFk0IQ'
-    endpoint-id: 'c31340fe6c1c2477'
-  - cipher: '2022-blake3-chacha20-poly1305'
-    name: 'shadowsocks-2082028060'
-    password: '8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y='
+    name: '🇺🇸 美国_1203204241 M63'
+    server: '66.163.117.245'
     port: 443
-    server: '8.209.119.127'
+    cipher: 'chacha20-ietf-poly1305'
+    password: 'n87cM0Lv7Y3T'
+    endpoint-id: '5c8e7df21b3b833a'
+  - name: '🇳🇱NL_4|152KB/s|M003-260806 [687470369bf6]'
+    cipher: 'chacha20-ietf-poly1305'
+    password: 'CJmTCCx7Ltud'
+    port: 443
+    server: '108.181.122.170'
+    sub_tag: 'M003-260806'
     type: 'ss'
     udp: true
-    endpoint-id: 'c5a031a73961047f'
-  - name: 'hysteria2-2089595085'
-    password: 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
+    endpoint-id: '3b632b5e0e66c670'
+  - type: 'ss'
+    name: '🇨🇭 瑞士_120320061 M40'
+    server: '79.127.184.75'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    endpoint-id: '4188d9f9330cb4a1'
+  - name: '❓Other_13|161KB/s|M003-260806 [dfc704c6bd97]'
+    cipher: 'chacha20-ietf-poly1305'
+    password: '6daLqV3AjUb3'
     port: 443
-    server: '202.146.222.54'
-    skip-cert-verify: true
-    sni: 'vpn-hk-004.fastervpn.world'
-    type: 'hysteria2'
-    endpoint-id: '48c56354504c5901'
-  - name: 'hysteria2-2089594083'
-    password: '900c8c92-1979-4c7c-8f2f-63e87d53d8fe'
-    port: 13337
-    server: '128.254.186.82'
-    skip-cert-verify: true
-    sni: 'uk-tube-01.stre4m.net'
-    type: 'hysteria2'
-    endpoint-id: '4548e0534daf5b69'
-  - name: 'hysteria2-2079320416'
-    password: '900c8c92-1979-4c7c-8f2f-63e87d53d8fe'
-    port: 13337
-    server: '128.254.186.146'
-    skip-cert-verify: true
-    sni: 'off'
-    type: 'hysteria2'
-    endpoint-id: 'ce5f7a1238fde037'
-  - name: 'hysteria2-2079861014'
-    password: 'PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4'
+    server: '108.181.124.226'
+    sub_tag: 'M003-260806'
+    type: 'ss'
+    udp: true
+    endpoint-id: '81006975bee1da17'
+  - type: 'ss'
+    name: 'Rose | 🇨🇴 CO | SS | 455'
+    server: '149.104.107.41'
+    port: 8090
+    cipher: 'aes-256-gcm'
+    password: 'PCnnH6SQSnfoS27'
+    endpoint-id: '0ce3d686f07535eb'
+  - type: 'ss'
+    name: '未知_1203202530 M56'
+    server: '208.69.78.133'
     port: 443
-    server: '48.102.130.17'
-    skip-cert-verify: true
-    sni: 'de2.substituteme.space'
-    type: 'hysteria2'
-    endpoint-id: '78695e1b9238abd4'
-  - name: 'hysteria2-2081213532'
-    password: '460749c2-bcef-11ee-89fc-f23c913c8d2b'
+    cipher: 'chacha20-ietf-poly1305'
+    password: 'ncIkubmoDGslAA'
+    endpoint-id: '8c7a73057423c6d8'
+  - name: '🇪🇸ES_1|250KB/s|M003-260806 [dac0acfea04c]'
+    cipher: 'chacha20-ietf-poly1305'
+    password: 'WSyL4XTwNsdv'
     port: 443
-    server: '911c764f-tpneo0-tubliy-1la7v.sg7.hyhuawei.com'
+    server: '108.181.121.178'
+    sub_tag: 'M003-260806'
+    type: 'ss'
+    udp: true
+    endpoint-id: '529497ab8725a578'
+  - flow: 'xtls-rprx-vision'
+    name: 'vless-2090961970'
+    network: 'none'
+    port: 443
+    server: '45.194.66.177'
+    servername: '31tawwo0.virtual-network.lol'
     skip-cert-verify: false
-    sni: '911c764f-tpneo0-tubliy-1la7v.sg7.hyhuawei.com'
-    type: 'hysteria2'
-    endpoint-id: 'bc02974d46f338b6'
-  - name: 'hysteria2-2085041243'
-    password: 'f93486ce-cc84-11ed-9e98-f23c913c8d2b'
-    port: 443
-    server: '6eb43d1f-tmeqo0-0-1jcwu.sg7.hyhuawei.com'
-    skip-cert-verify: false
-    sni: '6eb43d1f-tmeqo0-0-1jcwu.sg7.hyhuawei.com'
-    type: 'hysteria2'
-    endpoint-id: 'c570533016989d6a'
-  - name: 'hysteria2-2085041252'
-    password: '8bb68d04-6973-11ee-b518-f23c9164ca5d'
-    port: 443
-    server: 'af0e0bfe-tmm5c0-tpv2b9-1o8ak.sg7.hyhuawei.com'
-    skip-cert-verify: false
-    sni: 'af0e0bfe-tmm5c0-tpv2b9-1o8ak.sg7.hyhuawei.com'
-    type: 'hysteria2'
-    endpoint-id: '1b52197920b6b6a8'
-  - name: 'hysteria2-2081109883'
-    password: '9d80dd14-ac44-11ee-a116-f23c9164ca5d'
-    port: 443
-    server: 'ee485983-tpneo0-twjnjx-1q9g2.sg7.hyhuawei.com'
-    skip-cert-verify: false
-    sni: 'ee485983-tpneo0-twjnjx-1q9g2.sg7.hyhuawei.com'
-    type: 'hysteria2'
-    endpoint-id: '20e916a50498ac6a'
-  - name: 'hysteria2-2085041224'
-    password: '861726bb-c61a-b0e0-99fa-5ddfdcf21902'
-    port: 443
-    server: 'f3a3f2bc-tmm5c0-ttxkqc-e06r.sg7.hyhuawei.com'
-    skip-cert-verify: false
-    sni: 'f3a3f2bc-tmm5c0-ttxkqc-e06r.sg7.hyhuawei.com'
-    type: 'hysteria2'
-    endpoint-id: '6da80a62a0d2a270'
-  - name: 'hysteria2-2085041242'
-    password: 'bd515574-3b10-11ee-ac14-f23c9164ca5d'
-    port: 443
-    server: '46077a21-tmm5c0-tu0ezx-1m7l4.sg7.hyhuawei.com'
-    skip-cert-verify: false
-    sni: '46077a21-tmm5c0-tu0ezx-1m7l4.sg7.hyhuawei.com'
-    type: 'hysteria2'
-    endpoint-id: 'f6ff9f3a2cf69d0a'
-  - name: 'hysteria2-2085041253'
-    password: '40fb1315-191a-11ed-b0ca-f23c91cfbbc9'
-    port: 443
-    server: '496b9e5d-tmeqo0-0-1imi4.sg7.hyhuawei.com'
-    skip-cert-verify: false
-    sni: '496b9e5d-tmeqo0-0-1imi4.sg7.hyhuawei.com'
-    type: 'hysteria2'
-    endpoint-id: '1f0809f3deba6bf3'
-  - name: 'hysteria2-2087930929'
-    password: '3437f34e-1b77-11eb-8684-f23c913c8d2b'
-    port: 443
-    server: 'cab7217a-tpneo0-unh4sc-xm0q.sg7.hyhuawei.com'
-    skip-cert-verify: false
-    sni: 'cab7217a-tpneo0-unh4sc-xm0q.sg7.hyhuawei.com'
-    type: 'hysteria2'
-    endpoint-id: '0ca543a1d41e962a'
-  - name: 'hysteria2-2087930930'
-    password: 'e3fdbd22-8c17-11ee-ace4-f23c913c8d2b'
-    port: 443
-    server: '6dc87866-tpneo0-tphxte-1h5u7.sg7.hyhuawei.com'
-    skip-cert-verify: false
-    sni: '6dc87866-tpneo0-tphxte-1h5u7.sg7.hyhuawei.com'
-    type: 'hysteria2'
-    endpoint-id: '6932e20c4ff87875'
-  - name: 'hysteria2-2087930933'
-    password: 'c1785de0-212f-11ef-92aa-f23c9164ca5d'
-    port: 443
-    server: 'fb48bdc2-tpneo0-tyn7s3-1q3dm.sg7.hyhuawei.com'
-    skip-cert-verify: false
-    sni: 'fb48bdc2-tpneo0-tyn7s3-1q3dm.sg7.hyhuawei.com'
-    type: 'hysteria2'
-    endpoint-id: '5f7aa158c9fefa62'
-  - name: 'hysteria2-2088914453'
-    password: '6d4abac0-86e6-11ef-83cc-f23c913c8d2b'
-    port: 443
-    server: '8599a8c6-tpneo0-tw2fdz-1s824.sg7.hyhuawei.com'
-    skip-cert-verify: false
-    sni: '8599a8c6-tpneo0-tw2fdz-1s824.sg7.hyhuawei.com'
-    type: 'hysteria2'
-    endpoint-id: '5dfe22f6b17a6a5e'
-  - name: 'hysteria2-2088914479'
-    password: '94d40708-8273-11ea-8fc9-f23c913c8d2b'
-    port: 443
-    server: 'c0da7a84-tpneo0-tqgoxo-mv7m.sg7.hyhuawei.com'
-    skip-cert-verify: false
-    sni: 'c0da7a84-tpneo0-tqgoxo-mv7m.sg7.hyhuawei.com'
-    type: 'hysteria2'
-    endpoint-id: 'eb6d5a4d4b6a62e1'
-  - name: 'hysteria2-2089535300'
-    password: '28a8a4d0-3e02-11eb-a8bf-f23c91cfbbc9'
-    port: 443
-    server: 'd51c93d3-tpsyo0-ts3rye-mrtr.sg7.hyhuawei.com'
-    skip-cert-verify: true
-    sni: 'd51c93d3-tpsyo0-ts3rye-mrtr.sg7.hyhuawei.com'
-    type: 'hysteria2'
-    endpoint-id: '5bce53e7c6e1dd00'
-  - name: 'hysteria2-2085041226'
-    password: 'a305ac08-d136-11ee-b6db-f23c91cfbbc9'
-    port: 443
-    server: '1c24010a-tmm5c0-tujecz-1qkeg.sg7.hyhuawei.com'
-    skip-cert-verify: false
-    sni: '1c24010a-tmm5c0-tujecz-1qkeg.sg7.hyhuawei.com'
-    type: 'hysteria2'
-    endpoint-id: '78d31e568f72aa25'
-  - name: 'hysteria2-2088815867'
-    password: '5acc7a7c-d7ea-11eb-8673-f23c9164ca5d'
-    port: 443
-    server: 'f0dc2b4c-tpneo0-u1dz9j-12hj8.sg7.hyhuawei.com'
-    skip-cert-verify: false
-    sni: 'f0dc2b4c-tpneo0-u1dz9j-12hj8.sg7.hyhuawei.com'
-    type: 'hysteria2'
-    endpoint-id: '0e85bda8f42f4bb5'
-  - name: 'hysteria2-2085041267'
-    password: '28a8a4d0-3e02-11eb-a8bf-f23c91cfbbc9'
-    port: 443
-    server: '390d213c-tmm5c0-ts3rye-mrtr.sg7.hyhuawei.com'
-    skip-cert-verify: false
-    sni: '390d213c-tmm5c0-ts3rye-mrtr.sg7.hyhuawei.com'
-    type: 'hysteria2'
-    endpoint-id: 'df3752544d2f9b61'
-  - name: 'hysteria2-2088914469'
-    password: 'a4c9b7cc-a816-11ed-9f65-f23c9164ca5d'
-    port: 443
-    server: 'c13dab3a-tpneo0-tsr0v9-4lg6.sg7.hyhuawei.com'
-    skip-cert-verify: false
-    sni: 'c13dab3a-tpneo0-tsr0v9-4lg6.sg7.hyhuawei.com'
-    type: 'hysteria2'
-    endpoint-id: '82854420a7ce4c8e'
-  - name: 'hysteria2-2083749301'
-    password: '9d80dd14-ac44-11ee-a116-f23c9164ca5d'
-    port: 443
-    server: 'd63ec149-tmm5c0-twjnjx-1q9g2.sg7.hyhuawei.com'
-    skip-cert-verify: false
-    sni: ''
-    type: 'hysteria2'
-    endpoint-id: '89cdc87c75dc0142'
-  - name: 'hysteria2-2088914465'
-    password: '526a1128-7487-11ee-9bca-f23c913c8d2b'
-    port: 443
-    server: '490d5ec5-tpneo0-tpw4i4-1pckg.sg7.hyhuawei.com'
-    skip-cert-verify: false
-    sni: '490d5ec5-tpneo0-tpw4i4-1pckg.sg7.hyhuawei.com'
-    type: 'hysteria2'
-    endpoint-id: '8bcf63952b8f9754'
-  - name: 'hysteria2-2088914468'
-    password: '3be8cba8-b721-11ec-8b04-f23c91cfbbc9'
-    port: 443
-    server: '1799c380-tpneo0-twuk0i-1hzyr.sg7.hyhuawei.com'
-    skip-cert-verify: false
-    sni: '1799c380-tpneo0-twuk0i-1hzyr.sg7.hyhuawei.com'
-    type: 'hysteria2'
-    endpoint-id: 'a8c1a3c3dcf11342'
-  - name: 'hysteria2-2083750301'
-    password: '3be8cba8-b721-11ec-8b04-f23c91cfbbc9'
-    port: 443
-    server: '9d4994ed-tpneo0-twuk0i-1hzyr.nw4.hyhuawei.com'
-    skip-cert-verify: false
-    sni: ''
-    type: 'hysteria2'
-    endpoint-id: '7c19d7aa70170ed8'
-  - name: 'hysteria2-2088914452'
-    password: '861726bb-c61a-b0e0-99fa-5ddfdcf21902'
-    port: 443
-    server: '6b198304-tpneo0-ttxkqc-e06r.nw4.hyhuawei.com'
-    skip-cert-verify: false
-    sni: '6b198304-tpneo0-ttxkqc-e06r.nw4.hyhuawei.com'
-    type: 'hysteria2'
-    endpoint-id: '63d653138df16f2d'
-  - name: 'vless-2084831638'
-    network: 'tcp'
-    port: 18461
-    server: '168.110.21.56'
+    tls: true
     type: 'vless'
     udp: true
-    uuid: '0314428a-6fe4-4f90-ab0e-559ac1f8a190'
-    endpoint-id: 'c6e3fde5b4620b53'
+    uuid: '352a250d-080b-47b5-b7db-f9f8fa31c551'
+    endpoint-id: 'c80bc4037bb947e5'
+  - name: 'hysteria2-2092228560'
+    password: 'd283bbfe-d5cd-4576-bc1a-630a7a5ad829'
+    port: 443
+    server: '209.33.171.73'
+    skip-cert-verify: false
+    sni: 'counterorder.newbuzideas.org'
+    type: 'hysteria2'
+    endpoint-id: '34a3cec8d56644db'
+  - type: 'ss'
+    name: '🇯🇵 日本_120320032 L0'
+    server: '8.216.15.30'
+    port: 5555
+    cipher: 'aes-256-gcm'
+    password: '123456'
+    endpoint-id: '343e8e17d5b6318f'
+  - type: 'ss'
+    name: '🇯🇵 日本_120320039 L0'
+    server: '8.216.8.84'
+    port: 5555
+    cipher: 'aes-256-gcm'
+    password: '123456'
+    endpoint-id: 'd7fdf59f9b4a0410'
+  - type: 'ss'
+    name: '🇯🇵 日本_120320043 L0'
+    server: '8.209.221.183'
+    port: 5555
+    cipher: 'aes-256-gcm'
+    password: '123456'
+    endpoint-id: '3632afb1f4e3f4aa'
+  - type: 'ss'
+    name: '🇯🇵 日本_120320209 L0'
+    server: '8.216.6.19'
+    port: 5555
+    cipher: 'aes-256-gcm'
+    password: '123456'
+    endpoint-id: '75fd0a7fefe28eff'
+  - type: 'ss'
+    name: '🇯🇵 Rose | 🇯🇵 JP | SS | 396'
+    server: 'jp.sth-outline.giize.com'
+    port: 1081
+    cipher: 'chacha20-ietf-poly1305'
+    password: 'JGDTowVz1zQjcA3II5u6mA'
+    endpoint-id: '11ad1846235a340c'
+  - name: '🇯🇵 日本 04 🟡 🐢'
+    type: 'ss'
+    server: '8.216.9.217'
+    port: 5555
+    cipher: 'aes-256-gcm'
+    password: '123456'
+    endpoint-id: '2efbbc9d1cdb39fe'
+  - name: 'hysteria2-2091065254'
+    password: '3f514ea2-4662-11ed-a8bf-f23c91cfbbc9'
+    port: 443
+    server: '07f4cef4-tpsyo0-tsvp7t-1kcpe.nw4.hyhuawei.com'
+    skip-cert-verify: true
+    sni: '07f4cef4-tpsyo0-tsvp7t-1kcpe.nw4.hyhuawei.com'
+    type: 'hysteria2'
+    endpoint-id: 'b0bfd1f1f9d305fc'
+  - type: 'vmess'
+    name: '🇯🇵 🇯🇵 Japan, Minoh (Saitoaokita) | [BL]-b886b5d77d8c9e51'
+    server: '161.33.20.255'
+    port: 8880
+    uuid: 'e0856508-d693-450a-a099-455091dc4f25'
+    alterId: 0
+    cipher: 'auto'
+    tls: false
+    network: 'ws'
+    ws-opts:
+      path: 'e0856508-d693-450a-a099-455091dc4f25-vm'
+      headers:
+        Host: '161.33.20.255'
+    endpoint-id: 'b886b5d77d8c9e51'
+  - type: 'ss'
+    name: '🇯🇵 日本_120320058 L0'
+    server: '8.216.17.52'
+    port: 5555
+    cipher: 'aes-256-gcm'
+    password: '123456'
+    endpoint-id: '4b67d4f2e5915aae'
+  - client-fingerprint: 'chrome'
+    name: 'vless-2091603307'
+    network: 'raw'
+    port: 443
+    reality-opts:
+      public-key: '3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q'
+      short-id: '6bdc8320'
+    server: 'in.smrtai.top'
+    servername: 'www.cloudflare.com'
+    tls: true
+    type: 'vless'
+    udp: true
+    uuid: '6bdc8320-7eae-46fc-be08-f5f54e65dfc8'
+    endpoint-id: '6f020d7250d63c5a'
+  - type: 'ss'
+    name: '🇵🇭 Rose | 🇵🇭 PH | SS | 4472'
+    server: '149.104.109.252'
+    port: 8882
+    cipher: 'aes-256-gcm'
+    password: 'kDWvXYZoTBcGkC4'
+    endpoint-id: '50af071dfb091c2e'
   - client-fingerprint: 'chrome'
     flow: 'xtls-rprx-vision'
-    name: 'vless-2084831644'
-    network: 'tcp'
+    name: 'vless-2092105279'
+    network: 'raw'
     port: 52014
     reality-opts:
       public-key: 'JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s'
       short-id: 'd4b7e8c1a9f2b3e5'
-    server: '38.91.106.247'
+    server: '134.195.199.16'
     servername: 'cloudflare.com'
     tls: true
     type: 'vless'
     udp: true
     uuid: '652c1a22-1b2a-42f0-8b01-16de5ca99da3'
-    endpoint-id: '7fb4c48f840758bd'
-  - cipher: '2022-blake3-chacha20-poly1305'
-    name: 'shadowsocks-2081210680'
-    password: '8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y='
+    endpoint-id: '7a110493e82a3bc6'
+  - client-fingerprint: 'chrome'
+    name: 'vless-2091079866'
+    network: 'tcp'
     port: 443
-    server: '8.209.118.36'
-    type: 'ss'
-    udp: true
-    endpoint-id: 'c710e40531ba9032'
-  - client-fingerprint: 'random'
-    flow: 'xtls-rprx-vision'
-    name: 'vless-2084831628'
-    network: 'tcp'
-    port: 52014
     reality-opts:
-      public-key: 'JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s'
-      short-id: 'd4b7e8c1a9f2b3e5'
-    server: '38.91.101.196'
-    servername: 'cloudflare.com'
+      public-key: 'UoS8qZ74hP_ECcncCz55lzvlcVss3R7VA0WYZE0YQCY'
+      short-id: 'ba2a3dce62b99092'
+    server: '162.35.101.177'
+    servername: '04535dt.us8.h1clayd.click'
     tls: true
     type: 'vless'
     udp: true
-    uuid: '652c1a22-1b2a-42f0-8b01-16de5ca99da3'
-    endpoint-id: '348377172be41473'
+    uuid: 'cda0862a-0f87-4be9-8ed8-1d0c9e382839'
+    endpoint-id: '827fa39cb7b08504'
+  - type: 'ss'
+    name: '🇯🇵 日本_120320216 L0'
+    server: '8.216.7.248'
+    port: 5555
+    cipher: 'aes-256-gcm'
+    password: '123456'
+    endpoint-id: '6ff67c5218d72ca8'
